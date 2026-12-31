@@ -1,28 +1,134 @@
-# News crossword that learns
+<p align="center"><img src="docs/images/banner.webp" width="100%" alt="The Learning Crossword. An AI writes a crossword from one day's news. Three AI readers play it. Their misses teach it to write the next one better."></p>
 
-Two agents. One turns a day's news into a 9x9 crossword with 8 words. The other plays it as three
-different readers. After every puzzle the creator studies how they played and changes itself, so that
-each reader solves 5 or 6 of the 8 words.
+<p align="center"><a href="#run-it"><b>Run it</b></a> &nbsp;·&nbsp; <a href="#how-it-works">How it works</a> &nbsp;·&nbsp; <a href="#how-it-learns">How it learns</a> &nbsp;·&nbsp; <a href="#when-something-fails">When something fails</a> &nbsp;·&nbsp; <a href="#why-it-is-built-this-way">Why this way</a> &nbsp;·&nbsp; <a href="#results">Results</a></p>
+
+A newspaper prints a crossword every day. Too hard, and people give up. Too easy, and they get bored.
+
+Here an AI writes that crossword from one day's news: 9 by 9 squares, 8 words that cross. A second AI plays it as three readers: a sports fan, a film and music fan and a current affairs fan. After every puzzle the writer looks at who got what and changes itself. It has done its job when **each reader solves 5 or 6 of the 8 words**.
 
 ## Run it
 
-Python 3.10 or newer. Nothing to install: the code uses only the standard library.
+You need Python 3.10 or newer. There is nothing to install.
 
 ```
-python run.py demo        # whole loop offline in seconds, made-up news, no key needed
+python run.py demo
 ```
 
-For the real thing, copy `.env.example` to `.env`, paste an OpenAI key into it, then:
+That runs everything offline in under a minute, with made-up news and stand-in readers. No key, no cost.
+
+For the real thing, copy `.env.example` to `.env`, put an OpenAI key in it, then:
 
 ```
-python run.py train       # the 5 rounds, one command, nothing edited in between
-python run.py final       # 3 puzzles from days the creator has not seen
-python run.py compare     # untouched first creator against the learned one, same unseen news
+python run.py train       # 5 rounds on 5 different days, nobody touches anything in between
+python run.py final       # 3 puzzles from days it has not seen
+python run.py compare     # the first version against the learned one, on the same unseen news
 ```
 
-On Windows `run.bat train` does the same. Each command stops at a spending limit (3 USD unless you pass
-`--budget`). If it stops half way, run it again: finished model calls are read from disk, not paid twice.
+Then open `web/index.html` in a browser. On Windows, `run.bat train` works too.
 
-To see it, open `web/index.html` in a browser: play a puzzle, watch the three readers, see what was learned.
+Each command stops at 3 USD unless you pass `--budget`. If one stops halfway, run it again: it goes on from there and pays for nothing twice.
 
-Tests: `python -m unittest discover tests`
+<details><summary>All commands</summary>
+
+| Command | What it does |
+|---|---|
+| `python run.py models` | Finds the cheapest AI model that writes well enough, on spare days |
+| `python run.py news --days 2026-12-23` | Only fetches a day's news, free |
+| `python run.py simulate` | Tests the learning itself on many made-up runs, free |
+| `python run.py site` | Builds the two web pages into `runs/_site`, ready for any web host |
+| `python run.py check FILE` | Checks puzzle files against the format |
+| `python -m unittest discover tests` | 28 tests, offline |
+
+</details>
+
+## How it works
+
+<img src="docs/images/flow.webp" width="100%" alt="Eight steps. 1 code reads one day's news. 2 AI writes clues. 3 code plans the grid. 4 AI checks the facts. 5 AI plays as three readers. 6 a code referee says right or wrong. 7 code, then AI, learns. 8 code keeps the change or goes back, and a new day starts.">
+
+The AI writes and guesses. Plain code does everything that must not be wrong: the grid, the dates, the scores and the answers.
+
+**The player can't peek.** It reads full stories only on its own topic and headlines for the rest, writes down what it remembers, and then loses the paper. It never sees an answer, never remembers an earlier puzzle and never changes. The log keeps a fingerprint of it for every round.
+
+## See it
+
+<table>
+<tr><td><img src="docs/images/play.webp" alt="The puzzle page: a glass crossword over a newspaper, with a race against one of the readers at the top"></td></tr>
+<tr><td><b>Play it, or race a reader.</b> Every solved word shows its news story and why the creator chose that clue. You can also share a result without spoilers, print the puzzle and download its file.</td></tr>
+<tr><td><img src="docs/images/readers.webp" alt="The three readers' finished grids side by side, with their scores"></td></tr>
+<tr><td><b>Watch the three readers.</b> Every guess, move by move.</td></tr>
+<tr><td><img src="docs/images/notes.webp" alt="The creator's notes after a round, next to its beliefs about which words readers get"></td></tr>
+<tr><td><b>Read its notes.</b> What it saw, what it changed, and whether the last change helped.</td></tr>
+</table>
+
+> [!NOTE]
+> These pictures show the offline demo: made-up news and stand-in readers. They are not results.
+
+A second page, `web/trust/index.html`, walks through the whole system step by step and checks every rule of the brief in your browser.
+
+## How it learns
+
+It keeps two things, and both must prove themselves.
+
+- **Beliefs:** how likely each reader is to get a word, by topic, headline and clue level. Code fits them again on every hit and miss, and the next puzzle is planned with them.
+- **Clue rules:** up to two a round, written by the AI. Each must say whom it will help and how, so that later rounds can test it.
+
+| Result | What happens |
+|---|---|
+| A reader solves 5 or 6 | Nothing new for that reader. If all three do, no new rule at all |
+| Fewer than 5 | Easier words next time. Only rules that make it easier are taken |
+| More than 6 | Harder words next time. Only rules that make it harder are taken |
+| A rule clearly does the opposite of its promise | Dropped at once |
+| The last change predicted this round worse than the version before it | It goes back to the older version and takes half the step from there |
+| Too close to call | It keeps the change and goes on |
+
+Two scores from different days can't be compared, because the news differs. So every round is an exam for the last change: old and new version both predict the same 24 results, and the closer one wins. See [`policy.py`](newscross/policy.py).
+
+## When something fails
+
+No failure is hidden and no result is made up. Whenever one of these is needed, the improvement log says so.
+
+| Problem | Next step |
+|---|---|
+| A newspaper is down or refuses | Use the others. Too few stories: stop and say so |
+| The AI gives no answer | Wait and try again, ask once more, then stop. Running it again goes on from the same spot |
+| A clue isn't true or fair | Ban it and plan again |
+| The words don't make a fair puzzle | Read more stories, then loosen its own wishes, never the brief's rules, then stop |
+| A finished puzzle breaks a rule | Throw it away before anyone plays |
+| The player's AI fails | Ask once more, then stop. Another AI never takes its place: that would be another player |
+| The AI can't explain a round | Learn from the numbers alone |
+| The spending limit is reached | Stop |
+
+## Why it is built this way
+
+There are only 5 rounds with 24 results each. So ideas that learn from little data were taken, and ideas that need hundreds of trial runs were left out.
+
+| Idea | Used? | Why |
+|---|---|---|
+| Let simulated readers and statistics judge difficulty ([study](https://arxiv.org/abs/2601.09953)) | Yes | Asking an AI how hard a question is works poorly. Simulated students plus a statistical model came close to real ones |
+| Small separate rules with their own score ([ACE](https://arxiv.org/abs/2510.04618)) | Yes | Rewriting one long prompt again and again loses details |
+| Keep a change only if it holds up ([RACE](https://arxiv.org/abs/2612.03366)) | Yes | The older version comes back if it doesn't |
+| Automatic prompt optimisers, GEPA and MIPROv2 ([DSPy guide](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)) | No | They need many scored runs, and one can cost hundreds of dollars |
+| Agent frameworks such as [LangGraph](https://docs.langchain.com/oss/python/langgraph/durable-execution) | No | The steps have a fixed order, and answers kept on disk already let a stopped run go on |
+| Lessons in words only ([Reflexion](https://arxiv.org/abs/2303.11366)) | No | An AI can believe a wrong lesson. Here a lesson must be tested |
+
+**Models.** The cheapest text model, `gpt-6-luna`, plays the readers and is also the first choice for the writer. `python run.py models` lets a strong model mark its clues without knowing who wrote them, and moves up only if the marks are too low.
+
+## Results
+
+The real rounds have not been run yet. This part will be filled from the run's own files, whatever they say.
+
+## What is where
+
+| | |
+|---|---|
+| [`newscross/news.py`](newscross/news.py) | Fetches one day's stories and keeps only those dated that day |
+| [`creator.py`](newscross/creator.py), [`grid.py`](newscross/grid.py) | Words, clues, grid, fact check |
+| [`player.py`](newscross/player.py) | The three readers and the referee |
+| [`coach.py`](newscross/coach.py), [`beliefs.py`](newscross/beliefs.py), [`policy.py`](newscross/policy.py) | The learning |
+| [`models.py`](newscross/models.py) | The model test |
+| [`loop.py`](newscross/loop.py), [`report.py`](newscross/report.py) | The rounds, the fair comparison, the log and the pages |
+| [`web/`](web) | The two web pages, plain HTML, CSS and JavaScript |
+
+## What it can't tell you
+
+The readers are AI. They don't get tired or bored, they may know words that a real fan would not, and a miss costs them nothing but a turn. 5 rounds are also few. That is why the comparison uses the same unseen news for both versions.
