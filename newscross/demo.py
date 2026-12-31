@@ -133,6 +133,10 @@ class StandIn:
         ids = re.findall(r"### item (\d+)", user)
         return {"items": [{"id": i, "supported": True, "fair": True, "gives_away": False, "reason": ""} for i in ids]}
 
+    def editor_judges(self, system, user, salt):
+        return {"items": [{"id": i, "true_to_story": True, "fair": True, "gives_away": False, "nice": 4, "reason": ""}
+                          for i in re.findall(r"### item (\S+)", user)]}
+
     def creator_reflects(self, system, user, salt):
         s = json.loads(user)["solved_out_of_8"]
         return {"diagnosis": [f"{k} solved {v}" for k, v in s.items()], "new_rules": [], "drop_rules": []}

@@ -19,6 +19,14 @@ def log_markdown(entries):
                 "The creator had expected " + ", ".join(f"{e['expected'][p]:.1f}" for p in PERSONAS) + ".", "",
                 "What it saw:", *[f"- {d}" for d in e["diagnosis"]], "",
                 f"What it changed to become v{e['round']}:", *[f"- {c}" for c in e["changes"]]]
+        if e.get("last_change"):
+            m = e["last_change"]
+            out += ["", f"Did the change after round {e['round'] - 1} help? Judged on these {m['results']} results: {m['verdict']} "
+                        f"(gain {m['gain']:+.3f}, error margin {m['error']:.3f})."]
+        if e.get("refused"):
+            out += ["", "What it chose not to change:", *[f"- {c}" for c in e["refused"]]]
+        if e.get("safety_nets"):
+            out += ["", "Safety nets that were needed:", *[f"- {c}" for c in e["safety_nets"]]]
     return "\n".join(out) + "\n"
 
 

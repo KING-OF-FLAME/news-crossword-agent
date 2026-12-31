@@ -2,6 +2,7 @@
 
   python run.py train      the 5 rounds, each on a different day's news, no hands in between
   python run.py final      3 puzzles from unseen days by the learned creator
+  python run.py models     find the cheapest model that writes good enough puzzles, on spare days
   python run.py compare    first creator against learned creator on the same unseen news
   python run.py demo       the whole loop offline in seconds, made-up news, no key
   python run.py simulate   test the learning step on many made-up runs, no key
@@ -13,19 +14,20 @@ import argparse
 import json
 import shutil
 import sys
-from newscross.config import ROOT, Settings
+from newscross.config import CREATORS, ROOT, Settings
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("command", choices=["train", "final", "compare", "demo", "simulate", "news", "check", "page"])
+    ap.add_argument("command", choices=["train", "final", "compare", "demo", "simulate", "news", "check", "page", "models"])
     ap.add_argument("files", nargs="*")
     ap.add_argument("--days", nargs="+", help="news days as YYYY-MM-DD")
     ap.add_argument("--out", default="results", help="folder for the results")
+    ap.add_argument("--creator", choices=list(CREATORS), help="which models write and check, see config.py")
     ap.add_argument("--budget", type=float, help="most to spend on this command, in USD")
     ap.add_argument("--takes", type=int, default=3, help="plays per puzzle in compare")
     a = ap.parse_args()
-    s = Settings()
+    s = Settings(creator=a.creator) if a.creator else Settings()
     if a.budget:
         s.budget_usd = a.budget
 
@@ -61,10 +63,14 @@ def main():
         run.compare(s.final_days, a.takes)
         print(f"\nDone. Results are in {out}")
         return
-    from newscross.llm import OpenAI, OutOfBudget
+    from newscross.llm import NoAnswer, OpenAI, OutOfBudget
     run = Run(ROOT / a.out, s, OpenAI(s.budget_usd), lambda d: load_day(d, s.pool))
     try:
-        if a.command == "train":
+        if a.command == "models":
+            from newscross import models
+            result = models.climb(run.llm, s, run.news, a.days or s.spare_days, path=ROOT / a.out / "models.json")
+            print(f"\nUse: {result['use'] or 'none was good enough'}. This test cost ${run.llm.spent:.3f}.")
+        elif a.command == "train":
             run.train(a.days or s.train_days)
         elif a.command == "final":
             run.final(a.days or s.final_days)
@@ -72,6 +78,8 @@ def main():
             run.compare(a.days or s.final_days, a.takes)
     except OutOfBudget as e:
         sys.exit(str(e))
+    except NoAnswer as e:
+        sys.exit(f"Stopped, nothing was made up to fill the gap: {e}. Run the same command again, it goes on from here.")
 
 
 if __name__ == "__main__":

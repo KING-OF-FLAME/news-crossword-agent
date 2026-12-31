@@ -59,7 +59,16 @@ class Beliefs:
         n = len(FEATURES)
         w, prec = list(PRIOR_MEAN), 1 / PRIOR_SD ** 2
         hess = None
-        for _ in range(30):
+
+        def fits(w):
+            """How well the weights explain the plays and the prior (log scale, higher is better)."""
+            total = -prec / 2 * sum((a - b) ** 2 for a, b in zip(w, PRIOR_MEAN))
+            for x, y, weight in observations:
+                z = sum(a * b for a, b in zip(w, x))
+                total -= weight * math.log1p(math.exp(-abs(z))) + weight * max(-z if y else z, 0.0)
+            return total
+
+        for _ in range(60):
             grad = [prec * (PRIOR_MEAN[i] - w[i]) for i in range(n)]
             hess = [[prec if i == j else 0.0 for j in range(n)] for i in range(n)]
             for x, y, weight in observations:
@@ -70,6 +79,9 @@ class Beliefs:
                         for j in range(n):
                             hess[i][j] += weight * p * (1 - p) * x[i] * x[j]
             step = [r[0] for r in solve_linear(hess, [[g] for g in grad])]
+            now = fits(w)                       # a full step can overshoot after surprising results, so halve it until it helps
+            while fits([a + b for a, b in zip(w, step)]) < now and max(map(abs, step)) > 1e-7:
+                step = [v / 2 for v in step]
             w = [a + b for a, b in zip(w, step)]
             if max(map(abs, step)) < 1e-7:
                 break

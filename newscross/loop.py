@@ -43,6 +43,8 @@ class Run:
         errors = checker.problems(puzzle)
         if errors:
             raise RuntimeError(f"{puzzle_id} is not valid: {errors}")
+        for note in [*why["safety_nets"], *(n for p in plays for n in p["safety_nets"])]:
+            self.log("  safety net: " + note)
         self.log("  solved: " + ", ".join(f"{p['persona']} {p['words_solved']}/8" for p in plays))
         return puzzle, why, plays
 

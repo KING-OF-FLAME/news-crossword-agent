@@ -6,16 +6,20 @@
 3. Plan: code builds hundreds of legal grids and, with the current beliefs, picks the words and clue
    levels that give all three personas the best chance of solving 5 or 6.
 4. Check: the model fact-checks the 8 chosen clues against their stories. A failed clue is banned and the
-   plan is made again."""
+   plan is made again.
+
+If no puzzle comes out, it reads more stories, then loosens its own wishes about the mix. The brief's rules are
+never loosened. If that fails too it stops and says so. Every such step is written into the log."""
 import copy
 import json
 import random
 import re
 from concurrent.futures import ThreadPoolExecutor
+from . import checker
 from .beliefs import LEVELS, Beliefs, chance_on_target, features
 from .config import PERSONAS, WORDS
 from .grid import fill, numbered
-from .llm import BOOL, INT, STR, array, schema
+from .llm import BOOL, INT, STR, NoAnswer, array, ask, schema
 from .news import plain, words_in
 
 PROPOSE = """You write clues for a daily news crossword that ordinary Indian readers enjoy with their tea.
@@ -77,6 +81,11 @@ class Creator:
     def __init__(self, llm, settings, state):
         self.llm, self.s, self.state = llm, settings, state
         self.beliefs = Beliefs(**state["beliefs"])
+        self.notes = []              # safety nets that were needed for this puzzle
+
+    def ask(self, role, system, text, shape):
+        who = (self.s.checker_model, self.s.checker_effort) if role == "creator_checks" else (self.s.creator_model, self.s.creator_effort)
+        return ask(self.llm, self.notes, role, *who, system, text, shape, backup=self.s.creator_backup)
 
     # --- 1 and 2: propose and filter --------------------------------------------------------------
     def playbook_text(self):
@@ -86,19 +95,26 @@ class Creator:
         return "\nHOUSE RULES you learned from watching people play your earlier puzzles\n" + "\n".join(
             f"- {r['rule']}" for r in rules)
 
-    def candidates(self, stories):
+    def candidates(self, stories, helping=0):
+        """Words from the day's bigger stories. A second helping takes the stories after those."""
         chosen = []
         for topic, n in self.s.propose_articles.items():
-            chosen += [s for s in stories if s["topic"] == topic][:n]
+            chosen += [s for s in stories if s["topic"] == topic][n * helping:n * (helping + 1)]
         batches = [chosen[i::4] for i in range(4)]
         system = PROPOSE.format(playbook=self.playbook_text())
 
-        def ask(batch):
+        def offer(batch):
             text = "\n\n".join(f"### story {s['id']}\n{s['title']}\n{s['text'][:self.s.article_chars]}" for s in batch)
-            return self.llm.json("creator_proposes", self.s.creator_model, self.s.creator_effort, system, text,
-                                 PROPOSE_SHAPE)["items"]
+            try:
+                return self.ask("creator_proposes", system, text, PROPOSE_SHAPE)["items"]
+            except NoAnswer:
+                self.notes.append(f"no words from {len(batch)} stories, went on without them")
+                return None
         with ThreadPoolExecutor(4) as ex:
-            raw = [it for part in ex.map(ask, [b for b in batches if b]) for it in part]
+            parts = list(ex.map(offer, [b for b in batches if b]))
+        if parts and all(p is None for p in parts):
+            raise NoAnswer("the creator's model answered none of its questions")
+        raw = [it for part in parts for it in part or []]
 
         by_id = {s["id"]: s for s in stories}
         heads = set().union(*(words_in(s["title"]) for s in stories))
@@ -157,7 +173,7 @@ class Creator:
         expected = [sum(table[i][lv][k] for i, lv in enumerate(pick)) for k in range(3)]
         return best, pick, hits, expected
 
-    def plan(self, cands, banned, rng):
+    def plan(self, cands, banned, rng, loose=False):
         by = {c["answer"]: c for c in cands}
         words = [a for a, c in by.items() if any((a, lv) not in banned for lv in c["clues"])]
 
@@ -165,11 +181,11 @@ class Creator:
             c, cs = by[w], [by[x] for x in chosen]
             left = WORDS - len(cs) - 1
             topics = [x["topic"] for x in cs] + [c["topic"]]
-            if sum(x["story"] == c["story"] for x in cs):         # one word per story keeps it a tour of the day
+            if sum(x["story"] == c["story"] for x in cs) > loose:  # one word per story keeps it a tour of the day
                 return False
             if topics.count(c["topic"]) > (1 if c["topic"] == "other" else 4):
                 return False
-            need = sum(max(0, 2 - topics.count(t)) for t in ("sports", "entertainment", "current_affairs"))
+            need = sum(max(0, 2 - loose - topics.count(t)) for t in ("sports", "entertainment", "current_affairs"))
             return need <= left                                    # every persona gets at least 2 words of its own
 
         best, legal = None, 0
@@ -202,7 +218,7 @@ class Creator:
             f"### item {i}\nanswer: {c['answer']}\nclue: {c['clues'][lv]}\nstory: {by_id[c['story']]['title']}. "
             f"{by_id[c['story']]['text'][:self.s.article_chars]}"
             for i, (c, lv) in enumerate(zip(plan["cands"], plan["levels"])))
-        out = self.llm.json("creator_checks", self.s.creator_model, self.s.creator_effort, CHECK, text, CHECK_SHAPE)
+        out = self.ask("creator_checks", CHECK, text, CHECK_SHAPE)
         verdict = {re.sub(r"\D", "", x["id"]): x for x in out["items"]}
         bad = []
         for i, (c, lv) in enumerate(zip(plan["cands"], plan["levels"])):
@@ -216,18 +232,45 @@ class Creator:
         log(f"  creator v{self.state['version']}: {stats['offered']} words offered, {stats['kept']} kept")
         banned, rejected = set(), []
         rng = random.Random(f"{self.s.seed}-{day}-{self.state['version']}")
-        for _ in range(6):
-            plan = self.plan(cands, banned, rng)
-            bad = self.failed_clues(plan, stories)
-            if not bad:
+
+        def attempt(loose):
+            why = "the fact check kept failing"
+            for _ in range(6):
+                plan = self.plan(cands, banned, rng, loose)
+                bad = self.failed_clues(plan, stories)
+                if bad:
+                    rejected.extend(bad)
+                    banned.update((b["answer"], b["level"]) for b in bad)
+                    log(f"  fact check sent back {len(bad)} clue(s): " + ", ".join(b["answer"] for b in bad))
+                    continue
+                puzzle = self.finish(plan, stories, day, puzzle_id)
+                wrong = checker.problems(puzzle)
+                if not wrong:
+                    return puzzle, plan
+                why = f"the format check failed: {wrong[0]}"
+                self.notes.append(f"threw a finished puzzle away before play, {why}")
+            raise CannotBuild(why)
+
+        for net in ("", "more stories", "looser mix"):
+            if net == "more stories":
+                extra, more = self.candidates(stories, helping=1)
+                known = {c["answer"] for c in cands}
+                cands += [c for c in extra if c["answer"] not in known]
+                stats = {"offered": stats["offered"] + more["offered"], "kept": len(cands), "dropped": stats["dropped"]}
+                self.notes.append(f"{problem}: read more stories, now {len(cands)} words to choose from")
+            elif net:
+                self.notes.append(f"{problem}: allowed 2 words from one story and 1 word instead of 2 from a reader's own topic")
+            if net:
+                log("  safety net: " + self.notes[-1])
+            try:
+                puzzle, plan = attempt(net == "looser mix")
                 break
-            rejected += bad
-            banned |= {(b["answer"], b["level"]) for b in bad}
-            log(f"  fact check sent back {len(bad)} clue(s): " + ", ".join(b["answer"] for b in bad))
+            except CannotBuild as e:
+                problem = str(e)
         else:
-            raise CannotBuild("the fact check kept failing")
-        return self.finish(plan, stories, day, puzzle_id), {"candidates": stats, "rejected": rejected, "creator_version": self.state["version"],
-                                                            **self.explain(plan)}
+            raise CannotBuild(f"no fair puzzle from the news of {day}: {problem}")
+        return puzzle, {"candidates": stats, "rejected": rejected, "creator_version": self.state["version"],
+                        "safety_nets": self.notes, **self.explain(plan)}
 
     def finish(self, plan, stories, day, puzzle_id):
         by_id, g, words = {s["id"]: s for s in stories}, plan["grid"], []

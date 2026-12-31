@@ -1,5 +1,5 @@
 """Every setting in one place. Nothing here is edited between rounds."""
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -22,11 +22,25 @@ PRICES = {
     "gpt-6-luna": (0.10, 0.01, 0.50),
 }
 
+# Who writes and who fact-checks, cheapest first. `python run.py models` climbs this ladder and stops at the
+# first one whose clues are good enough (models.py). gpt-6-luna is the cheapest text model on the price page.
+CREATORS = {
+    "luna": {"about": "the cheapest model does everything", "write": ("gpt-6-luna", "low"), "check": ("gpt-6-luna", "low")},
+    "luna-high": {"about": "the cheapest model, but it thinks longer", "write": ("gpt-6-luna", "high"), "check": ("gpt-6-luna", "high")},
+    "luna+terra": {"about": "the cheapest model writes, a stronger one checks the facts", "write": ("gpt-6-luna", "high"), "check": ("gpt-6.1-terra", "low")},
+    "terra": {"about": "the middle model does everything", "write": ("gpt-6.1-terra", "low"), "check": ("gpt-6.1-terra", "low")},
+    "sol": {"about": "the strong model does everything", "write": ("gpt-6.2-sol", "low"), "check": ("gpt-6.2-sol", "low")},
+}
+
 
 @dataclass
 class Settings:
-    creator_model: str = "gpt-6.2-sol"
-    creator_effort: str = "low"
+    creator: str = "luna"            # a name from CREATORS
+    creator_model: str = ""          # filled in from CREATORS
+    creator_effort: str = ""
+    checker_model: str = ""
+    checker_effort: str = ""
+    creator_backup: str = ""         # a second model for the creator if the first gives no answer. Off unless set.
     player_model: str = "gpt-6-luna"
     player_effort: str = "low"
     budget_usd: float = 3.0          # hard stop for one command
@@ -37,6 +51,15 @@ class Settings:
     article_chars: int = 3500
     layouts: int = 500               # legal grids to choose from per puzzle
     max_rules: int = 6
+    step_back: bool = True           # go back when a change made the beliefs worse (policy.py)
+    spare_days: tuple = ("2026-12-22", "2026-12-23")          # for trying things out, never scored
     train_days: tuple = ("2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28")
     final_days: tuple = ("2026-12-31", "2027-01-01", "2027-01-02")
     seed: int = 9
+
+    def __post_init__(self):
+        c = CREATORS[self.creator]
+        (self.creator_model, self.creator_effort), (self.checker_model, self.checker_effort) = c["write"], c["check"]
+
+    def with_creator(self, name):
+        return replace(self, creator=name)

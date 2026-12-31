@@ -6,12 +6,12 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from newscross import checker, demo, news
+from newscross import checker, demo, models, news, policy
 from newscross.beliefs import Beliefs, chance_on_target, count_distribution, features
-from newscross.coach import judge_rules
+from newscross.coach import judge_rules, learn
 from newscross.config import PERSONAS, Settings
-from newscross.creator import Creator, clue_problem, new_state
-from newscross.llm import OpenAI, OutOfBudget
+from newscross.creator import CannotBuild, Creator, clue_problem, new_state
+from newscross.llm import NoAnswer, OpenAI, OutOfBudget, ask
 from newscross.loop import Run
 from newscross.player import Player, Referee, player_view
 
@@ -113,6 +113,12 @@ class Learning(unittest.TestCase):
         self.assertLess(Beliefs.fit([(x, 0, 1)] * 12).p(x), start)
         self.assertGreater(Beliefs.fit([(x, 1, 1)] * 12).p(x), start)
 
+    def test_a_run_of_surprises_does_not_throw_the_fit_off(self):
+        x = features("sports_fan", "sports", True, 1, "easy", 0.3)       # expected to be solved nearly always
+        chances = [Beliefs.fit([(x, 0, 1)] * n).p(x) for n in (0, 1, 3, 5, 8, 20, 60)]
+        self.assertEqual(chances, sorted(chances, reverse=True))
+        self.assertLess(chances[-1], 0.2)
+
     def test_counting(self):
         self.assertAlmostEqual(sum(count_distribution([.3, .5, .9])), 1)
         self.assertAlmostEqual(chance_on_target([1] * 5 + [0] * 3), 1)
@@ -138,6 +144,132 @@ class Learning(unittest.TestCase):
             self.assertEqual(checker.problems(final), [])
             with self.assertRaises(SystemExit):
                 run.final(["a"])
+
+
+def broken(times, *roles):
+    """A stand-in whose model fails the first `times` calls of the given roles."""
+    class Broken(demo.StandIn):
+        left, asked = times, []
+
+        def json(self, role, model, effort, system, user, shape, salt=""):
+            self.asked.append((role, model))
+            if role in roles and Broken.left > 0:
+                Broken.left -= 1
+                raise NoAnswer("test")
+            return super().json(role, model, effort, system, user, shape, salt)
+    return Broken()
+
+
+class SafetyNets(unittest.TestCase):
+    """What happens when something fails. Every net leaves a note, and none of them invents a result."""
+
+    def make(self, llm, day="d1", stories=None):
+        return Creator(llm, settings(), new_state()).make(stories or demo.news(day), day, "t", QUIET)
+
+    def test_a_failed_answer_is_asked_for_again(self):
+        p, why = self.make(broken(1, "creator_checks"))
+        self.assertEqual(checker.problems(p), [])
+        self.assertIn("asked again", why["safety_nets"][0])
+
+    def test_a_backup_model_only_steps_in_when_one_is_set(self):
+        notes, llm = [], broken(2, "creator_checks")
+        ask(llm, notes, "creator_checks", "first", "low", "", "### item 1", {}, backup="second")
+        self.assertEqual([m for _, m in llm.asked], ["first", "first", "second"])
+        self.assertIn("second stepped in for first", notes[-1])
+        with self.assertRaises(NoAnswer):
+            ask(broken(2, "creator_checks"), [], "creator_checks", "first", "low", "", "### item 1", {})
+
+    def test_too_few_words_means_reading_more_stories(self):
+        class Shy(demo.StandIn):          # offers nothing from most of the first stories
+            asked = 0
+
+            def creator_proposes(self, system, user, salt):
+                Shy.asked += 1
+                out = super().creator_proposes(system, user, salt)
+                return {"items": out["items"][:1] if Shy.asked <= 4 else out["items"]}
+        p, why = self.make(Shy())
+        self.assertEqual(checker.problems(p), [])
+        self.assertTrue(any("read more stories" in n for n in why["safety_nets"]))
+
+    def test_a_thin_day_loosens_the_mix_but_never_the_rules(self):
+        stories = [s for s in demo.news("d1") if s["topic"] != "entertainment"] + [s for s in demo.news("d1") if s["topic"] == "entertainment"][:1]
+        p, why = self.make(demo.StandIn(), stories=stories)
+        self.assertEqual(checker.problems(p), [])
+        self.assertTrue(any("instead of 2 from a reader" in n for n in why["safety_nets"]))
+
+    def test_no_puzzle_is_made_up_when_nothing_works(self):
+        class NeverTrue(demo.StandIn):
+            def creator_checks(self, system, user, salt):
+                return {"items": []}
+        with self.assertRaises(CannotBuild):
+            self.make(NeverTrue())
+
+    def test_the_player_is_never_swapped(self):
+        p, _ = puzzle()
+        llm, s = broken(99, "player_moves"), settings()
+        s.creator_backup = "gpt-6.1-terra"
+        with self.assertRaises(NoAnswer):
+            Player(llm, s).play("sports_fan", p, {"notes": ["-"], "headlines": ["-"]})
+        self.assertEqual({m for _, m in llm.asked}, {s.player_model})
+
+    def test_it_still_learns_from_numbers_when_the_model_cannot_reflect(self):
+        p, why = puzzle()
+        player = Player(demo.StandIn(), settings())
+        plays = [player.play(x, p, player.read(x, demo.news("d1"))) for x in PERSONAS]
+        new, entry = learn(broken(2, "creator_reflects"), settings(), new_state(), p, why, plays)
+        self.assertNotEqual(new["beliefs"], new_state()["beliefs"])
+        self.assertIn("numbers only", entry["safety_nets"][-1])
+
+
+class Policy(unittest.TestCase):
+    """What a good and a bad result do."""
+    GOOD, HARD = dict.fromkeys(PERSONAS, 5), dict.fromkeys(PERSONAS, 2)
+
+    def rule(self, who="everyone", aim="easier"):
+        return {"who": who, "aim": aim}
+
+    def test_no_new_rule_after_a_good_round(self):
+        self.assertTrue(policy.rule_refused(self.rule(), self.GOOD))
+
+    def test_a_rule_must_push_the_way_the_reader_needs(self):
+        self.assertFalse(policy.rule_refused(self.rule(), self.HARD))
+        self.assertTrue(policy.rule_refused(self.rule(aim="harder"), self.HARD))
+        mixed = {**self.GOOD, "sports_fan": 8}
+        self.assertFalse(policy.rule_refused(self.rule("sports_fan", "harder"), mixed))
+        self.assertTrue(policy.rule_refused(self.rule("entertainment_fan", "harder"), mixed))
+        self.assertTrue(policy.rule_refused(self.rule("everyone", "harder"), mixed))
+
+    def test_a_change_that_made_things_worse_is_taken_back(self):
+        x = features("sports_fan", "sports", True, 1, "easy", 0.3)
+        good, bad = Beliefs.fit([(x, 1, 1)] * 20), Beliefs.fit([(x, 0, 1)] * 20)
+        solved = [(x, True)] * 23 + [(x, False)]
+        state = {"beliefs": bad.dump(), "beliefs_before_last_change": good.dump(), "step": 1.0}
+        new, base, share, mark = policy.settle(state, good, solved)
+        self.assertEqual((mark["verdict"], share), ("worse", 0.5))
+        self.assertGreater(new.p(x), 0.6)
+        state = {"beliefs": good.dump(), "beliefs_before_last_change": bad.dump(), "step": 0.5}
+        _, _, share, mark = policy.settle(state, good, solved)
+        self.assertEqual((mark["verdict"], share), ("better", 1.0))
+
+    def test_no_verdict_on_a_change_that_made_no_difference(self):
+        x = features("sports_fan", "sports", True, 1, "easy", 0.3)
+        b = Beliefs()
+        self.assertEqual(policy.exam(b, b, [(x, True), (x, False)])["verdict"], "too close to call")
+
+
+class ModelChoice(unittest.TestCase):
+    def test_climbs_only_as_far_as_needed(self):
+        class Picky(demo.StandIn):        # calls the first model's clues untrue
+            tested = 0
+
+            def editor_judges(self, system, user, salt):
+                Picky.tested += 1
+                out = super().editor_judges(system, user, salt)
+                return {"items": [{**i, "true_to_story": Picky.tested > 1} for i in out["items"]]}
+        r = models.climb(Picky(), settings(), demo.news, ["d1"], QUIET)
+        self.assertEqual([s["creator"] for s in r["steps"]], ["luna", "luna-high"])
+        self.assertEqual(r["use"], "luna-high")
+        self.assertIn("true_to_story", r["steps"][0]["why_not"])
 
 
 class Words(unittest.TestCase):

@@ -16,6 +16,26 @@ class OutOfBudget(RuntimeError):
     pass
 
 
+class NoAnswer(RuntimeError):
+    """The model could not be reached, or what it sent can't be used. Nothing is lost: finished answers are on disk."""
+
+
+def ask(llm, notes, role, model, effort, system, user, shape, salt="", backup=""):
+    """One question with its safety nets: ask again once, then a backup model if one is set. What was needed is
+    written to `notes`. The player never gets a backup model: another model would be another player."""
+    try:
+        return llm.json(role, model, effort, system, user, shape, salt=salt)
+    except NoAnswer as e:
+        notes.append(f"{role}: {model} gave no usable answer, asked again ({str(e)[:120]})")
+    try:
+        return llm.json(role, model, effort, system, user, shape, salt=f"{salt}again")
+    except NoAnswer:
+        if not backup:
+            raise
+    notes.append(f"{role}: {backup} stepped in for {model}")
+    return llm.json(role, backup, effort, system, user, shape, salt=salt)
+
+
 def load_key():
     key = os.environ.get("OPENAI_API_KEY", "").strip()
     env = ROOT / ".env"
@@ -61,6 +81,11 @@ class OpenAI:
     def spent(self):
         return sum(r["usd"] for r in self.ledger)
 
+    @property
+    def worth(self):
+        """What the same calls cost when none comes from disk, to compare models fairly."""
+        return sum(r["full_price"] for r in self.ledger)
+
     def json(self, role, model, effort, system, user, shape, salt=""):
         body = {
             "model": model,
@@ -82,8 +107,11 @@ class OpenAI:
                        for part in item.get("content", []) if part.get("type") == "output_text")
         self._note(role, model, reply.get("usage", {}))
         if reply.get("status") != "completed" or not text:
-            raise RuntimeError(f"{role}: model gave no usable answer ({reply.get('status')}, {reply.get('incomplete_details')})")
-        answer = json.loads(text)
+            raise NoAnswer(f"status {reply.get('status')}, {reply.get('incomplete_details')}")
+        try:
+            answer = json.loads(text)
+        except ValueError:
+            raise NoAnswer("the answer was not valid JSON") from None
         path.write_text(json.dumps({"answer": answer, "usage": reply.get("usage", {})}, ensure_ascii=False), encoding="utf-8")
         return answer
 
@@ -92,9 +120,10 @@ class OpenAI:
         inp = usage.get("input_tokens", 0)
         c = (usage.get("input_tokens_details") or {}).get("cached_tokens", 0)
         o = usage.get("output_tokens", 0)
-        usd = 0.0 if cached else ((inp - c) * fresh + c * hit + o * out) / 1e6
+        full = ((inp - c) * fresh + c * hit + o * out) / 1e6
+        usd = 0.0 if cached else full
         with self.lock:
-            self.ledger.append({"role": role, "model": model, "in": inp, "out": o, "usd": usd, "from_disk": cached})
+            self.ledger.append({"role": role, "model": model, "in": inp, "out": o, "usd": usd, "full_price": full, "from_disk": cached})
 
     def _post(self, body, tries=6):
         data = json.dumps(body).encode()
@@ -107,11 +136,13 @@ class OpenAI:
             except urllib.error.HTTPError as e:
                 detail = e.read().decode("utf-8", "replace")[:500]
                 hard = e.code in (400, 401, 403, 404) or "insufficient_quota" in detail or "spend limit" in detail.lower()
-                if hard or n == tries - 1:
+                if hard:
                     raise SystemExit(f"OpenAI said {e.code}: {detail}")
+                if n == tries - 1:
+                    raise NoAnswer(f"OpenAI said {e.code} {tries} times")
             except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
                 if n == tries - 1:
-                    raise SystemExit(f"Could not reach OpenAI: {e}")
+                    raise NoAnswer(f"could not reach OpenAI: {e}")
             time.sleep(2 ** n)
 
     def bill(self):

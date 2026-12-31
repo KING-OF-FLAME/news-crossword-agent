@@ -3,13 +3,16 @@
 Reading and playing are two separate steps. First each persona reads the day's paper under its own rule
 (full stories on its topic, headlines for the rest) and writes down what it would remember. Then the paper
 is taken away and it plays from memory, one guess at a time. The referee is plain code: it holds the
-answers, says right or wrong, fills in letters and stops the game at the persona's miss limit."""
+answers, says right or wrong, fills in letters and stops the game at the persona's miss limit.
+
+If the player's model fails, it is asked once more and then the run stops and waits. No other model ever takes
+its place and no guess is made up, because either would change the player."""
 import hashlib
 import json
 import random
 import re
 from .config import PERSONAS
-from .llm import INT, STR, array, enum, schema
+from .llm import INT, STR, array, ask, enum, schema
 
 WHO = {
     "sports_fan": "You are a sports fan. You follow cricket, football and other sports closely and read every "
@@ -100,15 +103,15 @@ class Player:
         own = PERSONAS[persona][0]
         full = [s for s in stories if s["topic"] == own]
         text = "\n\n".join(f"## {s['title']}\n{s['text'][:self.s.article_chars]}" for s in full)
-        notes = self.llm.json("player_reads", self.s.player_model, self.s.player_effort,
-                              READ.format(who=WHO[persona]), text, NOTES_SHAPE)["notes"]
+        notes = ask(self.llm, [], "player_reads", self.s.player_model, self.s.player_effort,
+                    READ.format(who=WHO[persona]), text, NOTES_SHAPE)["notes"]
         heads = [s["title"] for s in stories]
         random.Random(1).shuffle(heads)          # so that order never hints at the puzzle
         return {"notes": notes, "headlines": heads}
 
     def play(self, persona, puzzle, memory, take=0):
         ref, view = Referee(puzzle, persona), {v["id"]: v for v in player_view(puzzle)}
-        moves, history = [], []
+        moves, history, nets = [], [], []
         paper = ("WHAT YOU REMEMBER FROM THE STORIES YOU READ\n- " + "\n- ".join(memory["notes"]) +
                  "\n\nHEADLINES YOU GLANCED AT\n- " + "\n- ".join(memory["headlines"]))
         while not ref.over:
@@ -116,11 +119,11 @@ class Player:
             state = "\n".join(f"{k} ({view[k]['length']} letters, {' '.join(ref.pattern(k))}): {view[k]['clue']}" for k in openw)
             done = "\n".join(f"{k}: {ref.pattern(k)}" for k in ref.solved) or "none yet"
             tried = "\n".join(history) or "none"
-            ask = f"{paper}\n\nOPEN WORDS\n{state}\n\nSOLVED\n{done}\n\nWRONG OR EMPTY GUESSES SO FAR\n{tried}"
-            wid, guess, m, nudge = None, "", {}, ""
+            question = f"{paper}\n\nOPEN WORDS\n{state}\n\nSOLVED\n{done}\n\nWRONG OR EMPTY GUESSES SO FAR\n{tried}"
+            wid, guess, m, nudge, forced = None, "", {}, "", False
             for attempt in range(3):             # a person can see that a word does not fit the squares
-                m = self.llm.json("player_moves", self.s.player_model, self.s.player_effort,
-                                  PLAY.format(who=WHO[persona]), ask + nudge, MOVE_SHAPE, salt=f"take{take}")
+                m = ask(self.llm, nets, "player_moves", self.s.player_model, self.s.player_effort,
+                        PLAY.format(who=WHO[persona]), question + nudge, MOVE_SHAPE, salt=f"take{take}")
                 wid, guess = m["word"].strip().upper(), re.sub(r"[^A-Z]", "", m["guess"].upper())
                 if wid not in openw:
                     nudge = f"\n\n{m['word']} is not an open word. Choose one of: {', '.join(openw)}."
@@ -129,7 +132,8 @@ class Player:
                 else:
                     break
             else:
-                wid, guess = (wid if wid in openw else openw[0]), ""
+                wid, guess, forced = (wid if wid in openw else openw[0]), "", True
+                nets.append(f"{persona}: three guesses in a row did not fit the squares, counted as one empty guess on {wid}")
             before = ref.pattern(wid)
             right = ref.judge(wid, guess)
             if not right:
@@ -137,7 +141,8 @@ class Player:
             moves.append({"word": wid, "guess": guess, "right": right, "letters_seen": before,
                           "basis": m.get("basis", "none") if guess else "none",
                           "confidence": m.get("confidence", 0), "thought": m.get("thought", "")})
-        return {"persona": persona, "moves": moves, "gave_up": ref.streak >= ref.limit, "words_solved": len(ref.solved)}
+        return {"persona": persona, "moves": moves, "gave_up": ref.streak >= ref.limit, "words_solved": len(ref.solved),
+                "safety_nets": nets}
 
 
 def official(play):
