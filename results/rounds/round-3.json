@@ -1,0 +1,628 @@
+{
+ "puzzle": {
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-26",
+  "grid": [
+   "######M##",
+   "KATHAKALI",
+   "######R##",
+   "D###D#S##",
+   "E##JANHVI",
+   "E###R###Y",
+   "PUNJAB##E",
+   "A###A###R",
+   "####RANA#"
+  ],
+  "words": [
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 7,
+    "answer": "MARSH",
+    "clue": "Australia's T20 captain lured from the IPL for $2.8 million a season",
+    "topic": "sports",
+    "source": {
+     "title": "Six times less than Marsh? Multan Sultans owner tells Pakistani players why they can’t match foreign pay",
+     "url": "https://indianexpress.com/article/sports/cricket/multan-sultans-owner-gohar-shah-defends-psl-overseas-spending-ipl-clash-11022011/",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "2A",
+    "direction": "across",
+    "row": 2,
+    "col": 1,
+    "answer": "KATHAKALI",
+    "clue": "Dance form a teenager kept performing after rain drove judges from their seats",
+    "topic": "other",
+    "source": {
+     "title": "Rain battered her dance performance, Kerala High Court gives 17-year-old another chance",
+     "url": "https://indianexpress.com/article/legal-news/rain-dance-performance-kerala-high-court-17-year-old-11021890/",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 4,
+    "col": 1,
+    "answer": "DEEPA",
+    "clue": "Chief spokesperson who promised to re-strategise ahead of Punjab polls",
+    "topic": "current_affairs",
+    "source": {
+     "title": "From 14 seats to just 2: What went wrong for AAP in Chandigarh civic polls?",
+     "url": "https://indianexpress.com/article/political-pulse/aap-chandigarh-civic-poll-results-2026-evm-punjab-strategy-11021745/",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 4,
+    "col": 5,
+    "answer": "DARAAR",
+    "clue": "Debut thriller Arbaaz Khan signed on the spot after a roadside encounter",
+    "topic": "entertainment",
+    "source": {
+     "title": "Arbaaz Khan says he turned down Akshay Kumar’s role in Khiladi, signed Daraar ‘on the road’",
+     "url": "https://indianexpress.com/article/entertainment/bollywood/arbaaz-khan-turned-down-akshay-kumar-role-in-khiladi-signed-daraar-on-the-road-11021764/",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "5A",
+    "direction": "across",
+    "row": 5,
+    "col": 4,
+    "answer": "JANHVI",
+    "clue": "Actor whose Christmas wish for blockbusters left boyfriend Shikhar looking disappointed",
+    "topic": "entertainment",
+    "source": {
+     "title": "Janhvi’s Christmas wish disappoints boyfriend Shikhar; Katrina celebrates with sister Isabelle",
+     "url": "https://indianexpress.com/article/entertainment/bollywood/christmas-2026-janhvi-kapoor-shikhar-pahariya-katrina-kaif-samantha-ruth-prabhu-kartik-aaryan-11021716/",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "6D",
+    "direction": "down",
+    "row": 5,
+    "col": 9,
+    "answer": "IYER",
+    "clue": "India captain with one half-century in 11 innings despite the team's wins",
+    "topic": "sports",
+    "source": {
+     "title": "Shreyas Iyer’s form not a concern as long India are winning, says Tilak Varma",
+     "url": "https://indianexpress.com/article/sports/cricket/shreyas-iyer-form-tilak-varma-backing-india-sri-lanka-t20i-pune-11021962/",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 7,
+    "col": 1,
+    "answer": "PUNJAB",
+    "clue": "State whose 2027 Assembly election a BJP official called the final after Chandigarh",
+    "topic": "current_affairs",
+    "source": {
+     "title": "18 out of 35: Why BJP-SAD alliance sees Chandigarh win as a Punjab signal",
+     "url": "https://indianexpress.com/article/cities/chandigarh/bjp-sad-alliance-chandigarh-civic-polls-punjab-2027-assembly-elections-11021919/",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 9,
+    "col": 5,
+    "answer": "RANA",
+    "clue": "Delhi Capitals southpaw who averaged 25 at a strike rate of 151.01",
+    "topic": "sports",
+    "source": {
+     "title": "‘They have gone back to the older philosophy’: Aakash Chopra on CSK",
+     "url": "https://indianexpress.com/article/sports/cricket/aakash-chopra-nitish-rana-csk-ipl-2027-auction-11021711/",
+     "published_date": "2026-12-26"
+    }
+   }
+  ],
+  "plays": [
+   {
+    "persona": "sports_fan",
+    "attempts": [
+     {
+      "word": "1D",
+      "guess": "MARSH"
+     },
+     {
+      "word": "6D",
+      "guess": "IYER"
+     },
+     {
+      "word": "2A",
+      "guess": "KATHAKALI"
+     },
+     {
+      "word": "4D",
+      "guess": "DARAAR"
+     },
+     {
+      "word": "5A",
+      "guess": "JANHVI"
+     },
+     {
+      "word": "7A",
+      "guess": "PUNJAB"
+     },
+     {
+      "word": "8A",
+      "guess": "RANA"
+     },
+     {
+      "word": "3D",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7
+   },
+   {
+    "persona": "entertainment_fan",
+    "attempts": [
+     {
+      "word": "5A",
+      "guess": "JANHVI"
+     },
+     {
+      "word": "4D",
+      "guess": "DARAAR"
+     },
+     {
+      "word": "1D",
+      "guess": "MARSH"
+     },
+     {
+      "word": "2A",
+      "guess": "KATHAKALI"
+     },
+     {
+      "word": "7A",
+      "guess": "PUNJAB"
+     },
+     {
+      "word": "6D",
+      "guess": "IYER"
+     },
+     {
+      "word": "8A",
+      "guess": "RANA"
+     },
+     {
+      "word": "3D",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7
+   },
+   {
+    "persona": "current_affairs_fan",
+    "attempts": [
+     {
+      "word": "4D",
+      "guess": "DARAAR"
+     },
+     {
+      "word": "1D",
+      "guess": "MARSH"
+     },
+     {
+      "word": "5A",
+      "guess": "JANHVI"
+     },
+     {
+      "word": "2A",
+      "guess": "KATHAKALI"
+     },
+     {
+      "word": "7A",
+      "guess": "PUNJAB"
+     },
+     {
+      "word": "8A",
+      "guess": "RANA"
+     },
+     {
+      "word": "6D",
+      "guess": "IYER"
+     },
+     {
+      "word": "3D",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7
+   }
+  ]
+ },
+ "why": {
+  "candidates": {
+   "offered": 53,
+   "kept": 50,
+   "dropped": {
+    "same answer twice": 2,
+    "every clue gives it away": 1
+   }
+  },
+  "rejected": [
+   {
+    "answer": "DEEPA",
+    "level": "hard",
+    "clue": "Chief spokesperson who vowed a court challenge over unnumbered voting machines",
+    "why": "The story reports Dubey’s allegation that the machines were unnumbered; it does not independently establish that they were."
+   }
+  ],
+  "creator_version": 2,
+  "safety_nets": [],
+  "words": {
+   "1D": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 1,
+    "crossings": 2,
+    "draft": "Australia's T20 captain poached by Hyderabad Kingsmen from the IPL",
+    "evidence": "The PSL has shaken up the franchise circuit with an aggressive buying spree, headlined by Hyderabad Kingsmen poaching Australia’s T20 captain Mitchell Marsh from the Indian Premier League (IPL).",
+    "expected": {
+     "sports_fan": 0.977,
+     "entertainment_fan": 0.929,
+     "current_affairs_fan": 0.917
+    }
+   },
+   "2A": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 2,
+    "crossings": 1,
+    "draft": "Dance form whose young performer's mudras and eye movements judges struggled to see",
+    "evidence": "The Kerala High Court has directed authorities to allow a 17-year-old Kathakali dancer to compete at the state-level dance competition after heavy rain disrupted her performance at a district-level competition on November 26.",
+    "expected": {
+     "sports_fan": 0.288,
+     "entertainment_fan": 0.335,
+     "current_affairs_fan": 0.277
+    }
+   },
+   "3D": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 0,
+    "crossings": 1,
+    "draft": "Chief spokesperson who promised to re-strategise ahead of Punjab polls",
+    "evidence": "“Though we accept the mandate of the public, there were certain discrepancies for which we will go to court. The EVMs did not have numbers on them. How do we know which EVM was opened for counting today? There have been too many discrepancies right from the beginning. We have raised these concerns and will challenge the process legally,” AAP chief spokesperson Deepa Dubey said.",
+    "expected": {
+     "sports_fan": 0.23,
+     "entertainment_fan": 0.273,
+     "current_affairs_fan": 0.595
+    }
+   },
+   "4D": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 1,
+    "crossings": 3,
+    "draft": "Thriller Arbaaz Khan signed after meeting its directors on the road",
+    "evidence": "Actor Arbaaz Khan made his Bollywood debut with Abbas-Mustan's 1996 thriller Daraar, where he played an obsessive husband.",
+    "expected": {
+     "sports_fan": 0.918,
+     "entertainment_fan": 0.981,
+     "current_affairs_fan": 0.92
+    }
+   },
+   "5A": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 1,
+    "crossings": 3,
+    "draft": "Actor whose Christmas wish left boyfriend Shikhar disappointed",
+    "evidence": "Janhvi said she wanted millions of people to love her brand, all her films to become blockbusters and everyone to love her.",
+    "expected": {
+     "sports_fan": 0.918,
+     "entertainment_fan": 0.981,
+     "current_affairs_fan": 0.92
+    }
+   },
+   "6D": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 1,
+    "crossings": 1,
+    "draft": "India captain whose batting form was defended by his deputy",
+    "evidence": "Vice-captain Tilak Varma backed the right-hander to return to form, saying it was only a matter of getting one good start.",
+    "expected": {
+     "sports_fan": 0.975,
+     "entertainment_fan": 0.924,
+     "current_affairs_fan": 0.911
+    }
+   },
+   "7A": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 2,
+    "crossings": 2,
+    "draft": "State whose 2027 election was compared to Chandigarh's civic contest",
+    "evidence": "BJP National General Secretary (Organisation) B L Santhosh described the Chandigarh elections as a semi-final ahead of the Punjab Assembly polls.",
+    "expected": {
+     "sports_fan": 0.921,
+     "entertainment_fan": 0.933,
+     "current_affairs_fan": 0.979
+    }
+   },
+   "8A": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 1,
+    "crossings": 1,
+    "draft": "Former Delhi Capitals batter whose recent good knocks came in the top four",
+    "evidence": "They brought in 32-year-old Nitish Rana for just 50 lakhs.",
+    "expected": {
+     "sports_fan": 0.639,
+     "entertainment_fan": 0.311,
+     "current_affairs_fan": 0.252
+    }
+   }
+  },
+  "expected_solved": {
+   "sports_fan": 5.87,
+   "entertainment_fan": 5.67,
+   "current_affairs_fan": 5.77
+  },
+  "chance_on_target": {
+   "sports_fan": 0.69,
+   "entertainment_fan": 0.74,
+   "current_affairs_fan": 0.69
+  }
+ },
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "moves": [
+    {
+     "word": "1D",
+     "guess": "MARSH",
+     "right": true,
+     "letters_seen": "_____",
+     "basis": "memory",
+     "confidence": 94,
+     "thought": "The $2.8 million deal was reported for Mitchell Marsh."
+    },
+    {
+     "word": "6D",
+     "guess": "IYER",
+     "right": true,
+     "letters_seen": "____",
+     "basis": "memory",
+     "confidence": 91,
+     "thought": "Iyer’s lean run is the story I remember, and his surname fits four letters."
+    },
+    {
+     "word": "2A",
+     "guess": "KATHAKALI",
+     "right": true,
+     "letters_seen": "______A__",
+     "basis": "headline",
+     "confidence": 75,
+     "thought": "The Kerala dance story points to Kathakali, and it fits the nine-letter pattern."
+    },
+    {
+     "word": "4D",
+     "guess": "DARAAR",
+     "right": true,
+     "letters_seen": "______",
+     "basis": "headline",
+     "confidence": 98,
+     "thought": "Arbaaz said he signed Daraar after the roadside encounter."
+    },
+    {
+     "word": "5A",
+     "guess": "JANHVI",
+     "right": true,
+     "letters_seen": "_A_H_I",
+     "basis": "headline",
+     "confidence": 100,
+     "thought": "The headline says Janhvi’s Christmas wish disappointed Shikhar."
+    },
+    {
+     "word": "7A",
+     "guess": "PUNJAB",
+     "right": true,
+     "letters_seen": "____A_",
+     "basis": "headline",
+     "confidence": 98,
+     "thought": "Punjab is the state facing the 2027 Assembly election."
+    },
+    {
+     "word": "8A",
+     "guess": "RANA",
+     "right": true,
+     "letters_seen": "R___",
+     "basis": "general",
+     "confidence": 82,
+     "thought": "Nitish Rana fits the southpaw clue and the four-letter pattern."
+    },
+    {
+     "word": "3D",
+     "guess": "",
+     "right": false,
+     "letters_seen": "___P_",
+     "basis": "none",
+     "confidence": 0,
+     "thought": "I can’t confidently identify the spokesperson from the clues I have."
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7,
+   "safety_nets": []
+  },
+  {
+   "persona": "entertainment_fan",
+   "moves": [
+    {
+     "word": "5A",
+     "guess": "JANHVI",
+     "right": true,
+     "letters_seen": "______",
+     "basis": "headline",
+     "confidence": 99,
+     "thought": "Janhvi’s Christmas wish is the headline about Shikhar looking disappointed."
+    },
+    {
+     "word": "4D",
+     "guess": "DARAAR",
+     "right": true,
+     "letters_seen": "_A____",
+     "basis": "memory",
+     "confidence": 99,
+     "thought": "Arbaaz signed Daraar after Abbas-Mustan approached him on the road."
+    },
+    {
+     "word": "1D",
+     "guess": "MARSH",
+     "right": true,
+     "letters_seen": "____H",
+     "basis": "headline",
+     "confidence": 96,
+     "thought": "That sounds like Mitchell Marsh, and it fits the five-letter pattern."
+    },
+    {
+     "word": "2A",
+     "guess": "KATHAKALI",
+     "right": true,
+     "letters_seen": "______A__",
+     "basis": "headline",
+     "confidence": 78,
+     "thought": "Kathakali fits the nine letters and the dance-performance clue."
+    },
+    {
+     "word": "7A",
+     "guess": "PUNJAB",
+     "right": true,
+     "letters_seen": "____A_",
+     "basis": "headline",
+     "confidence": 99,
+     "thought": "That headline points to Punjab, and it fits the six-letter pattern."
+    },
+    {
+     "word": "6D",
+     "guess": "IYER",
+     "right": true,
+     "letters_seen": "I___",
+     "basis": "headline",
+     "confidence": 78,
+     "thought": "Shreyas Iyer is the India player that headline brings to mind."
+    },
+    {
+     "word": "8A",
+     "guess": "RANA",
+     "right": true,
+     "letters_seen": "R___",
+     "basis": "general",
+     "confidence": 62,
+     "thought": "Rana seems a plausible fit for a four-letter Delhi Capitals southpaw."
+    },
+    {
+     "word": "3D",
+     "guess": "",
+     "right": false,
+     "letters_seen": "___P_",
+     "basis": "none",
+     "confidence": 0,
+     "thought": "I can’t think of a five-letter spokesperson’s name that fits the crossing letters."
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7,
+   "safety_nets": []
+  },
+  {
+   "persona": "current_affairs_fan",
+   "moves": [
+    {
+     "word": "4D",
+     "guess": "DARAAR",
+     "right": true,
+     "letters_seen": "______",
+     "basis": "headline",
+     "confidence": 99,
+     "thought": "Arbaaz signed Daraar after the roadside encounter."
+    },
+    {
+     "word": "1D",
+     "guess": "MARSH",
+     "right": true,
+     "letters_seen": "_____",
+     "basis": "headline",
+     "confidence": 99,
+     "thought": "Marsh is Australia’s T20 captain and the five-letter answer fits."
+    },
+    {
+     "word": "5A",
+     "guess": "JANHVI",
+     "right": true,
+     "letters_seen": "_A_H__",
+     "basis": "headline",
+     "confidence": 99,
+     "thought": "The headline says Janhvi’s Christmas wish disappointed Shikhar, and the letters fit."
+    },
+    {
+     "word": "2A",
+     "guess": "KATHAKALI",
+     "right": true,
+     "letters_seen": "______A__",
+     "basis": "headline",
+     "confidence": 72,
+     "thought": "Kathakali fits the nine-letter pattern and the Kerala dance headline."
+    },
+    {
+     "word": "7A",
+     "guess": "PUNJAB",
+     "right": true,
+     "letters_seen": "____A_",
+     "basis": "memory",
+     "confidence": 98,
+     "thought": "Punjab fits the six-letter pattern and the story about the 2027 election."
+    },
+    {
+     "word": "8A",
+     "guess": "RANA",
+     "right": true,
+     "letters_seen": "R___",
+     "basis": "general",
+     "confidence": 52,
+     "thought": "Rana fits the four-letter pattern and is a left-handed batter who has played for Delhi Capitals."
+    },
+    {
+     "word": "6D",
+     "guess": "IYER",
+     "right": true,
+     "letters_seen": "I___",
+     "basis": "letters",
+     "confidence": 18,
+     "thought": "Iyer fits the four-letter pattern, though I’m not sure he was the captain meant."
+    },
+    {
+     "word": "3D",
+     "guess": "",
+     "right": false,
+     "letters_seen": "___P_",
+     "basis": "none",
+     "confidence": 0,
+     "thought": "I can’t identify the spokesperson with enough confidence to fit the letters."
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7,
+   "safety_nets": []
+  }
+ ]
+}

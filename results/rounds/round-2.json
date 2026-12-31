@@ -1,0 +1,657 @@
+{
+ "puzzle": {
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-25",
+  "grid": [
+   "S##S#####",
+   "AKHANDA##",
+   "M##L#####",
+   "R##I####K",
+   "A##MUMBAI",
+   "T####A##N",
+   "##IYER##G",
+   "#####S###",
+   "AYUTTHAYA"
+  ],
+  "words": [
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 1,
+    "answer": "SAMRAT",
+    "clue": "Yantra whose lower portions were filled with earth, purportedly for stability",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Jantar Mantar restoration drags on for 16 years, Centre sets fresh deadlines",
+     "url": "https://indianexpress.com/article/cities/delhi/jantar-mantar-restoration-delhi-high-court-revised-deadlines-asi-marble-row-11020614/",
+     "published_date": "2026-12-25"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 4,
+    "answer": "SALIM",
+    "clue": "Screenwriter who insisted Arbaaz move out upon marrying, even within the same building",
+    "topic": "entertainment",
+    "source": {
+     "title": "Salim Khan asked son Arbaaz to move out after marriage with Malaika: ‘Didn’t have much money’",
+     "url": "https://indianexpress.com/article/entertainment/bollywood/salim-khan-asked-son-arbaaz-khan-move-out-marriage-with-malaika-arora-11020830/",
+     "published_date": "2026-12-25"
+    }
+   },
+   {
+    "id": "3A",
+    "direction": "across",
+    "row": 2,
+    "col": 1,
+    "answer": "AKHANDA",
+    "clue": "2021 Balakrishna film whose opening gross beat Dada's by nearly Rs 10 crore",
+    "topic": "entertainment",
+    "source": {
+     "title": "Dada box office Day 1: Balakrishna film can’t surpass Akhanda 2, Daaku Maharaaj; earns Rs 22 cr",
+     "url": "https://indianexpress.com/article/entertainment/telugu/dada-box-office-collection-day-1-nandamuri-balakrishna-film-earns-rs-22-crore-11020478/",
+     "published_date": "2026-12-25"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 4,
+    "col": 9,
+    "answer": "KING",
+    "clue": "Shah Rukh Khan film already being trimmed after one day in theatres",
+    "topic": "entertainment",
+    "source": {
+     "title": "Shah Rukh Khan’s King to be shortened by 15-17 minutes, VFX shots to be improved",
+     "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khan-king-edited-shortened-by-15-17-minutes-vfx-shots-improved-11020493/",
+     "published_date": "2026-12-25"
+    }
+   },
+   {
+    "id": "5A",
+    "direction": "across",
+    "row": 5,
+    "col": 4,
+    "answer": "MUMBAI",
+    "clue": "City whose airport faced airline pushback over moving 14 international routes",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Navi Mumbai airport logs 4.7 million flyers in year one; last-mile connectivity remains a challenge",
+     "url": "https://indianexpress.com/article/cities/mumbai/navi-mumbai-international-airport-year-one-connectivity-14-routes-11020412/",
+     "published_date": "2026-12-25"
+    }
+   },
+   {
+    "id": "6D",
+    "direction": "down",
+    "row": 5,
+    "col": 6,
+    "answer": "MARSH",
+    "clue": "Australian batter who left the IPL for a record PSL deal",
+    "topic": "sports",
+    "source": {
+     "title": "‘An amazing opportunity commercially’: Marsh on PSL deal and IPL retirement",
+     "url": "https://indianexpress.com/article/sports/cricket/mitchell-marsh-psl-deal-ipl-retirement-amazing-money-11020514/",
+     "published_date": "2026-12-25"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 7,
+    "col": 3,
+    "answer": "IYER",
+    "clue": "India captain averaging 18.8 with the bat despite four series wins",
+    "topic": "sports",
+    "source": {
+     "title": "Captain Shreyas needs runs more than wins",
+     "url": "https://indianexpress.com/article/sports/cricket/shreyas-iyer-needs-runs-more-than-wins-india-captain-11020984/",
+     "published_date": "2026-12-25"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 9,
+    "col": 1,
+    "answer": "AYUTTHAYA",
+    "clue": "Former capital where five elephants took Santa's job on Christmas Eve",
+    "topic": "other",
+    "source": {
+     "title": "Drone shows, Santa penguins and carols: Viral videos capture Christmas 2026 around the world",
+     "url": "https://indianexpress.com/article/trending/trending-globally/drone-shows-santa-penguins-and-carols-viral-videos-capture-christmas-2026-around-the-world-11020611/",
+     "published_date": "2026-12-25"
+    }
+   }
+  ],
+  "plays": [
+   {
+    "persona": "sports_fan",
+    "attempts": [
+     {
+      "word": "2D",
+      "guess": "SALIM"
+     },
+     {
+      "word": "7A",
+      "guess": "IYER"
+     },
+     {
+      "word": "5A",
+      "guess": "MUMBAI"
+     },
+     {
+      "word": "6D",
+      "guess": "MARSH"
+     },
+     {
+      "word": "3A",
+      "guess": "AKHANDA"
+     },
+     {
+      "word": "4D",
+      "guess": "KING"
+     },
+     {
+      "word": "1D",
+      "guess": "SAMRAT"
+     },
+     {
+      "word": "8A",
+      "guess": "STOCKHOLM"
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7
+   },
+   {
+    "persona": "entertainment_fan",
+    "attempts": [
+     {
+      "word": "2D",
+      "guess": "SALIM"
+     },
+     {
+      "word": "4D",
+      "guess": "KING"
+     },
+     {
+      "word": "3A",
+      "guess": "AKHANDA"
+     },
+     {
+      "word": "6D",
+      "guess": "MARSH"
+     },
+     {
+      "word": "5A",
+      "guess": "MUMBAI"
+     },
+     {
+      "word": "1D",
+      "guess": "SAMRAT"
+     },
+     {
+      "word": "7A",
+      "guess": "IYER"
+     },
+     {
+      "word": "8A",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7
+   },
+   {
+    "persona": "current_affairs_fan",
+    "attempts": [
+     {
+      "word": "2D",
+      "guess": "SALIM"
+     },
+     {
+      "word": "3A",
+      "guess": "AKHANDA"
+     },
+     {
+      "word": "4D",
+      "guess": "KING"
+     },
+     {
+      "word": "5A",
+      "guess": "MUMBAI"
+     },
+     {
+      "word": "6D",
+      "guess": "MARSH"
+     },
+     {
+      "word": "7A",
+      "guess": "IYER"
+     },
+     {
+      "word": "1D",
+      "guess": "SAMRAT"
+     },
+     {
+      "word": "8A",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7
+   }
+  ]
+ },
+ "why": {
+  "candidates": {
+   "offered": 37,
+   "kept": 34,
+   "dropped": {
+    "same answer twice": 3
+   }
+  },
+  "rejected": [
+   {
+    "answer": "MARBLE",
+    "level": "easy",
+    "clue": "Stone proposed for Jantar Mantar repairs that archaeologists feared could damage original structures",
+    "why": "The story identifies marble as the proposed material but does not explicitly call it a stone."
+   },
+   {
+    "answer": "MUMBAI",
+    "level": "easy",
+    "clue": "City whose Navi airport logged 4.7 million passengers in year one",
+    "why": "The airport's full name points uniquely to MUMBAI, but “whose Navi airport” reads awkwardly and implies a relationship the story does not establish. The story distinguishes Navi Mumbai's airport from Mumbai's."
+   },
+   {
+    "answer": "MUMBAI",
+    "level": "easy",
+    "clue": "City whose Navi airport handled 4.7 million passengers in its first year",
+    "why": "The story distinguishes Navi Mumbai’s airport from Mumbai’s airport. The clue’s “whose Navi airport” is awkward and misleading; MUMBAI fits only as part of the airport’s name."
+   },
+   {
+    "answer": "MATSUE",
+    "level": "hard",
+    "clue": "Japanese locale whose bird park sent penguins marching in bows and bells",
+    "why": "The story names Matsue Bird Park and places it in Japan, but does not explicitly identify Matsue as the locality where the park is located."
+   },
+   {
+    "answer": "SAMRAT",
+    "level": "hard",
+    "clue": "Yantra packed with three metres of earth below, supposedly to prevent waterlogging",
+    "why": "“Three metres of earth below” is awkward and can suggest earth beneath the instrument rather than fill inside its lower portions."
+   },
+   {
+    "answer": "MATSUE",
+    "level": "hard",
+    "clue": "Japanese location where cloaked penguins sported green bows and bells",
+    "why": "The story identifies Matsue Bird Park as the location in Japan, not Matsue itself, though the park name makes the six-letter answer clear."
+   }
+  ],
+  "creator_version": 1,
+  "safety_nets": [],
+  "words": {
+   "1D": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 0,
+    "crossings": 1,
+    "draft": "Yantra whose lower portions were filled with earth, purportedly for stability",
+    "evidence": "Among the challenges facing the ASI is the restoration of the Samrat Yantra, an equinoctial sundial and the largest instrument in Jantar Mantar complex, measuring about 70 feet in height and 114 feet in length.",
+    "expected": {
+     "sports_fan": 0.106,
+     "entertainment_fan": 0.143,
+     "current_affairs_fan": 0.379
+    }
+   },
+   "2D": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 1,
+    "crossings": 2,
+    "draft": "Screenwriter who asked son Arbaaz to move out after marriage",
+    "evidence": "Salim told Arbaaz that it would be fine if he got an apartment on rent in the same building, or in the same neighbourhood, but he should move out, and Arbaaz agreed.",
+    "expected": {
+     "sports_fan": 0.84,
+     "entertainment_fan": 0.963,
+     "current_affairs_fan": 0.875
+    }
+   },
+   "3A": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 1,
+    "crossings": 2,
+    "draft": "2021 Balakrishna film that opened above Dada",
+    "evidence": "While Akhanda grossed Rs 117 crore worldwide during its theatrical run, Veera Simha Reddy made Rs 130 crore, Bhagavanth Kesari Rs 114.50 crore, Daaku Maharaaj Rs 126.11 crore, and Akhanda 2 Rs 123.80 crore.",
+    "expected": {
+     "sports_fan": 0.834,
+     "entertainment_fan": 0.962,
+     "current_affairs_fan": 0.87
+    }
+   },
+   "4D": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 1,
+    "crossings": 1,
+    "draft": "Shah Rukh Khan film being shortened after its theatrical release",
+    "evidence": "Shah Rukh Khan's King arrived in theatres on December 24, and after just one day in the theatres, the film is being trimmed down by director Siddharth Anand.",
+    "expected": {
+     "sports_fan": 0.831,
+     "entertainment_fan": 0.961,
+     "current_affairs_fan": 0.868
+    }
+   },
+   "5A": {
+    "level": "medium",
+    "in_headline": true,
+    "fame": 2,
+    "crossings": 3,
+    "draft": "City where a proposed shift of international routes drew airline opposition",
+    "evidence": "Navi Mumbai airport logs 4.7 million flyers in year one; last-mile connectivity remains a challenge",
+    "expected": {
+     "sports_fan": 0.684,
+     "entertainment_fan": 0.751,
+     "current_affairs_fan": 0.912
+    }
+   },
+   "6D": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 1,
+    "crossings": 3,
+    "draft": "Australian batter who retired from the IPL for a PSL deal",
+    "evidence": "A day after he led Perth Scorchers in a landmark Big Bash League (BBL) opener in Chennai earlier this month, Mitchell Marsh had opted out of his existing IPL contract with the Lucknow Super Giants.",
+    "expected": {
+     "sports_fan": 0.953,
+     "entertainment_fan": 0.888,
+     "current_affairs_fan": 0.882
+    }
+   },
+   "7A": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 1,
+    "crossings": 1,
+    "draft": "India captain whose batting form has lagged behind series wins",
+    "evidence": "The win over Sri Lanka in Cuttack marked Shreyas Iyer’s fourth triumph in five bilateral series.",
+    "expected": {
+     "sports_fan": 0.947,
+     "entertainment_fan": 0.874,
+     "current_affairs_fan": 0.868
+    }
+   },
+   "8A": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 1,
+    "crossings": 1,
+    "draft": "Thai place where students received presents from elephants",
+    "evidence": "In Thailand, five Thai elephants took the place of reindeers as they distributed Christmas gifts to students in Thailand's old capital of Ayutthaya",
+    "expected": {
+     "sports_fan": 0.123,
+     "entertainment_fan": 0.163,
+     "current_affairs_fan": 0.137
+    }
+   }
+  },
+  "expected_solved": {
+   "sports_fan": 5.32,
+   "entertainment_fan": 5.7,
+   "current_affairs_fan": 5.79
+  },
+  "chance_on_target": {
+   "sports_fan": 0.73,
+   "entertainment_fan": 0.76,
+   "current_affairs_fan": 0.67
+  }
+ },
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "moves": [
+    {
+     "word": "2D",
+     "guess": "SALIM",
+     "right": true,
+     "letters_seen": "_____",
+     "basis": "headline",
+     "confidence": 99,
+     "thought": "The headline says Salim Khan asked Arbaaz to move out after marriage."
+    },
+    {
+     "word": "7A",
+     "guess": "IYER",
+     "right": true,
+     "letters_seen": "____",
+     "basis": "memory",
+     "confidence": 99,
+     "thought": "Iyer’s the captain whose batting average is under scrutiny."
+    },
+    {
+     "word": "5A",
+     "guess": "MUMBAI",
+     "right": true,
+     "letters_seen": "M_____",
+     "basis": "headline",
+     "confidence": 84,
+     "thought": "Mumbai fits the six letters and the airport headline."
+    },
+    {
+     "word": "6D",
+     "guess": "MARSH",
+     "right": true,
+     "letters_seen": "M_R__",
+     "basis": "memory",
+     "confidence": 99,
+     "thought": "Marsh is the Australian batter who left the IPL for the PSL deal."
+    },
+    {
+     "word": "3A",
+     "guess": "AKHANDA",
+     "right": true,
+     "letters_seen": "___A___",
+     "basis": "headline",
+     "confidence": 99,
+     "thought": "Akhanda is the 2021 Balakrishna film, and it fits the crossing letters."
+    },
+    {
+     "word": "4D",
+     "guess": "KING",
+     "right": true,
+     "letters_seen": "_I__",
+     "basis": "headline",
+     "confidence": 99,
+     "thought": "The headline says Shah Rukh Khan’s King is being shortened."
+    },
+    {
+     "word": "1D",
+     "guess": "SAMRAT",
+     "right": true,
+     "letters_seen": "_A____",
+     "basis": "general",
+     "confidence": 61,
+     "thought": "Samrat Yantra is one of the best-known instruments at Jantar Mantar, and it fits the crossing pattern."
+    },
+    {
+     "word": "8A",
+     "guess": "STOCKHOLM",
+     "right": false,
+     "letters_seen": "_____H___",
+     "basis": "letters",
+     "confidence": 12,
+     "thought": "Stockholm fits the nine-letter pattern, though I can’t connect it confidently to the clue."
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7,
+   "safety_nets": []
+  },
+  {
+   "persona": "entertainment_fan",
+   "moves": [
+    {
+     "word": "2D",
+     "guess": "SALIM",
+     "right": true,
+     "letters_seen": "_____",
+     "basis": "memory",
+     "confidence": 99,
+     "thought": "Salim Khan gave Arbaaz that advice after he married Malaika."
+    },
+    {
+     "word": "4D",
+     "guess": "KING",
+     "right": true,
+     "letters_seen": "____",
+     "basis": "headline",
+     "confidence": 100,
+     "thought": "King is the film being shortened and getting VFX work."
+    },
+    {
+     "word": "3A",
+     "guess": "AKHANDA",
+     "right": true,
+     "letters_seen": "___A___",
+     "basis": "headline",
+     "confidence": 98,
+     "thought": "Akhanda was Balakrishna’s 2021 film and matches the crossing A."
+    },
+    {
+     "word": "6D",
+     "guess": "MARSH",
+     "right": true,
+     "letters_seen": "_____",
+     "basis": "headline",
+     "confidence": 99,
+     "thought": "The headline about the record PSL deal points to Mitchell Marsh."
+    },
+    {
+     "word": "5A",
+     "guess": "MUMBAI",
+     "right": true,
+     "letters_seen": "M_M__I",
+     "basis": "letters",
+     "confidence": 95,
+     "thought": "Mumbai fits the pattern and is the likely airport facing pushback over the route shift."
+    },
+    {
+     "word": "1D",
+     "guess": "SAMRAT",
+     "right": true,
+     "letters_seen": "_A____",
+     "basis": "general",
+     "confidence": 78,
+     "thought": "The clue sounds like the Samrat Yantra, and SAMRAT fits the six spaces."
+    },
+    {
+     "word": "7A",
+     "guess": "IYER",
+     "right": true,
+     "letters_seen": "___R",
+     "basis": "headline",
+     "confidence": 46,
+     "thought": "The Shreyas Iyer headline makes Iyer my best fit for the four letters."
+    },
+    {
+     "word": "8A",
+     "guess": "",
+     "right": false,
+     "letters_seen": "_____H___",
+     "basis": "none",
+     "confidence": 0,
+     "thought": "I can’t place the former capital from the clue or the crossing letters."
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7,
+   "safety_nets": []
+  },
+  {
+   "persona": "current_affairs_fan",
+   "moves": [
+    {
+     "word": "2D",
+     "guess": "SALIM",
+     "right": true,
+     "letters_seen": "_____",
+     "basis": "headline",
+     "confidence": 99,
+     "thought": "The headline says Arbaaz’s father asked him to move out, and Salim Khan is five letters."
+    },
+    {
+     "word": "3A",
+     "guess": "AKHANDA",
+     "right": true,
+     "letters_seen": "___A___",
+     "basis": "headline",
+     "confidence": 99,
+     "thought": "The headline says Dada couldn’t surpass Akhanda 2, and Akhanda fits the pattern."
+    },
+    {
+     "word": "4D",
+     "guess": "KING",
+     "right": true,
+     "letters_seen": "____",
+     "basis": "headline",
+     "confidence": 99,
+     "thought": "The headline says Shah Rukh Khan’s King is being shortened."
+    },
+    {
+     "word": "5A",
+     "guess": "MUMBAI",
+     "right": true,
+     "letters_seen": "M____I",
+     "basis": "general",
+     "confidence": 89,
+     "thought": "Mumbai fits the six letters and the airport clue."
+    },
+    {
+     "word": "6D",
+     "guess": "MARSH",
+     "right": true,
+     "letters_seen": "M____",
+     "basis": "headline",
+     "confidence": 98,
+     "thought": "The PSL headline names Marsh, and it fits the five letters."
+    },
+    {
+     "word": "7A",
+     "guess": "IYER",
+     "right": true,
+     "letters_seen": "___R",
+     "basis": "headline",
+     "confidence": 82,
+     "thought": "Shreyas Iyer is the captain mentioned in the headline, and IYER fits the crossing letters."
+    },
+    {
+     "word": "1D",
+     "guess": "SAMRAT",
+     "right": true,
+     "letters_seen": "_A____",
+     "basis": "general",
+     "confidence": 79,
+     "thought": "Samrat Yantra fits the six-letter pattern and the stability clue."
+    },
+    {
+     "word": "8A",
+     "guess": "",
+     "right": false,
+     "letters_seen": "_____H___",
+     "basis": "none",
+     "confidence": 0,
+     "thought": "I can’t find a nine-letter former capital that fits the H in the sixth spot."
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7,
+   "safety_nets": []
+  }
+ ]
+}

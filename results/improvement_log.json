@@ -1,0 +1,421 @@
+[
+ {
+  "round": 1,
+  "news_date": "2026-12-24",
+  "played_by": "creator v0",
+  "solved": {
+   "sports_fan": 5,
+   "entertainment_fan": 6,
+   "current_affairs_fan": 5
+  },
+  "expected": {
+   "sports_fan": 5.53,
+   "entertainment_fan": 5.45,
+   "current_affairs_fan": 5.6
+  },
+  "distance_from_target": 0,
+  "on_target": 3,
+  "signals": {
+   "sports_fan": "on target",
+   "entertainment_fan": "on target",
+   "current_affairs_fan": "on target"
+  },
+  "last_change": null,
+  "step": 1.0,
+  "refused": [
+   "Did not take the rule “When a clue identifies someone through attendance at an event, add a distinctive, widely recognizable identifier that rules out plausible alternatives.”: all three readers were on target, so nothing needed fixing",
+   "Did not take the rule “When a clue relies on a minor case participant's identity, add an independent identifying fact rather than relying solely on their role.”: all three readers were on target, so nothing needed fixing"
+  ],
+  "safety_nets": [],
+  "sent_back": [
+   "GUJARAT, “State whose High Court ruled fathers must support daughters until marriage under Muslim law”: The story names the Gujarat High Court but does not explicitly identify Gujarat as a state.",
+   "GUJARAT, “State whose High Court ruled on a father's duty to support his daughter”: The story names the Gujarat High Court but does not explicitly identify Gujarat as a state.",
+   "GUJARAT, “State whose High Court ruled that a daughter's support ends at marriage, not 18”: The story names the Gujarat High Court but does not explicitly identify Gujarat as a state. The clue also omits that the ruling concerns a father’s duty under Muslim personal law.",
+   "GUJARAT, “State whose High Court set aside an Ahmedabad family court order”: The story names the Gujarat High Court but does not explicitly identify Gujarat as a state.",
+   "AHMEDABAD, “City where India made it two straight men's T20 World Cup titles”: The story identifies Ahmedabad as the venue but does not explicitly call it a city.",
+   "MADRAS, “High Court that narrowed Tamil Nadu's Christian job quotas but protected existing appointments”: The clue describes the full court name, but MADRAS alone is only its place-name element.",
+   "AHMEDABAD, “City where India defended its men's T20 World Cup title”: The story names Ahmedabad as the venue but does not explicitly identify it as a city.",
+   "MADRAS, “High Court that ruled on Tamil Nadu job quotas for Christian communities”: The clue describes the full court, but MADRAS is only the name that modifies “High Court.”",
+   "GUJARAT, “State whose High Court revived a medical student's claim for Rs 63,000”: The story names the Gujarat High Court but does not explicitly identify Gujarat as a state.",
+   "GUJARAT, “State whose High Court sent a medical student's support application back for reconsideration”: The story names the Gujarat High Court but does not explicitly identify Gujarat as a state.",
+   "ABHISHEK, “Actor who matched Aishwarya Rai in black at Anil Kapoor's 70th birthday party”: The story identifies Abhishek by name but does not say he is an actor.",
+   "GADDAR, “Word meaning \"traitor\" that Rahul Gandhi used for Opposition backers of delimitation proposals”: The clue gives the English translation of the answer.",
+   "ABHISHEK, “Actor who arrived hand in hand with Aishwarya Rai at Anil Kapoor's birthday”: The story identifies who arrived with Aishwarya Rai but does not explicitly call him an actor."
+  ],
+  "diagnosis": [
+   "All three readers reached the target: sports and current-affairs fans solved 5; the entertainment fan solved 6.",
+   "For 2D, the sports and current-affairs fans both guessed RISHI; the party-attendance clue may not distinguish the intended actor clearly enough.",
+   "For 5D, all three missed, including the current-affairs fan despite a 0.615 expected chance; the claim amount and case details may be difficult to recall.",
+   "For 7A, all three guessed PALLAR; the clue depends on recalling a specific person's community. The shared solves on 1A, 3D, 4A, 6D and 8A do not alone show that those clues gave answers away."
+  ],
+  "changes": [
+   "Belief changed, own topic, hard clue: 69% -> 43%",
+   "Belief changed, other topic, article only, hard clue: 37% -> 15%",
+   "Belief changed, other topic, article only, medium clue: 50% -> 32%"
+  ],
+  "beliefs_before": {
+   "own topic, easy clue": 0.85,
+   "own topic, medium clue": 0.8,
+   "own topic, hard clue": 0.69,
+   "own topic, in a headline, easy clue": 0.91,
+   "own topic, in a headline, medium clue": 0.88,
+   "own topic, in a headline, hard clue": 0.8,
+   "other topic, in a headline, easy clue": 0.77,
+   "other topic, in a headline, medium clue": 0.68,
+   "other topic, in a headline, hard clue": 0.55,
+   "other topic, article only, easy clue": 0.63,
+   "other topic, article only, medium clue": 0.5,
+   "other topic, article only, hard clue": 0.37
+  },
+  "beliefs_after": {
+   "own topic, easy clue": 0.85,
+   "own topic, medium clue": 0.67,
+   "own topic, hard clue": 0.43,
+   "own topic, in a headline, easy clue": 0.96,
+   "own topic, in a headline, medium clue": 0.89,
+   "own topic, in a headline, hard clue": 0.74,
+   "other topic, in a headline, easy clue": 0.86,
+   "other topic, in a headline, medium clue": 0.68,
+   "other topic, in a headline, hard clue": 0.44,
+   "other topic, article only, easy clue": 0.58,
+   "other topic, article only, medium clue": 0.32,
+   "other topic, article only, hard clue": 0.15
+  },
+  "rules_now": [],
+  "player_fingerprint": "c8094ee3b425"
+ },
+ {
+  "round": 2,
+  "news_date": "2026-12-25",
+  "played_by": "creator v1",
+  "solved": {
+   "sports_fan": 7,
+   "entertainment_fan": 7,
+   "current_affairs_fan": 7
+  },
+  "expected": {
+   "sports_fan": 5.32,
+   "entertainment_fan": 5.7,
+   "current_affairs_fan": 5.79
+  },
+  "distance_from_target": 3,
+  "on_target": 0,
+  "signals": {
+   "sports_fan": "too easy",
+   "entertainment_fan": "too easy",
+   "current_affairs_fan": "too easy"
+  },
+  "last_change": {
+   "verdict": "too close to call",
+   "gain": -0.0015,
+   "error": 0.0615,
+   "results": 24
+  },
+  "step": 1.0,
+  "refused": [
+   "Did not take the rule “When a clue relies on an obscure anecdote to identify a place, include its country or another clear geographic anchor.”: not enough readers needed that"
+  ],
+  "safety_nets": [],
+  "sent_back": [
+   "MARBLE, “Stone proposed for Jantar Mantar repairs that archaeologists feared could damage original structures”: The story identifies marble as the proposed material but does not explicitly call it a stone.",
+   "MUMBAI, “City whose Navi airport logged 4.7 million passengers in year one”: The airport's full name points uniquely to MUMBAI, but “whose Navi airport” reads awkwardly and implies a relationship the story does not establish. The story distinguishes Navi Mumbai's airport from Mumbai's.",
+   "MUMBAI, “City whose Navi airport handled 4.7 million passengers in its first year”: The story distinguishes Navi Mumbai’s airport from Mumbai’s airport. The clue’s “whose Navi airport” is awkward and misleading; MUMBAI fits only as part of the airport’s name.",
+   "MATSUE, “Japanese locale whose bird park sent penguins marching in bows and bells”: The story names Matsue Bird Park and places it in Japan, but does not explicitly identify Matsue as the locality where the park is located.",
+   "SAMRAT, “Yantra packed with three metres of earth below, supposedly to prevent waterlogging”: “Three metres of earth below” is awkward and can suggest earth beneath the instrument rather than fill inside its lower portions.",
+   "MATSUE, “Japanese location where cloaked penguins sported green bows and bells”: The story identifies Matsue Bird Park as the location in Japan, not Matsue itself, though the park name makes the six-letter answer clear."
+  ],
+  "diagnosis": [
+   "All three readers solved 7 of 8, above the target; their earlier-round scores were within target.",
+   "All three solved 1D despite low expectations, especially for the sports and entertainment fans. The results alone do not show that the clue gave it away.",
+   "All three missed 8A. The sports fan guessed STOCKHOLM, perhaps prompted by Santa; the others left it blank. The elephant anecdote offers little geographic help."
+  ],
+  "changes": [
+   "Belief changed, other topic, in a headline, hard clue: 44% -> 68%",
+   "Belief changed, own topic, hard clue: 43% -> 66%",
+   "Belief changed, own topic, in a headline, hard clue: 74% -> 90%"
+  ],
+  "beliefs_before": {
+   "own topic, easy clue": 0.85,
+   "own topic, medium clue": 0.67,
+   "own topic, hard clue": 0.43,
+   "own topic, in a headline, easy clue": 0.96,
+   "own topic, in a headline, medium clue": 0.89,
+   "own topic, in a headline, hard clue": 0.74,
+   "other topic, in a headline, easy clue": 0.86,
+   "other topic, in a headline, medium clue": 0.68,
+   "other topic, in a headline, hard clue": 0.44,
+   "other topic, article only, easy clue": 0.58,
+   "other topic, article only, medium clue": 0.32,
+   "other topic, article only, hard clue": 0.15
+  },
+  "beliefs_after": {
+   "own topic, easy clue": 0.9,
+   "own topic, medium clue": 0.82,
+   "own topic, hard clue": 0.66,
+   "own topic, in a headline, easy clue": 0.98,
+   "own topic, in a headline, medium clue": 0.96,
+   "own topic, in a headline, hard clue": 0.9,
+   "other topic, in a headline, easy clue": 0.92,
+   "other topic, in a headline, medium clue": 0.84,
+   "other topic, in a headline, hard clue": 0.68,
+   "other topic, article only, easy clue": 0.67,
+   "other topic, article only, medium clue": 0.48,
+   "other topic, article only, hard clue": 0.29
+  },
+  "rules_now": [],
+  "player_fingerprint": "c8094ee3b425"
+ },
+ {
+  "round": 3,
+  "news_date": "2026-12-26",
+  "played_by": "creator v2",
+  "solved": {
+   "sports_fan": 7,
+   "entertainment_fan": 7,
+   "current_affairs_fan": 7
+  },
+  "expected": {
+   "sports_fan": 5.87,
+   "entertainment_fan": 5.67,
+   "current_affairs_fan": 5.77
+  },
+  "distance_from_target": 3,
+  "on_target": 0,
+  "signals": {
+   "sports_fan": "too easy",
+   "entertainment_fan": "too easy",
+   "current_affairs_fan": "too easy"
+  },
+  "last_change": {
+   "verdict": "better",
+   "gain": 0.1389,
+   "error": 0.0558,
+   "results": 24
+  },
+  "step": 1.0,
+  "refused": [
+   "Did not take the rule “When identifying a political spokesperson, include their party affiliation as well as the event or statement.”: not enough readers needed that"
+  ],
+  "safety_nets": [],
+  "sent_back": [
+   "DEEPA, “Chief spokesperson who vowed a court challenge over unnumbered voting machines”: The story reports Dubey’s allegation that the machines were unnumbered; it does not independently establish that they were."
+  ],
+  "diagnosis": [
+   "All three readers solved 7 of 8, one above the target; the six easy clues were solved as expected.",
+   "All three left 3D blank, including the current-affairs fan, whose expected chance was 0.595. The clue gives no party affiliation to help identify the spokesperson.",
+   "All three solved 2A despite expected chances below 0.34; the anecdotal clue does not establish whether it was unusually easy or whether crossings helped.",
+   "All three solved 8A, including the entertainment and current-affairs fans, despite its precise statistics and their low expected chances."
+  ],
+  "changes": [
+   "Belief changed, other topic, article only, hard clue: 29% -> 47%",
+   "Belief changed, other topic, article only, medium clue: 48% -> 62%",
+   "Belief changed, other topic, in a headline, hard clue: 68% -> 82%"
+  ],
+  "beliefs_before": {
+   "own topic, easy clue": 0.9,
+   "own topic, medium clue": 0.82,
+   "own topic, hard clue": 0.66,
+   "own topic, in a headline, easy clue": 0.98,
+   "own topic, in a headline, medium clue": 0.96,
+   "own topic, in a headline, hard clue": 0.9,
+   "other topic, in a headline, easy clue": 0.92,
+   "other topic, in a headline, medium clue": 0.84,
+   "other topic, in a headline, hard clue": 0.68,
+   "other topic, article only, easy clue": 0.67,
+   "other topic, article only, medium clue": 0.48,
+   "other topic, article only, hard clue": 0.29
+  },
+  "beliefs_after": {
+   "own topic, easy clue": 0.91,
+   "own topic, medium clue": 0.86,
+   "own topic, hard clue": 0.77,
+   "own topic, in a headline, easy clue": 0.98,
+   "own topic, in a headline, medium clue": 0.97,
+   "own topic, in a headline, hard clue": 0.94,
+   "other topic, in a headline, easy clue": 0.94,
+   "other topic, in a headline, medium clue": 0.9,
+   "other topic, in a headline, hard clue": 0.82,
+   "other topic, article only, easy clue": 0.74,
+   "other topic, article only, medium clue": 0.62,
+   "other topic, article only, hard clue": 0.47
+  },
+  "rules_now": [],
+  "player_fingerprint": "c8094ee3b425"
+ },
+ {
+  "round": 4,
+  "news_date": "2026-12-27",
+  "played_by": "creator v3",
+  "solved": {
+   "sports_fan": 6,
+   "entertainment_fan": 7,
+   "current_affairs_fan": 6
+  },
+  "expected": {
+   "sports_fan": 5.56,
+   "entertainment_fan": 5.85,
+   "current_affairs_fan": 5.79
+  },
+  "distance_from_target": 1,
+  "on_target": 2,
+  "signals": {
+   "sports_fan": "on target",
+   "entertainment_fan": "too easy",
+   "current_affairs_fan": "on target"
+  },
+  "last_change": {
+   "verdict": "better",
+   "gain": 0.0627,
+   "error": 0.0308,
+   "results": 24
+  },
+  "step": 1.0,
+  "refused": [
+   "Did not take the rule “When cluing a reality-show contestant through events on the show, name the show and season and include a detail distinguishing that contestant.”: not enough readers needed that"
+  ],
+  "safety_nets": [],
+  "sent_back": [
+   "YATRA, “Bihar Congress journey planned for after the inauspicious month of Kharmas”: “Journey” is an English translation of “yatra.”",
+   "YATRA, “Bihar Congress journey planned after January 15”: “Journey” is a translation of “yatra.”"
+  ],
+  "diagnosis": [
+   "At 3D, all three missed an obscure temple name; the clue relies on a minor location detail. The entertainment fan guessed NARMADA.",
+   "At 7A, the sports and current-affairs fans both guessed SHAHBAZ; the clue lacks a show or season and may point to another finalist.",
+   "At 5D, all three solved PISTE, including two readers expected below 0.36; 'strip a fencer' effectively defines the answer.",
+   "The sports and current-affairs fans reached six, while the entertainment fan reached seven. All three also solved 1A, 1D, 2D, 4D and 6A."
+  ],
+  "changes": [
+   "Belief changed, other topic, article only, medium clue: 62% -> 67%",
+   "Belief changed, other topic, article only, hard clue: 47% -> 52%",
+   "Belief changed, own topic, hard clue: 77% -> 82%",
+   "New rule r4a (entertainment_fan, should be harder): Avoid giving a direct dictionary definition alongside the news context."
+  ],
+  "beliefs_before": {
+   "own topic, easy clue": 0.91,
+   "own topic, medium clue": 0.86,
+   "own topic, hard clue": 0.77,
+   "own topic, in a headline, easy clue": 0.98,
+   "own topic, in a headline, medium clue": 0.97,
+   "own topic, in a headline, hard clue": 0.94,
+   "other topic, in a headline, easy clue": 0.94,
+   "other topic, in a headline, medium clue": 0.9,
+   "other topic, in a headline, hard clue": 0.82,
+   "other topic, article only, easy clue": 0.74,
+   "other topic, article only, medium clue": 0.62,
+   "other topic, article only, hard clue": 0.47
+  },
+  "beliefs_after": {
+   "own topic, easy clue": 0.92,
+   "own topic, medium clue": 0.89,
+   "own topic, hard clue": 0.82,
+   "own topic, in a headline, easy clue": 0.98,
+   "own topic, in a headline, medium clue": 0.97,
+   "own topic, in a headline, hard clue": 0.95,
+   "other topic, in a headline, easy clue": 0.94,
+   "other topic, in a headline, medium clue": 0.91,
+   "other topic, in a headline, hard clue": 0.84,
+   "other topic, article only, easy clue": 0.77,
+   "other topic, article only, medium clue": 0.67,
+   "other topic, article only, hard clue": 0.52
+  },
+  "rules_now": [
+   {
+    "id": "r4a",
+    "rule": "Avoid giving a direct dictionary definition alongside the news context.",
+    "who": "entertainment_fan",
+    "aim": "harder",
+    "tested": 0,
+    "held": 0
+   }
+  ],
+  "player_fingerprint": "c8094ee3b425"
+ },
+ {
+  "round": 5,
+  "news_date": "2026-12-28",
+  "played_by": "creator v4",
+  "solved": {
+   "sports_fan": 6,
+   "entertainment_fan": 6,
+   "current_affairs_fan": 6
+  },
+  "expected": {
+   "sports_fan": 5.74,
+   "entertainment_fan": 6.02,
+   "current_affairs_fan": 5.69
+  },
+  "distance_from_target": 0,
+  "on_target": 3,
+  "signals": {
+   "sports_fan": "on target",
+   "entertainment_fan": "on target",
+   "current_affairs_fan": "on target"
+  },
+  "last_change": {
+   "verdict": "too close to call",
+   "gain": 0.0139,
+   "error": 0.018,
+   "results": 24
+  },
+  "step": 1.0,
+  "refused": [
+   "Did not take the rule “When identifying a person through a personal anecdote or quotation, include a recognizable achievement or professional credit as an additional anchor.”: all three readers were on target, so nothing needed fixing"
+  ],
+  "safety_nets": [],
+  "sent_back": [
+   "KINSHUK, “Actor who learned at rehearsal that his father once sang for Shah Rukh Khan”: The story says Khan told Kinshuk during the rehearsal visit, but not that Kinshuk was hearing it for the first time.",
+   "KINSHUK, “Actor who played Kuljeet in Come Fall in Love”: The story says Kinshuk was cast as Kuljeet, not that he performed the role. Use “Actor cast as Kuljeet in Come Fall in Love.”",
+   "RANJI, “First-class trophy Akram cited while contrasting India's continuity with Pakistan's system changes”: The story names the Ranji Trophy but does not explicitly identify it as a first-class trophy."
+  ],
+  "diagnosis": [
+   "All three readers solved 6 of 8, within target. At 2A, the entertainment fan left the film blank despite a 0.99 expected chance.",
+   "At 3D, the sports and current-affairs fans left the answer blank; the clue relies on a particular quotation rather than a more recognizable credit.",
+   "At 5D, the entertainment and current-affairs fans left the answer blank; the daycare anecdote is a potentially obscure identifying detail.",
+   "All three solved 7A, although the sports fan’s expected chance was 0.5; the parliamentary office may make the answer relatively direct."
+  ],
+  "changes": [
+   "Belief changed, other topic, article only, hard clue: 52% -> 57%",
+   "Belief changed, other topic, article only, easy clue: 77% -> 74%",
+   "Belief changed, own topic, hard clue: 82% -> 84%"
+  ],
+  "beliefs_before": {
+   "own topic, easy clue": 0.92,
+   "own topic, medium clue": 0.89,
+   "own topic, hard clue": 0.82,
+   "own topic, in a headline, easy clue": 0.98,
+   "own topic, in a headline, medium clue": 0.97,
+   "own topic, in a headline, hard clue": 0.95,
+   "other topic, in a headline, easy clue": 0.94,
+   "other topic, in a headline, medium clue": 0.91,
+   "other topic, in a headline, hard clue": 0.84,
+   "other topic, article only, easy clue": 0.77,
+   "other topic, article only, medium clue": 0.67,
+   "other topic, article only, hard clue": 0.52
+  },
+  "beliefs_after": {
+   "own topic, easy clue": 0.91,
+   "own topic, medium clue": 0.89,
+   "own topic, hard clue": 0.84,
+   "own topic, in a headline, easy clue": 0.98,
+   "own topic, in a headline, medium clue": 0.97,
+   "own topic, in a headline, hard clue": 0.95,
+   "other topic, in a headline, easy clue": 0.92,
+   "other topic, in a headline, medium clue": 0.89,
+   "other topic, in a headline, hard clue": 0.83,
+   "other topic, article only, easy clue": 0.74,
+   "other topic, article only, medium clue": 0.67,
+   "other topic, article only, hard clue": 0.57
+  },
+  "rules_now": [
+   {
+    "id": "r4a",
+    "rule": "Avoid giving a direct dictionary definition alongside the news context.",
+    "who": "entertainment_fan",
+    "aim": "harder",
+    "tested": 1,
+    "held": 1
+   }
+  ],
+  "player_fingerprint": "c8094ee3b425"
+ }
+]

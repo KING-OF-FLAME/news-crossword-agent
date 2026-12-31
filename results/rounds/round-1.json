@@ -1,0 +1,712 @@
+{
+ "puzzle": {
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-24",
+  "grid": [
+   "####DHRUV",
+   "######E#I",
+   "######K#L",
+   "####RAHUL",
+   "#T####A#I",
+   "#Y##D###E",
+   "#A#KALLAR",
+   "#G##D###S",
+   "KISHAN###"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 5,
+    "answer": "DHRUV",
+    "clue": "Uttarakhand shuttler who won the senior Nationals without ever winning a junior title",
+    "topic": "sports",
+    "source": {
+     "title": "Dhruv Negi, a retriever with a smash, wins badminton Nationals title",
+     "url": "https://indianexpress.com/article/sports/badminton/dhruv-negi-retriever-smash-wins-badminton-nationals-title-11020151/",
+     "published_date": "2026-12-24"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 7,
+    "answer": "REKHA",
+    "clue": "Veteran actor who joined Vidya Balan and Dia Mirza at Anil Kapoor's 70th",
+    "topic": "entertainment",
+    "source": {
+     "title": "Aishwarya Rai, Abhishek Bachchan twin in black at Anil Kapoor’s birthday; Salman Khan attends",
+     "url": "https://indianexpress.com/article/entertainment/bollywood/aishwarya-rai-abhishek-bachchan-twin-in-black-salman-khan-shah-rukh-anil-kapoor-birthday-11018985/",
+     "published_date": "2026-12-24"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 1,
+    "col": 9,
+    "answer": "VILLIERS",
+    "clue": "Former South African cricketer who said every Sonny Baker delivery seemed an event",
+    "topic": "sports",
+    "source": {
+     "title": "‘There is a presence and aura with him’: AB de Villiers on Sonny Baker",
+     "url": "https://indianexpress.com/article/sports/cricket/sonny-baker-delhi-capitals-24-crore-ab-de-villiers-ipl-auction-11019510/",
+     "published_date": "2026-12-24"
+    }
+   },
+   {
+    "id": "4A",
+    "direction": "across",
+    "row": 4,
+    "col": 5,
+    "answer": "RAHUL",
+    "clue": "Congress leader who repeated \"gaddar\" despite Akhilesh Yadav's warning",
+    "topic": "current_affairs",
+    "source": {
+     "title": "‘Don’t care, will use ‘gaddar’ again: Rahul Gandhi on Akhilesh Yadav’s caution",
+     "url": "https://indianexpress.com/article/political-pulse/rahul-gandhi-gaddar-remark-akhilesh-yadav-delimitation-vote-chori-claims-11019279/",
+     "published_date": "2026-12-24"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 5,
+    "col": 2,
+    "answer": "TYAGI",
+    "clue": "Justice who sent an unmarried medical student's ₹63,000 support claim back to family court",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Father must support daughter until marriage under Muslim law: Gujarat High Court",
+     "url": "https://indianexpress.com/article/cities/ahmedabad/gujarat-high-court-father-maintenance-unmarried-daughter-until-marriage-muslim-law-11019634/",
+     "published_date": "2026-12-24"
+    }
+   },
+   {
+    "id": "6D",
+    "direction": "down",
+    "row": 6,
+    "col": 5,
+    "answer": "DADA",
+    "clue": "Balakrishna action drama faulted for a lengthy second-half family flashback",
+    "topic": "entertainment",
+    "source": {
+     "title": "Dada Twitter reviews: ‘Nandamuri Balakrishna’s film a disaster, tests patience,’ says viewers",
+     "url": "https://indianexpress.com/article/entertainment/telugu/dada-twitter-review-nandamuri-balakrishnas-film-a-disaster-tests-patience-says-viewers-11019175/",
+     "published_date": "2026-12-24"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 7,
+    "col": 4,
+    "answer": "KALLAR",
+    "clue": "Community of the job aspirant, not the lawyer, in the Madras quota case",
+    "topic": "other",
+    "source": {
+     "title": "Caste after conversion: The debate revived by Madras HC ruling on Christian job quotas",
+     "url": "https://indianexpress.com/article/explained/explained-law/madras-high-court-christians-job-reservation-tamil-nadu-explained-11019740/",
+     "published_date": "2026-12-24"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 9,
+    "col": 1,
+    "answer": "KISHAN",
+    "clue": "India batter whose 82 against Sri Lanka came despite a back spasm",
+    "topic": "sports",
+    "source": {
+     "title": "Why did Kishan not come out to the field during India vs Sri Lanka 2nd innings",
+     "url": "https://indianexpress.com/article/sports/cricket/ishan-kishan-injury-back-spasms-india-sri-lanka-cuttack-11020102/",
+     "published_date": "2026-12-24"
+    }
+   }
+  ],
+  "plays": [
+   {
+    "persona": "sports_fan",
+    "attempts": [
+     {
+      "word": "8A",
+      "guess": "KISHAN"
+     },
+     {
+      "word": "4A",
+      "guess": "RAHUL"
+     },
+     {
+      "word": "1A",
+      "guess": "DHRUV"
+     },
+     {
+      "word": "3D",
+      "guess": "VILLIERS"
+     },
+     {
+      "word": "2D",
+      "guess": "RISHI"
+     },
+     {
+      "word": "7A",
+      "guess": "CHAMAR"
+     },
+     {
+      "word": "6D",
+      "guess": "DADA"
+     },
+     {
+      "word": "7A",
+      "guess": "PALLAR"
+     },
+     {
+      "word": "5D",
+      "guess": "PALLI"
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 5
+   },
+   {
+    "persona": "entertainment_fan",
+    "attempts": [
+     {
+      "word": "4A",
+      "guess": "RAHUL"
+     },
+     {
+      "word": "6D",
+      "guess": "DADA"
+     },
+     {
+      "word": "2D",
+      "guess": "REKHA"
+     },
+     {
+      "word": "3D",
+      "guess": "VILLIERS"
+     },
+     {
+      "word": "1A",
+      "guess": "DHRUV"
+     },
+     {
+      "word": "8A",
+      "guess": "KISHAN"
+     },
+     {
+      "word": "7A",
+      "guess": "PALLAR"
+     },
+     {
+      "word": "5D",
+      "guess": "DESAI"
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 6
+   },
+   {
+    "persona": "current_affairs_fan",
+    "attempts": [
+     {
+      "word": "4A",
+      "guess": "RAHUL"
+     },
+     {
+      "word": "1A",
+      "guess": "DHRUV"
+     },
+     {
+      "word": "2D",
+      "guess": "RISHI"
+     },
+     {
+      "word": "8A",
+      "guess": "KISHAN"
+     },
+     {
+      "word": "6D",
+      "guess": "DADA"
+     },
+     {
+      "word": "3D",
+      "guess": "VILLIERS"
+     },
+     {
+      "word": "7A",
+      "guess": "PALLAR"
+     },
+     {
+      "word": "5D",
+      "guess": "BAHRI"
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 5
+   }
+  ]
+ },
+ "why": {
+  "candidates": {
+   "offered": 44,
+   "kept": 43,
+   "dropped": {
+    "not one word of 3 to 9 letters": 1
+   }
+  },
+  "rejected": [
+   {
+    "answer": "GUJARAT",
+    "level": "easy",
+    "clue": "State whose High Court ruled fathers must support daughters until marriage under Muslim law",
+    "why": "The story names the Gujarat High Court but does not explicitly identify Gujarat as a state."
+   },
+   {
+    "answer": "GUJARAT",
+    "level": "easy",
+    "clue": "State whose High Court ruled on a father's duty to support his daughter",
+    "why": "The story names the Gujarat High Court but does not explicitly identify Gujarat as a state."
+   },
+   {
+    "answer": "GUJARAT",
+    "level": "medium",
+    "clue": "State whose High Court ruled that a daughter's support ends at marriage, not 18",
+    "why": "The story names the Gujarat High Court but does not explicitly identify Gujarat as a state. The clue also omits that the ruling concerns a father’s duty under Muslim personal law."
+   },
+   {
+    "answer": "GUJARAT",
+    "level": "medium",
+    "clue": "State whose High Court set aside an Ahmedabad family court order",
+    "why": "The story names the Gujarat High Court but does not explicitly identify Gujarat as a state."
+   },
+   {
+    "answer": "AHMEDABAD",
+    "level": "easy",
+    "clue": "City where India made it two straight men's T20 World Cup titles",
+    "why": "The story identifies Ahmedabad as the venue but does not explicitly call it a city."
+   },
+   {
+    "answer": "MADRAS",
+    "level": "easy",
+    "clue": "High Court that narrowed Tamil Nadu's Christian job quotas but protected existing appointments",
+    "why": "The clue describes the full court name, but MADRAS alone is only its place-name element."
+   },
+   {
+    "answer": "AHMEDABAD",
+    "level": "easy",
+    "clue": "City where India defended its men's T20 World Cup title",
+    "why": "The story names Ahmedabad as the venue but does not explicitly identify it as a city."
+   },
+   {
+    "answer": "MADRAS",
+    "level": "easy",
+    "clue": "High Court that ruled on Tamil Nadu job quotas for Christian communities",
+    "why": "The clue describes the full court, but MADRAS is only the name that modifies “High Court.”"
+   },
+   {
+    "answer": "GUJARAT",
+    "level": "hard",
+    "clue": "State whose High Court revived a medical student's claim for Rs 63,000",
+    "why": "The story names the Gujarat High Court but does not explicitly identify Gujarat as a state."
+   },
+   {
+    "answer": "GUJARAT",
+    "level": "hard",
+    "clue": "State whose High Court sent a medical student's support application back for reconsideration",
+    "why": "The story names the Gujarat High Court but does not explicitly identify Gujarat as a state."
+   },
+   {
+    "answer": "ABHISHEK",
+    "level": "easy",
+    "clue": "Actor who matched Aishwarya Rai in black at Anil Kapoor's 70th birthday party",
+    "why": "The story identifies Abhishek by name but does not say he is an actor."
+   },
+   {
+    "answer": "GADDAR",
+    "level": "easy",
+    "clue": "Word meaning \"traitor\" that Rahul Gandhi used for Opposition backers of delimitation proposals",
+    "why": "The clue gives the English translation of the answer."
+   },
+   {
+    "answer": "ABHISHEK",
+    "level": "easy",
+    "clue": "Actor who arrived hand in hand with Aishwarya Rai at Anil Kapoor's birthday",
+    "why": "The story identifies who arrived with Aishwarya Rai but does not explicitly call him an actor."
+   }
+  ],
+  "creator_version": 0,
+  "safety_nets": [],
+  "words": {
+   "1A": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 0,
+    "crossings": 2,
+    "draft": "Uttarakhand badminton player who won the senior Nationals title",
+    "evidence": "But in the final at Bhubaneswar, it was the undervalued retriever, Dhruv Negi of Uttarakhand, who outlasted a bunch of his opponents to take the senior title, 15-8, 15-6.",
+    "expected": {
+     "sports_fan": 0.888,
+     "entertainment_fan": 0.718,
+     "current_affairs_fan": 0.731
+    }
+   },
+   "2D": {
+    "level": "easy",
+    "in_headline": false,
+    "fame": 2,
+    "crossings": 2,
+    "draft": "Veteran actor spotted at Anil Kapoor's birthday bash",
+    "evidence": "Veteran actor Rekha, Vidya Balan and Dia Mirza were spotted at the bash, while Sonam Kapoor arrived with husband Anand Ahuja.",
+    "expected": {
+     "sports_fan": 0.689,
+     "entertainment_fan": 0.874,
+     "current_affairs_fan": 0.701
+    }
+   },
+   "3D": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 2,
+    "crossings": 3,
+    "draft": "Former South African cricketer who praised Sonny Baker's aura",
+    "evidence": "Former South African cricketer AB de Villiers acknowledged that although Baker's experience is still limited, he has an aura about him.",
+    "expected": {
+     "sports_fan": 0.921,
+     "entertainment_fan": 0.803,
+     "current_affairs_fan": 0.816
+    }
+   },
+   "4A": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 2,
+    "crossings": 2,
+    "draft": "Congress leader who said he would use \"gaddar\" again",
+    "evidence": "Cautioned by SP chief Akhilesh Yadav, a key ally in UP and Parliament, not to use the word “gaddar” (traitor) for partners who voted in favour of the delimitation Bills, Congress leader Rahul Gandhi, Leader of Opposition in Lok Sabha, stood his ground Thursday, repeating the “gaddar” word and saying “I really don’t care”, and “people in the middle will have to leave”.",
+    "expected": {
+     "sports_fan": 0.804,
+     "entertainment_fan": 0.804,
+     "current_affairs_fan": 0.931
+    }
+   },
+   "5D": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 0,
+    "crossings": 1,
+    "draft": "Justice who set aside an order rejecting seven months of overdue support",
+    "evidence": "Justice Mool Chand Tyagi allowed the petition and held that under 'Mahomedan law' (Muslim personal law), a father must support his daughter until marriage, regardless of whether she has become a legal adult.",
+    "expected": {
+     "sports_fan": 0.291,
+     "entertainment_fan": 0.291,
+     "current_affairs_fan": 0.615
+    }
+   },
+   "6D": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 0,
+    "crossings": 2,
+    "draft": "Balakrishna film receiving largely poor early audience reactions",
+    "evidence": "Dada Twitter review: Nandamuri Balakrishna's much-awaited Telugu action drama Dada hit theatres on December 24, 2026, but its early audience reactions have largely been poor.",
+    "expected": {
+     "sports_fan": 0.726,
+     "entertainment_fan": 0.891,
+     "current_affairs_fan": 0.739
+    }
+   },
+   "7A": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 0,
+    "crossings": 2,
+    "draft": "Community to which petitioner G Kodeeswaran belongs",
+    "evidence": "The petitions were filed by G Kodeeswaran, a government job aspirant belonging to the Kallar community, and T Venmani, a lawyer.",
+    "expected": {
+     "sports_fan": 0.305,
+     "entertainment_fan": 0.305,
+     "current_affairs_fan": 0.291
+    }
+   },
+   "8A": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 1,
+    "crossings": 2,
+    "draft": "India batter whose back spasm kept him off the field",
+    "evidence": "Ishan Kishan, whose 82 fired India to 192/8 vs Sri Lanka on Thursday, did not take the field in the second innings due to a back spasm while batting.",
+    "expected": {
+     "sports_fan": 0.908,
+     "entertainment_fan": 0.764,
+     "current_affairs_fan": 0.778
+    }
+   }
+  },
+  "expected_solved": {
+   "sports_fan": 5.53,
+   "entertainment_fan": 5.45,
+   "current_affairs_fan": 5.6
+  },
+  "chance_on_target": {
+   "sports_fan": 0.64,
+   "entertainment_fan": 0.63,
+   "current_affairs_fan": 0.59
+  }
+ },
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "moves": [
+    {
+     "word": "8A",
+     "guess": "KISHAN",
+     "right": true,
+     "letters_seen": "______",
+     "basis": "memory",
+     "confidence": 99,
+     "thought": "Kishan scored 82 despite the back spasm."
+    },
+    {
+     "word": "4A",
+     "guess": "RAHUL",
+     "right": true,
+     "letters_seen": "_____",
+     "basis": "headline",
+     "confidence": 99,
+     "thought": "Rahul Gandhi is the Congress leader in that headline."
+    },
+    {
+     "word": "1A",
+     "guess": "DHRUV",
+     "right": true,
+     "letters_seen": "_____",
+     "basis": "memory",
+     "confidence": 85,
+     "thought": "I remember Dhruv Negi won the badminton Nationals, and his first name fits five letters."
+    },
+    {
+     "word": "3D",
+     "guess": "VILLIERS",
+     "right": true,
+     "letters_seen": "V__L____",
+     "basis": "headline",
+     "confidence": 99,
+     "thought": "That’s AB de Villiers, and VILLIERS fits the pattern."
+    },
+    {
+     "word": "2D",
+     "guess": "RISHI",
+     "right": false,
+     "letters_seen": "R__H_",
+     "basis": "headline",
+     "confidence": 94,
+     "thought": "Rishi Kapoor fits the crossing letters and the birthday headline clue."
+    },
+    {
+     "word": "7A",
+     "guess": "CHAMAR",
+     "right": false,
+     "letters_seen": "_____R",
+     "basis": "headline",
+     "confidence": 20,
+     "thought": "The quota headline points to a caste community, but I’m not sure which one fits."
+    },
+    {
+     "word": "6D",
+     "guess": "DADA",
+     "right": true,
+     "letters_seen": "___A",
+     "basis": "headline",
+     "confidence": 90,
+     "thought": "The headline calls it Dada, and that fits the four-letter pattern."
+    },
+    {
+     "word": "7A",
+     "guess": "PALLAR",
+     "right": false,
+     "letters_seen": "_A___R",
+     "basis": "headline",
+     "confidence": 58,
+     "thought": "The conversion-quota headline points to the Pallar community, and it fits the pattern."
+    },
+    {
+     "word": "5D",
+     "guess": "PALLI",
+     "right": false,
+     "letters_seen": "____I",
+     "basis": "general",
+     "confidence": 58,
+     "thought": "Rekha Palli seems a plausible judge for the family-court ruling, and the name fits the final I."
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5,
+   "safety_nets": []
+  },
+  {
+   "persona": "entertainment_fan",
+   "moves": [
+    {
+     "word": "4A",
+     "guess": "RAHUL",
+     "right": true,
+     "letters_seen": "_____",
+     "basis": "headline",
+     "confidence": 99,
+     "thought": "The headline says Rahul Gandhi used “gaddar” again despite the warning."
+    },
+    {
+     "word": "6D",
+     "guess": "DADA",
+     "right": true,
+     "letters_seen": "____",
+     "basis": "memory",
+     "confidence": 100,
+     "thought": "The reviews and audience reactions both identify the film as Dada."
+    },
+    {
+     "word": "2D",
+     "guess": "REKHA",
+     "right": true,
+     "letters_seen": "___H_",
+     "basis": "general",
+     "confidence": 94,
+     "thought": "Rekha fits the five-letter pattern and is a veteran actor likely to attend the party."
+    },
+    {
+     "word": "3D",
+     "guess": "VILLIERS",
+     "right": true,
+     "letters_seen": "___L____",
+     "basis": "headline",
+     "confidence": 90,
+     "thought": "The Sonny Baker headline quotes AB de Villiers, and VILLIERS fits the eight-letter pattern."
+    },
+    {
+     "word": "1A",
+     "guess": "DHRUV",
+     "right": true,
+     "letters_seen": "__R_V",
+     "basis": "headline",
+     "confidence": 98,
+     "thought": "The badminton headline names Dhruv Negi, and it fits the crossing letters."
+    },
+    {
+     "word": "8A",
+     "guess": "KISHAN",
+     "right": true,
+     "letters_seen": "____A_",
+     "basis": "headline",
+     "confidence": 95,
+     "thought": "Kishan scored 82 despite a back spasm."
+    },
+    {
+     "word": "7A",
+     "guess": "PALLAR",
+     "right": false,
+     "letters_seen": "_A___R",
+     "basis": "headline",
+     "confidence": 62,
+     "thought": "The quota headline points to the Pallar community, and it fits the crossing pattern."
+    },
+    {
+     "word": "5D",
+     "guess": "DESAI",
+     "right": false,
+     "letters_seen": "____I",
+     "basis": "headline",
+     "confidence": 78,
+     "thought": "The Gujarat High Court story points to Justice Desai, and it fits the five letters."
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6,
+   "safety_nets": []
+  },
+  {
+   "persona": "current_affairs_fan",
+   "moves": [
+    {
+     "word": "4A",
+     "guess": "RAHUL",
+     "right": true,
+     "letters_seen": "_____",
+     "basis": "memory",
+     "confidence": 99,
+     "thought": "Rahul Gandhi said he would use “gaddar” again despite Akhilesh’s warning."
+    },
+    {
+     "word": "1A",
+     "guess": "DHRUV",
+     "right": true,
+     "letters_seen": "_____",
+     "basis": "headline",
+     "confidence": 85,
+     "thought": "The badminton headline names Uttarakhand shuttler Dhruv Negi."
+    },
+    {
+     "word": "2D",
+     "guess": "RISHI",
+     "right": false,
+     "letters_seen": "R__H_",
+     "basis": "headline",
+     "confidence": 92,
+     "thought": "Rishi Kapoor fits the pattern and is the veteran actor named in the birthday clue."
+    },
+    {
+     "word": "8A",
+     "guess": "KISHAN",
+     "right": true,
+     "letters_seen": "______",
+     "basis": "headline",
+     "confidence": 90,
+     "thought": "The headline about the 82 against Sri Lanka points to Kishan."
+    },
+    {
+     "word": "6D",
+     "guess": "DADA",
+     "right": true,
+     "letters_seen": "___A",
+     "basis": "headline",
+     "confidence": 94,
+     "thought": "The headline names the film Dada, and it fits the four-letter pattern."
+    },
+    {
+     "word": "3D",
+     "guess": "VILLIERS",
+     "right": true,
+     "letters_seen": "V__L____",
+     "basis": "headline",
+     "confidence": 98,
+     "thought": "The Sonny Baker headline quotes AB de Villiers, so VILLIERS fits."
+    },
+    {
+     "word": "7A",
+     "guess": "PALLAR",
+     "right": false,
+     "letters_seen": "_A___R",
+     "basis": "headline",
+     "confidence": 48,
+     "thought": "The Madras quota headline points to the Pallar community, and it fits the crossings."
+    },
+    {
+     "word": "5D",
+     "guess": "BAHRI",
+     "right": false,
+     "letters_seen": "____I",
+     "basis": "general",
+     "confidence": 42,
+     "thought": "Ritu Bahri fits the five-letter pattern and is a Punjab and Haryana High Court justice."
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5,
+   "safety_nets": []
+  }
+ ]
+}

@@ -1,0 +1,639 @@
+{
+ "puzzle": {
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-28",
+  "grid": [
+   "RANJI####",
+   "O####KING",
+   "B######A#",
+   "I#S#C##B#",
+   "N#U#H##A#",
+   "SALMAN#N#",
+   "O#E#R##I#",
+   "N###V##T#",
+   "###BIRLA#"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 1,
+    "answer": "RANJI",
+    "clue": "Trophy Akram cited when discussing India's enduring first-class system",
+    "topic": "sports",
+    "source": {
+     "title": "Wasim Akram: ‘Pakistan fans don’t watch India games anymore, it ruins their mood’",
+     "url": "https://indianexpress.com/article/sports/cricket/wasim-akram-pakistan-fans-dont-watch-india-ruins-mood-11024488/",
+     "published_date": "2026-12-28"
+    }
+   },
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 1,
+    "answer": "ROBINSON",
+    "clue": "England bowler who took three wickets in his comeback over at Lord's",
+    "topic": "sports",
+    "source": {
+     "title": "Ollie Robinson: from ‘I thought about retiring’ to No 1 Test bowler in the world",
+     "url": "https://indianexpress.com/article/sports/cricket/ollie-robinson-number-one-test-bowler-comeback-england-11023868/",
+     "published_date": "2026-12-28"
+    }
+   },
+   {
+    "id": "2A",
+    "direction": "across",
+    "row": 2,
+    "col": 6,
+    "answer": "KING",
+    "clue": "Shah Rukh Khan film that cleared Rs 300 crore worldwide despite mixed-to-poor reviews",
+    "topic": "entertainment",
+    "source": {
+     "title": "Siddharth Anand reacts to claims of paid negativity against King, calls Shah Rukh Khan ‘unshakable’",
+     "url": "https://indianexpress.com/article/entertainment/bollywood/siddharth-anand-reacts-to-claims-of-paid-negativity-against-shah-rukh-khan-film-king-11023691/",
+     "published_date": "2026-12-28"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 2,
+    "col": 8,
+    "answer": "NABANITA",
+    "clue": "Stunt performer who wrote that two seconds on screen can take years of work",
+    "topic": "entertainment",
+    "source": {
+     "title": "‘Years of hard work behind 2-minute scene’: Shah Rukh’s King co-star on Durga Puja scene being axed",
+     "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khans-king-co-star-on-removal-of-durga-puja-scene-after-backlash-years-of-dedication-11023577/",
+     "published_date": "2026-12-28"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 4,
+    "col": 3,
+    "answer": "SULE",
+    "clue": "MP billed as an academic on her party's New Year poster",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Is a third front a viable option in Maharashtra? What history shows",
+     "url": "https://indianexpress.com/article/political-pulse/maharashtra-third-front-politics-supriya-sule-bjp-shiv-sena-ncp-congress-11023264/",
+     "published_date": "2026-12-28"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 4,
+    "col": 5,
+    "answer": "CHARVI",
+    "clue": "Chess prodigy who came home from daycare pestering her parents to play",
+    "topic": "sports",
+    "source": {
+     "title": "143.2 Elo gain and 778 ranks climbed in 2 days! This 12-year-old Indian girl has set World Rapid Championship on fire",
+     "url": "https://indianexpress.com/article/sports/chess/charvi-143-elo-jump-world-rapid-championship-2026-istanbul-11023699/",
+     "published_date": "2026-12-28"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 6,
+    "col": 1,
+    "answer": "SALMAN",
+    "clue": "Star whose Maatrubhumi earned less than Antim despite a much bigger budget",
+    "topic": "entertainment",
+    "source": {
+     "title": "Apoorva Lakhia reacts to Salman Khan-starrer Maatrubhumi’s dismal Rs 55 crore box office haul",
+     "url": "https://indianexpress.com/article/entertainment/bollywood/apoorva-lakhia-reacts-to-rs-55-crore-bombing-of-salman-khan-film-maatrubhumi-11024376/",
+     "published_date": "2026-12-28"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 9,
+    "col": 4,
+    "answer": "BIRLA",
+    "clue": "Speaker who adjourned the Lok Sabha for 20 minutes after SP and DMK walkouts",
+    "topic": "current_affairs",
+    "source": {
+     "title": "‘Blessing in disguise’: Opposition finds brief common cause in ‘anti-quota remarks’",
+     "url": "https://indianexpress.com/article/political-pulse/parliament-opposition-protest-anti-reservation-remarks-bjp-leader-high-court-judge-congress-dmk-sp-11024565/",
+     "published_date": "2026-12-28"
+    }
+   }
+  ],
+  "plays": [
+   {
+    "persona": "sports_fan",
+    "attempts": [
+     {
+      "word": "5D",
+      "guess": "CHARVI"
+     },
+     {
+      "word": "6A",
+      "guess": "SALMAN"
+     },
+     {
+      "word": "1A",
+      "guess": "RANJI"
+     },
+     {
+      "word": "1D",
+      "guess": "ROBINSON"
+     },
+     {
+      "word": "2A",
+      "guess": "KING"
+     },
+     {
+      "word": "7A",
+      "guess": "BIRLA"
+     },
+     {
+      "word": "3D",
+      "guess": ""
+     },
+     {
+      "word": "4D",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 6
+   },
+   {
+    "persona": "entertainment_fan",
+    "attempts": [
+     {
+      "word": "3D",
+      "guess": "NABANITA"
+     },
+     {
+      "word": "6A",
+      "guess": "SALMAN"
+     },
+     {
+      "word": "1A",
+      "guess": "RANJI"
+     },
+     {
+      "word": "2A",
+      "guess": ""
+     },
+     {
+      "word": "1D",
+      "guess": "ROBINSON"
+     },
+     {
+      "word": "7A",
+      "guess": "BIRLA"
+     },
+     {
+      "word": "5D",
+      "guess": ""
+     },
+     {
+      "word": "4D",
+      "guess": "SULE"
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 6
+   },
+   {
+    "persona": "current_affairs_fan",
+    "attempts": [
+     {
+      "word": "6A",
+      "guess": "SALMAN"
+     },
+     {
+      "word": "1A",
+      "guess": "RANJI"
+     },
+     {
+      "word": "4D",
+      "guess": "SULE"
+     },
+     {
+      "word": "1D",
+      "guess": "ROBINSON"
+     },
+     {
+      "word": "2A",
+      "guess": "KING"
+     },
+     {
+      "word": "7A",
+      "guess": "BIRLA"
+     },
+     {
+      "word": "5D",
+      "guess": ""
+     },
+     {
+      "word": "3D",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 6
+   }
+  ]
+ },
+ "why": {
+  "candidates": {
+   "offered": 34,
+   "kept": 31,
+   "dropped": {
+    "same answer twice": 3
+   }
+  },
+  "rejected": [
+   {
+    "answer": "KINSHUK",
+    "level": "hard",
+    "clue": "Actor who learned at rehearsal that his father once sang for Shah Rukh Khan",
+    "why": "The story says Khan told Kinshuk during the rehearsal visit, but not that Kinshuk was hearing it for the first time."
+   },
+   {
+    "answer": "KINSHUK",
+    "level": "hard",
+    "clue": "Actor who played Kuljeet in Come Fall in Love",
+    "why": "The story says Kinshuk was cast as Kuljeet, not that he performed the role. Use “Actor cast as Kuljeet in Come Fall in Love.”"
+   },
+   {
+    "answer": "RANJI",
+    "level": "hard",
+    "clue": "First-class trophy Akram cited while contrasting India's continuity with Pakistan's system changes",
+    "why": "The story names the Ranji Trophy but does not explicitly identify it as a first-class trophy."
+   }
+  ],
+  "creator_version": 4,
+  "safety_nets": [],
+  "words": {
+   "1A": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 2,
+    "crossings": 1,
+    "draft": "Trophy Akram cited when discussing India's enduring first-class system",
+    "evidence": "The same trophies are running; take the Ranji Trophy, take the Syed Mushtaq Ali Trophy, and there are one or two more names,” Akram said before drawing comparisons with the scene back home in Pakistan.",
+    "expected": {
+     "sports_fan": 0.863,
+     "entertainment_fan": 0.715,
+     "current_affairs_fan": 0.615
+    }
+   },
+   "1D": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 1,
+    "crossings": 2,
+    "draft": "England bowler who rose to number one after considering retirement",
+    "evidence": "Ollie Robinson walked into the Centurion Test as the No 1 bowler in the ICC Test rankings, three days after he took the place.",
+    "expected": {
+     "sports_fan": 0.979,
+     "entertainment_fan": 0.954,
+     "current_affairs_fan": 0.935
+    }
+   },
+   "2A": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 2,
+    "crossings": 1,
+    "draft": "Shah Rukh Khan film that crossed Rs 300 crore worldwide",
+    "evidence": "Despite opening to mixed-to-poor reviews, Shah Rukh Khan's latest action entertainer King has crossed Rs 300 crore at the worldwide box office.",
+    "expected": {
+     "sports_fan": 0.961,
+     "entertainment_fan": 0.99,
+     "current_affairs_fan": 0.962
+    }
+   },
+   "3D": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 0,
+    "crossings": 2,
+    "draft": "Performer who called working with Shah Rukh a once-in-a-lifetime experience",
+    "evidence": "\"We are artists, and our job is to give 100% to every opportunity that comes our way. We put our heart, hard work, and dedication into everything we do,\" wrote Nabanita Choudhury, a stunt performer, on her Instagram handle on Sunday.",
+    "expected": {
+     "sports_fan": 0.319,
+     "entertainment_fan": 0.748,
+     "current_affairs_fan": 0.308
+    }
+   },
+   "4D": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 1,
+    "crossings": 1,
+    "draft": "Leader described as an academic on a poster at party headquarters",
+    "evidence": "The speculation gained further traction when NCP (SP) working president and Baramati MP Supriya Sule, shortly after the vote on December 1, floated the idea of bringing together parties outside the BJP and Congress.",
+    "expected": {
+     "sports_fan": 0.474,
+     "entertainment_fan": 0.582,
+     "current_affairs_fan": 0.783
+    }
+   },
+   "5D": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 0,
+    "crossings": 2,
+    "draft": "Young player whose parents recognised her potential after her Under-8 world title",
+    "evidence": "However, the biggest gain in the event so far belongs to 12-year-old Charvi Anilkumar.",
+    "expected": {
+     "sports_fan": 0.675,
+     "entertainment_fan": 0.433,
+     "current_affairs_fan": 0.321
+    }
+   },
+   "6A": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 2,
+    "crossings": 3,
+    "draft": "Star whose latest film grossed less than Rs 60 crore worldwide",
+    "evidence": "Salman Khan's box-office slump appears far from over, as his latest film, Maatrubhumi: May War Rest in Peace, turned out to be a massive disaster, grossing less than Rs 60 crore worldwide.",
+    "expected": {
+     "sports_fan": 0.966,
+     "entertainment_fan": 0.992,
+     "current_affairs_fan": 0.967
+    }
+   },
+   "7A": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 1,
+    "crossings": 2,
+    "draft": "Speaker to whom the DMK reiterated its demand concerning a Madras judge",
+    "evidence": "The DMK, meanwhile, approached Lok Sabha Speaker Om Birla to reiterate its demand for action on an impeachment motion against Madras High Court judge Justice G R Swaminathan.",
+    "expected": {
+     "sports_fan": 0.5,
+     "entertainment_fan": 0.607,
+     "current_affairs_fan": 0.8
+    }
+   }
+  },
+  "expected_solved": {
+   "sports_fan": 5.74,
+   "entertainment_fan": 6.02,
+   "current_affairs_fan": 5.69
+  },
+  "chance_on_target": {
+   "sports_fan": 0.64,
+   "entertainment_fan": 0.58,
+   "current_affairs_fan": 0.65
+  }
+ },
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "moves": [
+    {
+     "word": "5D",
+     "guess": "CHARVI",
+     "right": true,
+     "letters_seen": "______",
+     "basis": "memory",
+     "confidence": 90,
+     "thought": "Charvi is the young chess player from the story I read."
+    },
+    {
+     "word": "6A",
+     "guess": "SALMAN",
+     "right": true,
+     "letters_seen": "____A_",
+     "basis": "headline",
+     "confidence": 99,
+     "thought": "Maatrubhumi stars Salman Khan, and SALMAN fits the six-letter pattern."
+    },
+    {
+     "word": "1A",
+     "guess": "RANJI",
+     "right": true,
+     "letters_seen": "_____",
+     "basis": "general",
+     "confidence": 87,
+     "thought": "Ranji Trophy is the likely first-class trophy Akram meant."
+    },
+    {
+     "word": "1D",
+     "guess": "ROBINSON",
+     "right": true,
+     "letters_seen": "R____S__",
+     "basis": "memory",
+     "confidence": 91,
+     "thought": "Robinson is the England bowler I remember making a big comeback, and it fits the letters."
+    },
+    {
+     "word": "2A",
+     "guess": "KING",
+     "right": true,
+     "letters_seen": "____",
+     "basis": "headline",
+     "confidence": 98,
+     "thought": "The headline says King crossed Rs 300 crore worldwide."
+    },
+    {
+     "word": "7A",
+     "guess": "BIRLA",
+     "right": true,
+     "letters_seen": "_I___",
+     "basis": "general",
+     "confidence": 78,
+     "thought": "Om Birla is the Lok Sabha Speaker, and BIRLA fits the crossing letters."
+    },
+    {
+     "word": "3D",
+     "guess": "",
+     "right": false,
+     "letters_seen": "N______A",
+     "basis": "none",
+     "confidence": 0,
+     "thought": "I can’t reliably identify the stunt performer from the headline and crossings alone."
+    },
+    {
+     "word": "4D",
+     "guess": "",
+     "right": false,
+     "letters_seen": "__L_",
+     "basis": "none",
+     "confidence": 0,
+     "thought": "I can’t think of a four-letter answer that fits the crossing letters."
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6,
+   "safety_nets": []
+  },
+  {
+   "persona": "entertainment_fan",
+   "moves": [
+    {
+     "word": "3D",
+     "guess": "NABANITA",
+     "right": true,
+     "letters_seen": "________",
+     "basis": "memory",
+     "confidence": 98,
+     "thought": "I remember Nabanita Choudhury saying the scene took years of work."
+    },
+    {
+     "word": "6A",
+     "guess": "SALMAN",
+     "right": true,
+     "letters_seen": "______",
+     "basis": "general",
+     "confidence": 95,
+     "thought": "Maatrubhumi stars Salman Khan, and his name fits all six squares."
+    },
+    {
+     "word": "1A",
+     "guess": "RANJI",
+     "right": true,
+     "letters_seen": "_____",
+     "basis": "general",
+     "confidence": 90,
+     "thought": "Ranji Trophy is the first-class trophy that fits."
+    },
+    {
+     "word": "2A",
+     "guess": "",
+     "right": false,
+     "letters_seen": "__N_",
+     "basis": "none",
+     "confidence": 0,
+     "thought": "I can’t confidently identify a four-letter Shah Rukh film that fits the crossings."
+    },
+    {
+     "word": "1D",
+     "guess": "ROBINSON",
+     "right": true,
+     "letters_seen": "R____S__",
+     "basis": "headline",
+     "confidence": 92,
+     "thought": "Ollie Robinson is the England bowler mentioned in the headlines, and his name fits the pattern."
+    },
+    {
+     "word": "7A",
+     "guess": "BIRLA",
+     "right": true,
+     "letters_seen": "____A",
+     "basis": "general",
+     "confidence": 85,
+     "thought": "The Lok Sabha Speaker is Om Birla, and BIRLA fits the five letters and final A."
+    },
+    {
+     "word": "5D",
+     "guess": "",
+     "right": false,
+     "letters_seen": "__A__I",
+     "basis": "none",
+     "confidence": 0,
+     "thought": "I can’t confidently identify either answer from the clues and letters."
+    },
+    {
+     "word": "4D",
+     "guess": "SULE",
+     "right": true,
+     "letters_seen": "__L_",
+     "basis": "general",
+     "confidence": 38,
+     "thought": "Supriya Sule is an MP, and her surname fits the crossing letters."
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6,
+   "safety_nets": []
+  },
+  {
+   "persona": "current_affairs_fan",
+   "moves": [
+    {
+     "word": "6A",
+     "guess": "SALMAN",
+     "right": true,
+     "letters_seen": "______",
+     "basis": "headline",
+     "confidence": 99,
+     "thought": "Maatrubhumi starred Salman Khan, so that one feels certain."
+    },
+    {
+     "word": "1A",
+     "guess": "RANJI",
+     "right": true,
+     "letters_seen": "_____",
+     "basis": "general",
+     "confidence": 92,
+     "thought": "Akram was likely referring to the Ranji Trophy as an example of India’s deep first-class cricket system."
+    },
+    {
+     "word": "4D",
+     "guess": "SULE",
+     "right": true,
+     "letters_seen": "__L_",
+     "basis": "general",
+     "confidence": 78,
+     "thought": "Supriya Sule fits the four-letter pattern and the MP clue."
+    },
+    {
+     "word": "1D",
+     "guess": "ROBINSON",
+     "right": true,
+     "letters_seen": "R____S__",
+     "basis": "headline",
+     "confidence": 95,
+     "thought": "Robinson fits the crossing pattern, and I remember the headline about his return to the new ball."
+    },
+    {
+     "word": "2A",
+     "guess": "KING",
+     "right": true,
+     "letters_seen": "____",
+     "basis": "headline",
+     "confidence": 92,
+     "thought": "The Shah Rukh Khan film in the headline is King."
+    },
+    {
+     "word": "7A",
+     "guess": "BIRLA",
+     "right": true,
+     "letters_seen": "_____",
+     "basis": "general",
+     "confidence": 65,
+     "thought": "Om Birla is the Lok Sabha Speaker, and Birla fits the five letters."
+    },
+    {
+     "word": "5D",
+     "guess": "",
+     "right": false,
+     "letters_seen": "__A__I",
+     "basis": "none",
+     "confidence": 0,
+     "thought": "I can’t place the chess prodigy’s name confidently from the clue and crossings."
+    },
+    {
+     "word": "3D",
+     "guess": "",
+     "right": false,
+     "letters_seen": "N______A",
+     "basis": "none",
+     "confidence": 0,
+     "thought": "I can’t place the performer’s name from that headline."
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6,
+   "safety_nets": []
+  }
+ ]
+}

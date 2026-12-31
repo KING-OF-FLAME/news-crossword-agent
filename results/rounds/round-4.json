@@ -1,0 +1,633 @@
+{
+ "puzzle": {
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-27",
+  "grid": [
+   "#########",
+   "PIYUSH###",
+   "U###A#D##",
+   "N#G#L#E#P",
+   "E#U#M#G#I",
+   "##KHARMAS",
+   "##E#N#A#T",
+   "##S###D#E",
+   "#THANDAV#"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 2,
+    "col": 1,
+    "answer": "PIYUSH",
+    "clue": "Actor who recalled earning nothing in theatre while his architect wife worked",
+    "topic": "entertainment",
+    "source": {
+     "title": "Piyush Mishra on why he quit theatre after 20 years: ‘Left ideology ruined my mind’",
+     "url": "https://indianexpress.com/article/entertainment/bollywood/the-great-indian-kapil-show-piyush-mishra-on-why-he-quit-theatre-after-20-years-11022627/",
+     "published_date": "2026-12-27"
+    }
+   },
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 2,
+    "col": 1,
+    "answer": "PUNE",
+    "clue": "City where 15-year-old Vaibhav Sooryavanshi smashed 66 off 25 balls against Sri Lanka",
+    "topic": "sports",
+    "source": {
+     "title": "Vaibhav Sooryavanshi has the shots, but the real deal is his temperament",
+     "url": "https://indianexpress.com/article/sports/cricket/vaibhav-sooryavanshi-shots-but-real-deal-temperament-11023133/",
+     "published_date": "2026-12-27"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 2,
+    "col": 5,
+    "answer": "SALMAN",
+    "clue": "Star who cut his 61st birthday cake with the Monster makers",
+    "topic": "entertainment",
+    "source": {
+     "title": "Salman Khan cuts birthday cake with Monster makers; Nayanthara calls him her ‘favourite human’",
+     "url": "https://indianexpress.com/article/entertainment/bollywood/salman-khan-cuts-birthday-cake-with-monster-makers-nayanthara-favourite-human-11022879/",
+     "published_date": "2026-12-27"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 3,
+    "col": 7,
+    "answer": "DEGMADA",
+    "clue": "Temple near the handover where police caught two women accepting Rs 5 lakh",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Private chats, Rs 15 lakh demand and a police trap: Two women held for blackmailing ex-Gujarat BJP MLA",
+     "url": "https://indianexpress.com/article/cities/ahmedabad/mahisagar-extortion-trap-former-bjp-mla-jignesh-sevak-two-women-arrested-11023127/",
+     "published_date": "2026-12-27"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 4,
+    "col": 3,
+    "answer": "GUKESH",
+    "clue": "Chess star second in 2026 prize money after just six events",
+    "topic": "sports",
+    "source": {
+     "title": "Gukesh out-earned Magnus Carlsen, Pragg to end 2nd in 2026 prize money list",
+     "url": "https://indianexpress.com/article/sports/chess/gukesh-out-earned-magnus-carlsen-pragg-2026-prize-money-list-11023117/",
+     "published_date": "2026-12-27"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 4,
+    "col": 9,
+    "answer": "PISTE",
+    "clue": "Strip a fencer returned to after practice to shoot reels",
+    "topic": "sports",
+    "source": {
+     "title": "I had to become an influencer to afford being a fencer. Now, I’m calling it quits",
+     "url": "https://indianexpress.com/article/sports/jyotika-dutta-retirement-fencing-epee-instagram-influencer-olympics-11022428/",
+     "published_date": "2026-12-27"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 6,
+    "col": 3,
+    "answer": "KHARMAS",
+    "clue": "Inauspicious month that Bihar Congress is waiting out before its yatra",
+    "topic": "current_affairs",
+    "source": {
+     "title": "After RJD rift, Bihar Congress looks to reclaim political ground with yatra",
+     "url": "https://indianexpress.com/article/india/bihar-congress-to-launch-yatra-after-january-15-over-delimitation-law-and-rjd-alliance-rift-11022921/",
+     "published_date": "2026-12-27"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 9,
+    "col": 2,
+    "answer": "THANDAV",
+    "clue": "Finalist who went from the secret room to the Ticket to Finale",
+    "topic": "entertainment",
+    "source": {
+     "title": "Bigg Boss Kannada 13 Winner is Dhanush, reveals SCREEN poll",
+     "url": "https://indianexpress.com/article/entertainment/regional/bigg-boss-kannada-13-winner-is-dhanush-reveals-screen-poll-11020002/",
+     "published_date": "2026-12-27"
+    }
+   }
+  ],
+  "plays": [
+   {
+    "persona": "sports_fan",
+    "attempts": [
+     {
+      "word": "1D",
+      "guess": "PUNE"
+     },
+     {
+      "word": "1A",
+      "guess": "PIYUSH"
+     },
+     {
+      "word": "4D",
+      "guess": "GUKESH"
+     },
+     {
+      "word": "2D",
+      "guess": "SALMAN"
+     },
+     {
+      "word": "6A",
+      "guess": "KHARMAS"
+     },
+     {
+      "word": "5D",
+      "guess": "PISTE"
+     },
+     {
+      "word": "7A",
+      "guess": "SHAHBAZ"
+     },
+     {
+      "word": "3D",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 6
+   },
+   {
+    "persona": "entertainment_fan",
+    "attempts": [
+     {
+      "word": "2D",
+      "guess": "SALMAN"
+     },
+     {
+      "word": "1A",
+      "guess": "PIYUSH"
+     },
+     {
+      "word": "6A",
+      "guess": "KHARMAS"
+     },
+     {
+      "word": "4D",
+      "guess": "GUKESH"
+     },
+     {
+      "word": "5D",
+      "guess": "PISTE"
+     },
+     {
+      "word": "1D",
+      "guess": "PUNE"
+     },
+     {
+      "word": "7A",
+      "guess": "THANDAV"
+     },
+     {
+      "word": "3D",
+      "guess": "NARMADA"
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7
+   },
+   {
+    "persona": "current_affairs_fan",
+    "attempts": [
+     {
+      "word": "5D",
+      "guess": "PISTE"
+     },
+     {
+      "word": "2D",
+      "guess": "SALMAN"
+     },
+     {
+      "word": "1A",
+      "guess": "PIYUSH"
+     },
+     {
+      "word": "6A",
+      "guess": "KHARMAS"
+     },
+     {
+      "word": "4D",
+      "guess": "GUKESH"
+     },
+     {
+      "word": "1D",
+      "guess": "PUNE"
+     },
+     {
+      "word": "7A",
+      "guess": "SHAHBAZ"
+     },
+     {
+      "word": "3D",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 6
+   }
+  ]
+ },
+ "why": {
+  "candidates": {
+   "offered": 40,
+   "kept": 37,
+   "dropped": {
+    "same answer twice": 3
+   }
+  },
+  "rejected": [
+   {
+    "answer": "YATRA",
+    "level": "easy",
+    "clue": "Bihar Congress journey planned for after the inauspicious month of Kharmas",
+    "why": "“Journey” is an English translation of “yatra.”"
+   },
+   {
+    "answer": "YATRA",
+    "level": "easy",
+    "clue": "Bihar Congress journey planned after January 15",
+    "why": "“Journey” is a translation of “yatra.”"
+   }
+  ],
+  "creator_version": 3,
+  "safety_nets": [],
+  "words": {
+   "1A": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 1,
+    "crossings": 2,
+    "draft": "Actor who discussed quitting theatre after 20 years",
+    "evidence": "Piyush Mishra on why he quit theatre after 20 years: ‘Left ideology ruined my mind’",
+    "expected": {
+     "sports_fan": 0.932,
+     "entertainment_fan": 0.981,
+     "current_affairs_fan": 0.934
+    }
+   },
+   "1D": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 2,
+    "crossings": 1,
+    "draft": "City where Vaibhav hit 66 against Sri Lanka",
+    "evidence": "Before India’s final men’s international match in Pune on Sunday, Vaibhav Sooryavanshi had offered glimpses of what he could do in home conditions, with blistering cameos in Rajkot and Cuttack.",
+    "expected": {
+     "sports_fan": 0.985,
+     "entertainment_fan": 0.965,
+     "current_affairs_fan": 0.957
+    }
+   },
+   "2D": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 2,
+    "crossings": 2,
+    "draft": "Superstar who celebrated his 61st birthday with the Monster makers",
+    "evidence": "Superstar Salman Khan celebrated his 61st birthday on Sunday (December 27) with Monster director Vamshi Paidipally and producer Dil Raju.",
+    "expected": {
+     "sports_fan": 0.958,
+     "entertainment_fan": 0.988,
+     "current_affairs_fan": 0.959
+    }
+   },
+   "3D": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 0,
+    "crossings": 2,
+    "draft": "Temple near the Mahi river bridge on the Modasa road",
+    "evidence": "Police caught the two accepting Rs 5 lakh in cash during a trap near Degmada temple, following which they were remanded to judicial custody at Santrampur jail.",
+    "expected": {
+     "sports_fan": 0.301,
+     "entertainment_fan": 0.362,
+     "current_affairs_fan": 0.631
+    }
+   },
+   "4D": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 2,
+    "crossings": 2,
+    "draft": "Indian chess star second on the 2026 prize money list",
+    "evidence": "Former world champion D Gukesh has emerged as the second highest money maker in 2026, behind Javokhir Sindarov, the man who replaced him on the throne in Geneva earlier this month.",
+    "expected": {
+     "sports_fan": 0.986,
+     "entertainment_fan": 0.966,
+     "current_affairs_fan": 0.959
+    }
+   },
+   "5D": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 0,
+    "crossings": 1,
+    "draft": "Strip an athlete returned to after coaches frowned at phone use",
+    "evidence": "Some of my coaches would frown if I used my phone during training, so I waited for the sessions to get over before returning to the piste – the strip on which we fence – and shooting reels.",
+    "expected": {
+     "sports_fan": 0.624,
+     "entertainment_fan": 0.351,
+     "current_affairs_fan": 0.281
+    }
+   },
+   "6A": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 1,
+    "crossings": 4,
+    "draft": "Month after which the state Congress plans to reach voters",
+    "evidence": "The party is now gearing up to embark on a yatra after January 15, which marks the end of the inauspicious month of Kharmas.",
+    "expected": {
+     "sports_fan": 0.477,
+     "entertainment_fan": 0.545,
+     "current_affairs_fan": 0.778
+    }
+   },
+   "7A": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 0,
+    "crossings": 2,
+    "draft": "Finalist tied with Yashas at 15.4% in the fan poll",
+    "evidence": "Thandav emerged as a strong competitor in tasks and eventually won the Ticket to Finale.",
+    "expected": {
+     "sports_fan": 0.301,
+     "entertainment_fan": 0.693,
+     "current_affairs_fan": 0.291
+    }
+   }
+  },
+  "expected_solved": {
+   "sports_fan": 5.56,
+   "entertainment_fan": 5.85,
+   "current_affairs_fan": 5.79
+  },
+  "chance_on_target": {
+   "sports_fan": 0.68,
+   "entertainment_fan": 0.66,
+   "current_affairs_fan": 0.67
+  }
+ },
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "moves": [
+    {
+     "word": "1D",
+     "guess": "PUNE",
+     "right": true,
+     "letters_seen": "____",
+     "basis": "memory",
+     "confidence": 99,
+     "thought": "The match was the third T20I in Pune."
+    },
+    {
+     "word": "1A",
+     "guess": "PIYUSH",
+     "right": true,
+     "letters_seen": "P_____",
+     "basis": "headline",
+     "confidence": 82,
+     "thought": "Piyush Mishra is the theatre story I remember from the headlines."
+    },
+    {
+     "word": "4D",
+     "guess": "GUKESH",
+     "right": true,
+     "letters_seen": "______",
+     "basis": "memory",
+     "confidence": 99,
+     "thought": "Gukesh was second on the prize-money list after just six events."
+    },
+    {
+     "word": "2D",
+     "guess": "SALMAN",
+     "right": true,
+     "letters_seen": "S_____",
+     "basis": "headline",
+     "confidence": 99,
+     "thought": "The birthday-cake headline says Salman Khan, and SALMAN fits six letters."
+    },
+    {
+     "word": "6A",
+     "guess": "KHARMAS",
+     "right": true,
+     "letters_seen": "K_A____",
+     "basis": "general",
+     "confidence": 92,
+     "thought": "Kharmas is the inauspicious month, and it fits the K and A already in the grid."
+    },
+    {
+     "word": "5D",
+     "guess": "PISTE",
+     "right": true,
+     "letters_seen": "__S__",
+     "basis": "memory",
+     "confidence": 96,
+     "thought": "The strip used for fencing is called a piste, which fits the crossing letters."
+    },
+    {
+     "word": "7A",
+     "guess": "SHAHBAZ",
+     "right": false,
+     "letters_seen": "_H_____",
+     "basis": "general",
+     "confidence": 36,
+     "thought": "Shahbaz seems plausible for the finalist clue, and it fits the crossing pattern."
+    },
+    {
+     "word": "3D",
+     "guess": "",
+     "right": false,
+     "letters_seen": "___M___",
+     "basis": "none",
+     "confidence": 0,
+     "thought": "I can’t identify the temple from the details I have."
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6,
+   "safety_nets": []
+  },
+  {
+   "persona": "entertainment_fan",
+   "moves": [
+    {
+     "word": "2D",
+     "guess": "SALMAN",
+     "right": true,
+     "letters_seen": "______",
+     "basis": "memory",
+     "confidence": 100,
+     "thought": "The birthday story said Salman celebrated turning 61 with the Monster makers."
+    },
+    {
+     "word": "1A",
+     "guess": "PIYUSH",
+     "right": true,
+     "letters_seen": "____S_",
+     "basis": "memory",
+     "confidence": 98,
+     "thought": "Piyush Mishra said his wife supported the family while he did theatre."
+    },
+    {
+     "word": "6A",
+     "guess": "KHARMAS",
+     "right": true,
+     "letters_seen": "__A____",
+     "basis": "general",
+     "confidence": 91,
+     "thought": "Kharmas is the inauspicious month mentioned in connection with Bihar Congress’s yatra."
+    },
+    {
+     "word": "4D",
+     "guess": "GUKESH",
+     "right": true,
+     "letters_seen": "__K___",
+     "basis": "headline",
+     "confidence": 98,
+     "thought": "The headline says Gukesh ended second in the prize money list, and it fits the crossing letters."
+    },
+    {
+     "word": "5D",
+     "guess": "PISTE",
+     "right": true,
+     "letters_seen": "__S__",
+     "basis": "general",
+     "confidence": 92,
+     "thought": "A fencing strip is called a piste, and it fits the letters."
+    },
+    {
+     "word": "1D",
+     "guess": "PUNE",
+     "right": true,
+     "letters_seen": "P___",
+     "basis": "general",
+     "confidence": 92,
+     "thought": "Pune fits the four letters and seems the likely venue for that match."
+    },
+    {
+     "word": "7A",
+     "guess": "THANDAV",
+     "right": true,
+     "letters_seen": "_H_____",
+     "basis": "headline",
+     "confidence": 82,
+     "thought": "Thandav fits the seven-letter pattern and was one of the Bigg Boss finalists."
+    },
+    {
+     "word": "3D",
+     "guess": "NARMADA",
+     "right": false,
+     "letters_seen": "___M__A",
+     "basis": "letters",
+     "confidence": 35,
+     "thought": "Narmada fits the crossing letters, though I’m not sure it’s the temple name."
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7,
+   "safety_nets": []
+  },
+  {
+   "persona": "current_affairs_fan",
+   "moves": [
+    {
+     "word": "5D",
+     "guess": "PISTE",
+     "right": true,
+     "letters_seen": "_____",
+     "basis": "general",
+     "confidence": 91,
+     "thought": "A fencer practices on a piste, then could return there to shoot reels."
+    },
+    {
+     "word": "2D",
+     "guess": "SALMAN",
+     "right": true,
+     "letters_seen": "______",
+     "basis": "headline",
+     "confidence": 99,
+     "thought": "The birthday-cake headline says Salman Khan."
+    },
+    {
+     "word": "1A",
+     "guess": "PIYUSH",
+     "right": true,
+     "letters_seen": "____S_",
+     "basis": "headline",
+     "confidence": 92,
+     "thought": "Piyush Mishra is the actor in the headline, and his name fits six letters."
+    },
+    {
+     "word": "6A",
+     "guess": "KHARMAS",
+     "right": true,
+     "letters_seen": "__A___S",
+     "basis": "general",
+     "confidence": 92,
+     "thought": "Kharmas is the inauspicious period ending around mid-January, and it fits the crossings."
+    },
+    {
+     "word": "4D",
+     "guess": "GUKESH",
+     "right": true,
+     "letters_seen": "__K___",
+     "basis": "headline",
+     "confidence": 98,
+     "thought": "Gukesh was second on the prize-money list, and the K fits."
+    },
+    {
+     "word": "1D",
+     "guess": "PUNE",
+     "right": true,
+     "letters_seen": "P___",
+     "basis": "general",
+     "confidence": 57,
+     "thought": "Pune fits the letters and seems the likeliest city for that match."
+    },
+    {
+     "word": "7A",
+     "guess": "SHAHBAZ",
+     "right": false,
+     "letters_seen": "_H_____",
+     "basis": "general",
+     "confidence": 35,
+     "thought": "Shahbaz fits the pattern, though I’m not certain he’s the finalist described."
+    },
+    {
+     "word": "3D",
+     "guess": "",
+     "right": false,
+     "letters_seen": "___M___",
+     "basis": "none",
+     "confidence": 0,
+     "thought": "I can’t recall the temple’s name, and the crossing letters aren’t enough to pin it down."
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6,
+   "safety_nets": []
+  }
+ ]
+}

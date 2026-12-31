@@ -1,0 +1,49 @@
+{
+ "train": {
+  "usd": 0.8742,
+  "by_step": {
+   "creator_proposes": {
+    "calls": 20,
+    "from_disk": 0,
+    "tokens_in": 104433,
+    "tokens_out": 24439,
+    "usd": 0.22663
+   },
+   "creator_edits": {
+    "calls": 14,
+    "from_disk": 0,
+    "tokens_in": 64287,
+    "tokens_out": 10089,
+    "usd": 0.22946
+   },
+   "creator_checks": {
+    "calls": 25,
+    "from_disk": 0,
+    "tokens_in": 75049,
+    "tokens_out": 18322,
+    "usd": 0.33332
+   },
+   "player_reads": {
+    "calls": 15,
+    "from_disk": 0,
+    "tokens_in": 145553,
+    "tokens_out": 12070,
+    "usd": 0.02057
+   },
+   "player_moves": {
+    "calls": 122,
+    "from_disk": 0,
+    "tokens_in": 266246,
+    "tokens_out": 36628,
+    "usd": 0.04494
+   },
+   "creator_reflects": {
+    "calls": 5,
+    "from_disk": 0,
+    "tokens_in": 10795,
+    "tokens_out": 1686,
+    "usd": 0.01922
+   }
+  }
+ }
+}

@@ -1,0 +1,969 @@
+{
+ "days": [
+  "2026-12-22",
+  "2026-12-23"
+ ],
+ "judge": "gpt-6.2-sol",
+ "bar": {
+  "true_to_story": 0.95,
+  "fair": 0.85,
+  "nice": 3.5
+ },
+ "steps": [
+  {
+   "creator": "terra",
+   "wording": "c3672767",
+   "about": "the middle model does everything",
+   "usd_per_puzzle": 0.073,
+   "safety_nets": [],
+   "clues": 16,
+   "true_to_story": 0.875,
+   "fair": 1.0,
+   "nice": 3.12,
+   "good_enough": false,
+   "why_not": "true_to_story, nice",
+   "judged": [
+    {
+     "answer": "KARUPPU",
+     "clue": "May blockbuster that became its lead actor's highest-grossing film",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "ROHIT",
+     "clue": "Cricketer whose proposed return as India captain for Zimbabwe was dropped",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 2,
+     "reason": "“For Zimbabwe” should be “against Zimbabwe.”"
+    },
+    {
+     "answer": "POTTERY",
+     "clue": "Ceramics found alongside the two skeletons in Tamil Nadu",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "ROHINI",
+     "clue": "District with 88 parks in the camera plan and 36 poles worked on",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 2,
+     "reason": "“Poles worked on” is clunky and vague."
+    },
+    {
+     "answer": "SCOUT",
+     "clue": "Gamer who placed third on Bigg Boss 20 but earned a higher fee than the winner",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 4,
+     "reason": ""
+    },
+    {
+     "answer": "SHAH",
+     "clue": "Actor who said he would never take up a film like Dhurandhar",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "ANIL",
+     "clue": "Actor criticised for saying he couldn't fake English at a roundtable",
+     "true_to_story": false,
+     "fair": true,
+     "gives_away": false,
+     "nice": 2,
+     "reason": "He said he couldn’t “fake it,” not that he couldn’t “fake English.”"
+    },
+    {
+     "answer": "NISHU",
+     "clue": "Wrestler whose 6-7 trials loss became a confidence boost",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 4,
+     "reason": ""
+    },
+    {
+     "answer": "JAWAN",
+     "clue": "Film released five months after the star's spy thriller Pathaan",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "KARAN",
+     "clue": "Filmmaker who posted about seniority and respect amid the Dhurandhar row",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "EARWAX",
+     "clue": "Reason an Agniveer candidate was rejected despite having normal hearing",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 5,
+     "reason": ""
+    },
+    {
+     "answer": "ANAND",
+     "clue": "FIDE deputy president who called his home city's tour opener special",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "DANGAL",
+     "clue": "Wrestling drama whose China run brought in Rs 1,305 crore",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": true,
+     "nice": 3,
+     "reason": "“Wrestling” effectively translates the title."
+    },
+    {
+     "answer": "AXAR",
+     "clue": "Bowler who took four wickets while three teammates took one apiece",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "SONIA",
+     "clue": "Congress leader whose voter list row prompted a 1982 clipping to resurface",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 4,
+     "reason": ""
+    },
+    {
+     "answer": "SOOD",
+     "clue": "Minister who said universities must disclose complete course fees at admission",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    }
+   ]
+  },
+  {
+   "creator": "terra+sol",
+   "wording": "c3672767",
+   "about": "the middle model finds the words, the strong one edits and checks the clues",
+   "usd_per_puzzle": 0.102,
+   "safety_nets": [],
+   "clues": 16,
+   "true_to_story": 1.0,
+   "fair": 1.0,
+   "nice": 3.5,
+   "good_enough": true,
+   "why_not": "",
+   "judged": [
+    {
+     "answer": "KARUPPU",
+     "clue": "May 15 comeback film that crossed Rs 310 crore worldwide",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "ROHIT",
+     "clue": "Former India skipper whose proposed ODI captaincy comeback against Zimbabwe was shelved",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "POTTERY",
+     "clue": "Ceramic ware unearthed beside two skeletons with partly bent knees in Tamil Nadu",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 4,
+     "reason": ""
+    },
+    {
+     "answer": "ROHINI",
+     "clue": "District two poles ahead of South in digging for park cameras",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 4,
+     "reason": ""
+    },
+    {
+     "answer": "SCOUT",
+     "clue": "Gamer who finished third on Bigg Boss 20",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 2,
+     "reason": "Drops OP from the gamer’s handle."
+    },
+    {
+     "answer": "SHAH",
+     "clue": "Actor who said he would never take up a film like Dhurandhar",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "ANIL",
+     "clue": "Roundtable actor who said he couldn't \"fake it\" when asked for more English",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 4,
+     "reason": ""
+    },
+    {
+     "answer": "NISHU",
+     "clue": "Wrestler who took confidence from a 6-7 trials loss to Phogat",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 4,
+     "reason": ""
+    },
+    {
+     "answer": "JAWAN",
+     "clue": "Action thriller whose Rs 40.75 crore opening-day presales topped Pathaan's",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "KARAN",
+     "clue": "Filmmaker who said respect deserves seniority too amid the Dhurandhar row",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 4,
+     "reason": ""
+    },
+    {
+     "answer": "EARWAX",
+     "clue": "Buildup that disqualified an Agniveer applicant later found to have zero hearing loss",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 4,
+     "reason": ""
+    },
+    {
+     "answer": "ANAND",
+     "clue": "Five-time champion welcoming the chess tour to Chennai, where Carlsen dethroned him",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 5,
+     "reason": ""
+    },
+    {
+     "answer": "DANGAL",
+     "clue": "Aamir Khan wrestling drama that made Rs 1,305 crore in China alone",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "AXAR",
+     "clue": "Bowler who took half the wickets in Sri Lanka's 168 for eight",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 4,
+     "reason": ""
+    },
+    {
+     "answer": "SONIA",
+     "clue": "Congress leader defended in the voter list row with a 44-year-old clipping",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "SOOD",
+     "clue": "Minister who said the new reservation would leave Delhi's 85% quota untouched",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    }
+   ]
+  }
+ ],
+ "use": "terra+sol",
+ "earlier": [
+  {
+   "creator": "luna",
+   "about": "the cheapest model does everything",
+   "usd_per_puzzle": 0.0074,
+   "safety_nets": [],
+   "clues": 16,
+   "true_to_story": 0.812,
+   "fair": 0.938,
+   "nice": 3.0,
+   "good_enough": false,
+   "why_not": "true_to_story, nice",
+   "judged": [
+    {
+     "answer": "PATHAAN",
+     "clue": "Which Shah Rukh Khan spy thriller had Rs 32.01 crore in advance sales?",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "FORTIS",
+     "clue": "Doctors there cleared the donor after medical tests and counselling.",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 2,
+     "reason": "“There” is vague; the hospital’s full name is Fortis Escorts."
+    },
+    {
+     "answer": "RATNA",
+     "clue": "Actor Pathak, whom Shah told his father about.",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 2,
+     "reason": "Awkward comma; omits the distinctive graveside setting."
+    },
+    {
+     "answer": "ROHIT",
+     "clue": "Former India skipper considered for the Zimbabwe ODI captaincy.",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "RAHMAN",
+     "clue": "Oscar-winning composer who said good tunes can cool angry directors.",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 5,
+     "reason": ""
+    },
+    {
+     "answer": "NISHU",
+     "clue": "Wrestler who won the women’s 53kg national title on Monday.",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "TENKASI",
+     "clue": "The archaeological site sits about 64 kilometres from this district town.",
+     "true_to_story": false,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": "The distance is stated, but Tenkasi isn’t identified as a district town."
+    },
+    {
+     "answer": "KARUPPU",
+     "clue": "Its success marked a thundering comeback after several underwhelming releases.",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "ATISHI",
+     "clue": "The Speaker alleged she and colleagues told him to stay within his limits.",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "VANGA",
+     "clue": "This filmmaker posted about actors rehearsing rejection speeches.",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 4,
+     "reason": ""
+    },
+    {
+     "answer": "SUMIT",
+     "clue": "After training, he learned to use his hands more during attacks.",
+     "true_to_story": true,
+     "fair": false,
+     "gives_away": false,
+     "nice": 2,
+     "reason": "KUMAR also fits."
+    },
+    {
+     "answer": "MULTAN",
+     "clue": "Pakistan city whose franchise signed Steve Smith for three years.",
+     "true_to_story": false,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": "The story names the franchise but doesn't identify Multan as a city."
+    },
+    {
+     "answer": "DON",
+     "clue": "In this Shah Rukh Khan film, a plane becomes a battleground.",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 4,
+     "reason": ""
+    },
+    {
+     "answer": "DANGAL",
+     "clue": "Which Indian film remains the only one to cross Rs 2,000 crore?",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "SONIA",
+     "clue": "The Congress leader at the centre of an old voter-roll dispute.",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "PATHAAN",
+     "clue": "Its return-to-the-big-screen buzz helped build momentum for Jawan.",
+     "true_to_story": false,
+     "fair": true,
+     "gives_away": false,
+     "nice": 2,
+     "reason": "Shah Rukh returned, not the film; the story credits Pathaan's momentum, not specifically its pre-release buzz."
+    }
+   ]
+  },
+  {
+   "creator": "luna-high",
+   "about": "the cheapest model, but it thinks longer",
+   "usd_per_puzzle": 0.0258,
+   "safety_nets": [],
+   "clues": 16,
+   "true_to_story": 0.875,
+   "fair": 0.938,
+   "nice": 2.81,
+   "good_enough": false,
+   "why_not": "true_to_story, nice",
+   "judged": [
+    {
+     "answer": "CAMERAS",
+     "clue": "Police plan thousands of these across public gardens by January 26.",
+     "true_to_story": false,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": "The story says public parks, not gardens."
+    },
+    {
+     "answer": "CRAWFORD",
+     "clue": "The court's amenities dispute concerned traders moved beneath this bazaar.",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "MITHUN",
+     "clue": "The veteran actor assured Shah Rukh his film would get a smooth release.",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "RAMIZ",
+     "clue": "Former Pakistan captain weighed in on the IPL–PSL rivalry.",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "SUHANA",
+     "clue": "Shah Rukh Khan's daughter makes her theatrical debut in the thriller.",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "ANTIM",
+     "clue": "The new champion hopes to face her after winning the national title.",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 2,
+     "reason": "Vague champion; awkward timing of “after winning.”"
+    },
+    {
+     "answer": "QAZI",
+     "clue": "The singer finished first runner-up to Yung DSA on Bigg Boss 20.",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "DEFERRED",
+     "clue": "Insufficient material can prompt this pause while officials seek details.",
+     "true_to_story": true,
+     "fair": false,
+     "gives_away": false,
+     "nice": 2,
+     "reason": "“This pause” calls for a noun, not DEFERRED."
+    },
+    {
+     "answer": "FARAH",
+     "clue": "The vlogger eventually blurts out the reality show's January date.",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 4,
+     "reason": ""
+    },
+    {
+     "answer": "IYER",
+     "clue": "Named captain of India's three-match ODI series against Zimbabwe.",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "YANDRO",
+     "clue": "His pupil says the coach boosted tactical awareness and confidence.",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 2,
+     "reason": "Clunky shift from “his” to “the coach.”"
+    },
+    {
+     "answer": "BABITA",
+     "clue": "The Haryanvi athlete was a daughter of Mahavir Phogat.",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 2,
+     "reason": "“Was a daughter” is awkward."
+    },
+    {
+     "answer": "MANDHANA",
+     "clue": "India’s new captain hit 137 against South Africa in her latest ODI.",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "MANN",
+     "clue": "His government reports 547 clinics offering opioid treatment and counselling.",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "SONIA",
+     "clue": "Congress says this leader's name was deleted from Delhi's 1982 voter rolls.",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "EARWAX",
+     "clue": "Delhi High Court overturned an Army recruit's rejection over this buildup.",
+     "true_to_story": false,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": "He was an applicant, not yet a recruit."
+    }
+   ]
+  },
+  {
+   "creator": "luna+terra",
+   "about": "the cheapest model writes, a stronger one checks the facts",
+   "usd_per_puzzle": 0.0421,
+   "safety_nets": [],
+   "clues": 16,
+   "true_to_story": 0.75,
+   "fair": 1.0,
+   "nice": 2.75,
+   "good_enough": false,
+   "why_not": "true_to_story, nice",
+   "judged": [
+    {
+     "answer": "CAMERAS",
+     "clue": "Police plan thousands of these across public gardens by January 26.",
+     "true_to_story": false,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": "The story specifies parks, not gardens."
+    },
+    {
+     "answer": "CRAWFORD",
+     "clue": "The court's amenities dispute concerned traders moved beneath this bazaar.",
+     "true_to_story": false,
+     "fair": true,
+     "gives_away": false,
+     "nice": 2,
+     "reason": "The story reports a disputed relocation, not a completed move."
+    },
+    {
+     "answer": "MITHUN",
+     "clue": "The veteran actor assured Shah Rukh his film would get a smooth release.",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "RAMIZ",
+     "clue": "Former Pakistan captain weighed in on the IPL–PSL rivalry.",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "SHAH",
+     "clue": "Veteran actor who said he would refuse a role in Dhurandhar.",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "ANTIM",
+     "clue": "The new champion hopes to face her after winning the national title.",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 2,
+     "reason": "The phrasing muddies when she expressed the hope."
+    },
+    {
+     "answer": "MODI",
+     "clue": "The former IPL chairman urged a global cap on owners' teams.",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "DEFERRED",
+     "clue": "A proposal in this status may return after more scrutiny.",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "EARWAX",
+     "clue": "Delhi High Court overturned an Army recruit's rejection over this buildup.",
+     "true_to_story": false,
+     "fair": true,
+     "gives_away": false,
+     "nice": 4,
+     "reason": "He was an applicant, not a recruit."
+    },
+    {
+     "answer": "CHATBOT",
+     "clue": "WhatsApp channel residents could use to report drug trafficking.",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "CHENNAI",
+     "clue": "The inaugural Total Chess World Championship Tour starts here next March.",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "BROOK",
+     "clue": "England vice-captain reportedly denied permission to join a Pakistan league.",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 2,
+     "reason": "“A Pakistan league” sounds awkward."
+    },
+    {
+     "answer": "YANDRO",
+     "clue": "His pupil says the coach boosted tactical awareness and confidence.",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 2,
+     "reason": "“His pupil says the coach” is awkward."
+    },
+    {
+     "answer": "KING",
+     "clue": "Its domestic advance sales crossed Rs 50 crore before opening.",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "EID",
+     "clue": "The Varisu director has a Salman Khan release planned for this holiday.",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "SOOD",
+     "clue": "He argued new campus fees must be fully disclosed at admission.",
+     "true_to_story": false,
+     "fair": true,
+     "gives_away": false,
+     "nice": 2,
+     "reason": "Course fees, not new campus fees."
+    }
+   ]
+  },
+  {
+   "creator": "terra",
+   "about": "the middle model does everything",
+   "usd_per_puzzle": 0.0601,
+   "safety_nets": [
+    "no legal grid from 29 words: read more stories, now 56 words to choose from"
+   ],
+   "clues": 16,
+   "true_to_story": 0.938,
+   "fair": 1.0,
+   "nice": 2.88,
+   "good_enough": false,
+   "why_not": "true_to_story, nice",
+   "judged": [
+    {
+     "answer": "AXAR",
+     "clue": "One of two specialist spinners, with Dube among the all-rounders",
+     "true_to_story": false,
+     "fair": true,
+     "gives_away": false,
+     "nice": 2,
+     "reason": "“Specialist” isn’t stated; the Dube detail doesn’t distinguish the spinners."
+    },
+    {
+     "answer": "MITHUN",
+     "clue": "Chakraborty who spoke to Shah Rukh about King’s release",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "RADHIKA",
+     "clue": "Sarathkumar whose film grossed around Rs 82 crore",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "RAHMAN",
+     "clue": "Oscar-winning composer making his acting debut in Moonwalk",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 4,
+     "reason": ""
+    },
+    {
+     "answer": "ROHIT",
+     "clue": "Sharma considered for the Zimbabwe ODI captaincy",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 2,
+     "reason": "“Zimbabwe ODI captaincy” sounds like Zimbabwe’s own captaincy."
+    },
+    {
+     "answer": "NISHU",
+     "clue": "Wrestler who won the women's 53kg national title",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "ROHINI",
+     "clue": "District reporting digging work completed for 36 camera poles",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 2,
+     "reason": "Clunky phrasing."
+    },
+    {
+     "answer": "POTTERY",
+     "clue": "Ceramics found beside two ancient skeletons in Tamil Nadu",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 4,
+     "reason": ""
+    },
+    {
+     "answer": "CHENNAI",
+     "clue": "City hosting a Total Chess Tour event annually through 2029",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "MALAIKA",
+     "clue": "Arora noticed the yawn during Farah Khan's answers",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 2,
+     "reason": "Reads like a statement, not a clue."
+    },
+    {
+     "answer": "CHHABRA",
+     "clue": "Telecom executive who began his career at Siemens India in 1994",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "AXAR",
+     "clue": "India bowler who returned figures of four for 26",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "SONIA",
+     "clue": "Gandhi whose voter list row prompted Congress to share an old report",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "SAMSON",
+     "clue": "Wicketkeeper whose omission from India's T20I squad puzzled Mohit Sharma",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "IYER",
+     "clue": "Shreyas picked to captain India against Zimbabwe",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    },
+    {
+     "answer": "SAIYAARA",
+     "clue": "Mohit Suri film starring Ahaan Panday and Aneet Padda",
+     "true_to_story": true,
+     "fair": true,
+     "gives_away": false,
+     "nice": 3,
+     "reason": ""
+    }
+   ]
+  }
+ ]
+}
