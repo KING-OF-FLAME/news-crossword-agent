@@ -2,6 +2,8 @@
 (() => {
   "use strict";
   const D = window.NEWSCROSS || window.NEWSCROSS_DEMO, M = D.setup || { creator_model: "gpt-6-luna", checker_model: "gpt-6-luna", player_model: "gpt-6-luna" }, $ = s => document.querySelector(s);
+  const role = { writer: M.creator_model, editor: M.editor_model || M.creator_model, checker: M.checker_model, player: M.player_model };
+  document.querySelectorAll("[data-model]").forEach(t => { t.textContent = role[t.dataset.model]; });
   const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids.flat().filter(k => k !== null && k !== undefined)); return n; };
   const day = d => new Date(d + "T00:00:00").toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric" });
   const NAME = { sports_fan: "Sports fan", entertainment_fan: "Film and music fan", current_affairs_fan: "Current affairs fan" }, WHO = Object.keys(NAME);

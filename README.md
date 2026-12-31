@@ -37,7 +37,7 @@ Each command stops at 3 USD unless you pass `--budget`. If one stops halfway, ru
 | `python run.py simulate` | Tests the learning itself on many made-up runs, free |
 | `python run.py site` | Builds the two web pages into `runs/_site`, ready for any web host |
 | `python run.py check FILE` | Checks puzzle files against the format |
-| `python -m unittest discover tests` | 33 tests, offline |
+| `python -m unittest discover tests` | 34 tests, offline |
 
 </details>
 
@@ -46,6 +46,12 @@ Each command stops at 3 USD unless you pass `--budget`. If one stops halfway, ru
 <img src="docs/images/flow.webp" width="100%" alt="Eight steps. 1 code reads one day's news. 2 AI writes clues. 3 code plans the grid. 4 AI checks the facts. 5 AI plays as three readers. 6 a code referee says right or wrong. 7 code, then AI, learns. 8 code keeps the change or goes back, and a new day starts.">
 
 **A clue has to be true and worth reading.** The AI writes three clues for each word, and once the puzzle is planned it goes over the 8 chosen ones again as an editor. Then it must quote the story for every fact in every clue, and code looks the quote up. A clue that only blanks out half of a name is thrown out by code.
+
+<details><summary><b>The whole system in one figure</b></summary>
+
+<img src="docs/images/architecture.svg" width="100%" alt="System overview. In each of 5 training rounds one day's news goes to the writer, a proof filter, the grid planner, the clue editor and the fact check. Three frozen AI readers play against a code referee. The coach learns from the scores and sends new beliefs and rules to the next round. Then the frozen creator makes 3 final puzzles, and the first and learned creators are compared on the same unseen news.">
+
+</details>
 
 The AI writes and guesses. Plain code does everything that must not be wrong: the grid, the dates, the scores and the answers.
 
@@ -129,7 +135,28 @@ These marks rest on 16 clues a row from two spare days, so small gaps between ro
 
 ## Results
 
-The real rounds have not been run yet. This part will be filled from the run's own files, whatever they say.
+**The 5 rounds.** Words solved, of 8. The goal is 5 or 6.
+
+| Round | News of | Sports fan | Film and music fan | Current affairs fan |
+|---|---|---|---|---|
+| 1 | 24 Dec | **5** | **6** | **5** |
+| 2 | 25 Dec | 7 | 7 | 7 |
+| 3 | 26 Dec | 7 | 7 | 7 |
+| 4 | 27 Dec | **6** | 7 | **6** |
+| 5 | 28 Dec | **6** | **6** | **6** |
+
+Round 1 was already on target, so this table alone proves no improvement. Everything the creator saw and changed is in the [improvement log](results/improvement_log.md), written by the code.
+
+**The fair test.** The first and the learned creator got the same unseen news. Each puzzle was played three times.
+
+| News of | First creator | Learned creator | Learned, without its own rule |
+|---|---|---|---|
+| 29 Dec | 7 7 7, 8 6 6, 6 8 7 | 6 5 5, 6 6 6, 6 5 6 | 7 7 7, 6 7 7, 7 6 7 |
+| 30 Dec | 8 7 5, 8 7 5, 8 7 6 | 8 7 7, 8 7 7, 8 7 7 | not played |
+
+9 of 18 plays hit the goal after learning, and 6 of 18 before. But one day was better and the other was worse, so **an improvement is not proven**. The test stopped at its own $1.00 spending limit, which is why one box is empty.
+
+**What went wrong on 30 December.** The creator thought its hard clues would be missed by readers who had not read that story. They got them 82% of the time, not the 46% it expected, by general knowledge or a hint in some headline. It has no measure of how easily a clue can be guessed by someone who never read the story.
 
 ## What is where
 

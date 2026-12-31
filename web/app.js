@@ -402,10 +402,17 @@
   const ARM = { first: ["Before learning", "The first creator, with common-sense guesses"], learned: ["After learning", "The same creator after its rounds"], learned_no_rules: ["Without its own rules", "Learned beliefs only, to see which part did the work"] };
   function drawProof() {
     const c = D.compare, box = $("#proofBody");
-    if (!c) return box.append(el("h2", { textContent: "The fair test has not been run yet" }), el("p", { textContent: "It puts the first creator and the learned one on the same unseen news. Run python run.py compare." }));
+    if (!c) return box.append(el("h2", { textContent: "Did it really improve? The fair test is still to come" }), el("p", { textContent: "The scores above come from different days, so a better one could be luck. The fair test puts the first creator and the learned one on the same unseen news, with the same readers. Its result goes here, whatever it says." }));
     const f = c.arms.first, l = c.arms.learned, v = l && l.against_first, up = l.on_target - f.on_target;
-    box.append(el("h2", { textContent: up > .005 ? `After learning, ${pct(l.on_target)} of plays hit the goal. Before, ${pct(f.on_target)}.` : `Learning did not raise the hit rate: ${pct(l.on_target)} after, ${pct(f.on_target)} before.` }),
+    const far = n => n < 5 ? 5 - n : n > 6 ? n - 6 : 0, days = [...new Set(c.rows.map(r => r.day))].map(day => {
+      const gap = a => { const r = c.rows.find(q => q.day === day && q.arm === a); return r && WHO.reduce((t, k) => t + r.solved[k].reduce((x, n) => x + far(n), 0), 0); };
+      return { day, by: gap("first") - gap("learned") };
+    }).filter(d => !isNaN(d.by)), won = days.filter(d => d.by > 0), lost = days.filter(d => d.by < 0), open = (c.unfinished || []).length;
+    const say = list => list.map(d => short(d.day)).join(" and ");
+    box.append(el("h2", { textContent: open || (won.length && lost.length) ? "Did it really improve? Not proven" : up > .005 ? `After learning, ${pct(l.on_target)} of plays hit the goal. Before, ${pct(f.on_target)}.` : `Learning did not raise the hit rate: ${pct(l.on_target)} after, ${pct(f.on_target)} before.` }),
       el("p", { textContent: "Every round uses different news, so a better score there could be luck. This is the fair test: the untouched first creator and the learned one each make puzzles from the same days, which neither has seen, for the same readers. Every square below is one play." }),
+      ...(won.length && lost.length ? [el("p", { textContent: `The learned creator came closer to the goal with the news of ${say(won)}, and landed further away with the news of ${say(lost)}.` })] : []),
+      ...(open ? [el("p", { textContent: `This test is not finished. It stopped at its own spending limit before ${c.unfinished.map(([d, a]) => `“${ARM[a][0].toLowerCase()}” could play the news of ${short(d)}`).join(", and before ")}. So that version is only in the table below.` })] : []),
       el("div", { className: "legend" }, legend()),
       el("div", { className: "dist" }, Object.keys(ARM).filter(a => c.arms[a]).map(a => {
         const s = c.arms[a], bins = Array.from({ length: 9 }, () => []);
@@ -423,7 +430,8 @@
     const name = { creator_proposes: "Writing words and clues", creator_edits: "Editing the clues", creator_checks: "Checking the clues", creator_reflects: "Learning", player_reads: "Readers reading the paper", player_moves: "Readers guessing" }, sum = {};
     Object.values(D.cost).forEach(c => Object.entries(c.by_step).forEach(([k, v]) => { const o = sum[k] = sum[k] || { calls: 0, usd: 0 }; o.calls += v.calls - v.from_disk; o.usd += v.usd; }));
     $("#cost").hidden = false;
-    $("#cost").append(el("h3", { textContent: `The AI for this whole run cost $${Object.values(sum).reduce((a, b) => a + b.usd, 0).toFixed(2)}` }), table(["Step", "Calls", "USD"], Object.entries(sum).map(([k, v]) => [name[k] || k, v.calls, v.usd.toFixed(3)])));
+    const part = D.compare && !D.cost.compare;      // a comparison that stopped early writes no bill
+    $("#cost").append(el("h3", { textContent: `The AI for ${part ? "the 5 rounds" : "this whole run"} cost $${Object.values(sum).reduce((a, b) => a + b.usd, 0).toFixed(2)}` }), table(["Step", "Calls", "USD"], Object.entries(sum).map(([k, v]) => [name[k] || k, v.calls, v.usd.toFixed(3)])));
   }
 
   options($("#playPick"), startPuzzle);

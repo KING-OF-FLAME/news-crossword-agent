@@ -7,7 +7,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from newscross import checker, demo, models, news, policy
+from newscross import checker, demo, models, news, policy, report
 from newscross.beliefs import Beliefs, chance_on_target, count_distribution, features
 from newscross.coach import judge_rules, learn
 from newscross.config import PERSONAS, Settings
@@ -145,6 +145,21 @@ class Learning(unittest.TestCase):
             self.assertEqual(checker.problems(final), [])
             with self.assertRaises(SystemExit):
                 run.final(["a"])
+
+    def test_a_comparison_that_stopped_early_names_what_is_missing(self):
+        with tempfile.TemporaryDirectory() as t:
+            folder = Path(t) / "compare"
+            folder.mkdir()
+            for name, solved in (("2026-01-01-first", 7), ("2026-01-01-learned", 6), ("2026-01-01-learned_no_rules", 7),
+                                 ("2026-01-02-first", 5), ("2026-01-02-learned", 8), ("2026-01-03-first", 5)):
+                plays = [[{"words_solved": solved}] * 3] * 2
+                (folder / f"{name}.json").write_text(json.dumps({"plays": plays}), encoding="utf-8")
+            got = report.comparison(t)
+            self.assertEqual(list(got["arms"]), ["first", "learned"])       # only what both days have
+            self.assertEqual((got["arms"]["first"]["plays"], got["arms"]["learned"]["on_target"]), (12, 0.5))
+            self.assertIn(["2026-01-02", "learned_no_rules"], got["unfinished"])
+            self.assertIn(["2026-01-03", "learned"], got["unfinished"])
+            self.assertEqual(len(got["rows"]), 6)
 
 
 def broken(times, *roles):

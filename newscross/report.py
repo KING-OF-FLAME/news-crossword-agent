@@ -37,6 +37,31 @@ def _read(path):
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
 
 
+def comparison(folder):
+    """The finished comparison. If a run stopped halfway (the spending limit, say), the days on which both the first
+    and the learned creator were played still count, and whatever is missing is named instead of left out quietly."""
+    from .loop import summarise
+    folder = Path(folder)
+    done = _read(folder / "compare" / "summary.json")
+    if done:
+        return done
+    rows = []
+    for path in sorted((folder / "compare").glob("*.json")):
+        day, arm = path.stem[:10], path.stem[11:]
+        plays = _read(path)["plays"]
+        rows.append({"day": day, "arm": arm, "solved": {p: [t[i]["words_solved"] for t in plays] for i, p in enumerate(PERSONAS)}})
+    order = ["first", "learned", "learned_no_rules"]
+    rows.sort(key=lambda r: (r["day"], order.index(r["arm"])))
+    have, days = {(r["day"], r["arm"]) for r in rows}, sorted({r["day"] for r in rows})
+    both = [d for d in days if {(d, "first"), (d, "learned")} <= have]
+    if not both:
+        return None
+    arms = [a for a in order if all((d, a) in have for d in both)]
+    out = summarise([r for r in rows if r["day"] in both and r["arm"] in arms])
+    seen = {r["arm"] for r in rows}
+    return {**out, "rows": rows, "unfinished": [[d, a] for d in days for a in order if a in seen and (d, a) not in have]}
+
+
 def export_web(folder, target=None):
     """Bundle a run into one script file, so web/index.html also works when it is simply double-clicked."""
     folder = Path(folder)
@@ -49,7 +74,7 @@ def export_web(folder, target=None):
         "log": _read(folder / "improvement_log.json") or [],
         "rules": (_read(states[-1]) or {}).get("rules", []) if states else [],
         "retired": (_read(states[-1]) or {}).get("retired_rules", []) if states else [],
-        "compare": _read(folder / "compare" / "summary.json"), "cost": _read(folder / "cost.json"),
+        "compare": comparison(folder), "cost": _read(folder / "cost.json"),
         "final_days": [] if folder.name == "_demo" else list(Settings().final_days)[len(finals):],        # still to come
         "setup": _read(folder / "setup.json"), "models": _read(folder / "models.json"),
     }
