@@ -113,7 +113,19 @@ There are only 5 rounds with 24 results each. So ideas that learn from little da
 | Agent frameworks such as [LangGraph](https://docs.langchain.com/oss/python/langgraph/durable-execution) | No | The steps have a fixed order, and answers kept on disk already let a stopped run go on |
 | Lessons in words only ([Reflexion](https://arxiv.org/abs/2303.11366)) | No | An AI can believe a wrong lesson. Here a lesson must be tested |
 
-**Models.** The cheapest text model, `gpt-6-luna`, plays the readers. For the writer, `python run.py models` starts with the same model, lets a strong model mark the clues without knowing who wrote them, and moves up only if the marks are too low. In the first test no model cleared the bar. `gpt-6.1-terra` came closest: 94% of its clues true to the story, all fair, but only 2.9 of 5 for being nice to read. The bar stayed where it was. Instead the editing step and the quotes were added.
+**Models.** The cheapest text model, `gpt-6-luna`, plays the readers. For the writer, `python run.py models` starts with the same model, lets a strong model mark the clues without knowing who wrote them, and moves up only if the marks are too low. The bar was set before the first test: 95% of clues true to their story, 85% fair, and 3.5 of 5 for being nice to read.
+
+| Writer | Cost of a puzzle | True | Fair | Nice | |
+|---|---|---|---|---|---|
+| `gpt-6-luna` | $0.007 | 81% | 94% | 3.0 | Not enough |
+| `gpt-6-luna`, thinking longer | $0.026 | 88% | 94% | 2.8 | Not enough |
+| `gpt-6-luna`, facts checked by `gpt-6.1-terra` | $0.042 | 75% | 100% | 2.75 | Not enough |
+| `gpt-6.1-terra` | $0.060 | 94% | 100% | 2.9 | Not enough |
+| *After adding the editor and the quotes:* | | | | | |
+| `gpt-6.1-terra` | $0.073 | 88% | 100% | 3.1 | Not enough |
+| **`gpt-6.1-terra` writes, `gpt-6.2-sol` edits and checks** | $0.102 | 100% | 100% | 3.5 | **Used** |
+
+These marks rest on 16 clues a row from two spare days, so small gaps between rows mean little. The judge is also `gpt-6.2-sol`, the model that edits in the last row, so it may like its own style. The luna rows were not tried again after the change.
 
 ## Results
 

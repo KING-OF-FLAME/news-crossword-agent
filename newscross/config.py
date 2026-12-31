@@ -24,7 +24,11 @@ PRICES = {
 
 # Who writes, who edits (the writer, unless "edit" is given) and who fact-checks, cheapest first. `python run.py models` climbs this ladder and stops at the
 # first one whose clues are good enough (models.py). gpt-6-luna is the cheapest text model on the price page.
-# Test of 31 Dec 2026, before clues were edited: none cleared the bar, terra came closest. So terra is the default.
+# Tests of 31 Dec 2026 on the news of Dec 22 and 23, 16 clues a step. Bar: true 95%, fair 85%, nice 3.5 of 5.
+#   First way of writing clues:      luna 81%, 94%, 3.0    luna-high 88%, 94%, 2.8    luna+terra 75%, 100%, 2.75
+#                                    terra 94%, 100%, 2.88                    none cleared it, sol was not finished
+#   With an editor and quoted facts: terra 88%, 100%, 3.12, not enough    terra+sol 100%, 100%, 3.5, just enough
+# So terra+sol is the default, at about $0.10 a puzzle. luna steps were not tried again with the new way.
 CREATORS = {
     "luna": {"about": "the cheapest model does everything", "write": ("gpt-6-luna", "low"), "check": ("gpt-6-luna", "low")},
     "luna-high": {"about": "the cheapest model, but it thinks longer", "write": ("gpt-6-luna", "high"), "check": ("gpt-6-luna", "high")},
@@ -37,7 +41,7 @@ CREATORS = {
 
 @dataclass
 class Settings:
-    creator: str = "terra"           # a name from CREATORS
+    creator: str = "terra+sol"       # a name from CREATORS
     creator_model: str = ""          # filled in from CREATORS
     creator_effort: str = ""
     editor_model: str = ""
