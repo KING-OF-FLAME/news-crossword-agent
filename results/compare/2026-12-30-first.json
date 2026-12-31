@@ -1,0 +1,1167 @@
+{
+ "puzzle": {
+  "puzzle_id": "compare-2026-12-30-first",
+  "news_date": "2026-12-30",
+  "grid": [
+   "#BOBBY###",
+   "#U####B##",
+   "#M#PATIL#",
+   "#R##R#H#C",
+   "BADRINATH",
+   "#H##J#R#O",
+   "####I###P",
+   "#NEETU##R",
+   "########A"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 2,
+    "answer": "BOBBY",
+    "clue": "Director who, in Chiranjeevi's shoes, would tear up the letter urging him into politics",
+    "topic": "entertainment",
+    "source": {
+     "title": "Nani says his first fee was Rs 2,500, Chiranjeevi received Rs 1,100 for debut film",
+     "url": "https://indianexpress.com/article/entertainment/telugu/nani-says-his-first-fee-was-rs-2500-chiranjeevi-received-rs-1100-for-debut-film-11026717/",
+     "published_date": "2026-12-30"
+    }
+   },
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 2,
+    "answer": "BUMRAH",
+    "clue": "India fast bowler Ashwin says shouldn't decide which Tests he skips",
+    "topic": "sports",
+    "source": {
+     "title": "‘He shouldn’t have that power’: Ashwin on who decides the Tests Jasprit Bumrah can skip",
+     "url": "https://indianexpress.com/article/sports/cricket/jasprit-bumrah-injury-ashwin-india-vs-australia-test-series-11026771/",
+     "published_date": "2026-12-30"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 2,
+    "col": 7,
+    "answer": "BIHAR",
+    "clue": "State with 38 administrative districts where the RJD still has 50 organisational ones",
+    "topic": "current_affairs",
+    "source": {
+     "title": "On brink of break-up with Congress, why RJD is stepping up Muslim outreach",
+     "url": "https://indianexpress.com/article/political-pulse/bihar-rjd-muslim-outreach-congress-rift-tejashwi-yadav-11026063/",
+     "published_date": "2026-12-30"
+    }
+   },
+   {
+    "id": "3A",
+    "direction": "across",
+    "row": 3,
+    "col": 4,
+    "answer": "PATIL",
+    "clue": "Additional commissioner who saw better traffic flow without posting a single constable",
+    "topic": "current_affairs",
+    "source": {
+     "title": "5400 challans, 0 constables: How AI improved traffic on Pune road",
+     "url": "https://indianexpress.com/article/cities/pune/pune-artificial-intelligence-experiment-on-fergusson-college-road-traffic-movement-without-constable-11027408/",
+     "published_date": "2026-12-30"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 3,
+    "col": 5,
+    "answer": "ARIJIT",
+    "clue": "Singer who ditched his car for a scooter to reach his Goa concert",
+    "topic": "entertainment",
+    "source": {
+     "title": "Arijit Singh reaches Goa concert on a scooter amid traffic jam, fans say, ‘Mad respect’",
+     "url": "https://indianexpress.com/article/entertainment/music/arijit-singh-earns-mad-respect-from-fans-after-he-reaches-goa-concert-on-a-scooter-11026391/",
+     "published_date": "2026-12-30"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 4,
+    "col": 9,
+    "answer": "CHOPRA",
+    "clue": "Crex Live speaker who counted Kohli's possible remaining ODI innings",
+    "topic": "sports",
+    "source": {
+     "title": "Can Virat Kohli reach 100 hundreds? Not if he retires after 2027 World Cup, says former India opener",
+     "url": "https://indianexpress.com/article/sports/cricket/virat-kohli-100-centuries-hundreds-sachin-tendulkar-2027-world-cup-retirement-11027042/",
+     "published_date": "2026-12-30"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 5,
+    "col": 1,
+    "answer": "BADRINATH",
+    "clue": "Former cricketer who sees India reaching the 2027 World Cup semifinals, not the final",
+    "topic": "sports",
+    "source": {
+     "title": "‘I don’t think they have the team to reach or win the final’: Badrinath on India’s chances at 2027 World Cup",
+     "url": "https://indianexpress.com/article/sports/cricket/subramaniam-badrinath-india-2027-odi-world-cup-semi-final-prediction-virat-kohli-11027420/",
+     "published_date": "2026-12-30"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 8,
+    "col": 2,
+    "answer": "NEETU",
+    "clue": "Veteran actress who sang Humayun Saeed's own show theme with him in Dubai",
+    "topic": "entertainment",
+    "source": {
+     "title": "Neetu Kapoor, Humayun Saeed enjoy Rahat Fateh Ali Khan performance in Dubai: ‘Sublime’",
+     "url": "https://indianexpress.com/article/entertainment/bollywood/neetu-kapoor-humayun-saeed-enjoy-rahat-fateh-ali-khan-performance-in-dubai-11026548/",
+     "published_date": "2026-12-30"
+    }
+   }
+  ],
+  "plays": [
+   {
+    "persona": "sports_fan",
+    "attempts": [
+     {
+      "word": "1D",
+      "guess": "BUMRAH"
+     },
+     {
+      "word": "6A",
+      "guess": "BADRINATH"
+     },
+     {
+      "word": "4D",
+      "guess": "ARIJIT"
+     },
+     {
+      "word": "2D",
+      "guess": "BIHAR"
+     },
+     {
+      "word": "5D",
+      "guess": "CHOPRA"
+     },
+     {
+      "word": "1A",
+      "guess": "BOBBY"
+     },
+     {
+      "word": "3A",
+      "guess": "PATIL"
+     },
+     {
+      "word": "7A",
+      "guess": "NEETU"
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 8
+   },
+   {
+    "persona": "entertainment_fan",
+    "attempts": [
+     {
+      "word": "4D",
+      "guess": "ARIJIT"
+     },
+     {
+      "word": "6A",
+      "guess": "BADRINATH"
+     },
+     {
+      "word": "2D",
+      "guess": "BIHAR"
+     },
+     {
+      "word": "7A",
+      "guess": "NEETU"
+     },
+     {
+      "word": "3A",
+      "guess": "PATIL"
+     },
+     {
+      "word": "1D",
+      "guess": "BUMRAH"
+     },
+     {
+      "word": "1A",
+      "guess": "BOBBY"
+     },
+     {
+      "word": "5D",
+      "guess": "DHAWAN"
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7
+   },
+   {
+    "persona": "current_affairs_fan",
+    "attempts": [
+     {
+      "word": "4D",
+      "guess": "ARIJIT"
+     },
+     {
+      "word": "6A",
+      "guess": "BADRINATH"
+     },
+     {
+      "word": "1D",
+      "guess": "BUMRAH"
+     },
+     {
+      "word": "2D",
+      "guess": "BIHAR"
+     },
+     {
+      "word": "7A",
+      "guess": "NEETU"
+     },
+     {
+      "word": "1A",
+      "guess": "BALKI"
+     },
+     {
+      "word": "5D",
+      "guess": "DHAWAN"
+     },
+     {
+      "word": "3A",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 5
+   }
+  ]
+ },
+ "why": {
+  "candidates": {
+   "offered": 47,
+   "kept": 44,
+   "dropped": {
+    "same answer twice": 3
+   }
+  },
+  "rejected": [
+   {
+    "answer": "YATRA",
+    "level": "hard",
+    "clue": "Campaign journey an SP insider blamed for keeping workers from Bihar booths",
+    "why": "“Journey” translates “yatra.”"
+   },
+   {
+    "answer": "YATRA",
+    "level": "hard",
+    "clue": "Campaign journey that an SP insider said had drawn workers away from booths in 2025",
+    "why": "The story says the yatra happened ahead of the 2025 polls, not explicitly in 2025. “Journey” translates “yatra.”"
+   },
+   {
+    "answer": "MAJESTIC",
+    "level": "hard",
+    "clue": "Station with four 2:45 a.m. departures but no Pink Line connection",
+    "why": "The story says only that the last trains won't connect to the Pink Line at Jayadeva, not that the station has no Pink Line connection."
+   },
+   {
+    "answer": "WARSAW",
+    "level": "hard",
+    "clue": "City where a winner's fist pump rubbed Sindarov the wrong way",
+    "why": "The story names Warsaw as the location but does not identify it as a city."
+   },
+   {
+    "answer": "NANI",
+    "level": "easy",
+    "clue": "Actor who told Megaverse his first paycheck was Rs 2,500",
+    "why": "“Told Megaverse” sounds like he spoke to the show itself; “said on Megaverse” is more natural."
+   },
+   {
+    "answer": "RAEES",
+    "level": "medium",
+    "clue": "Film whose title character does business, but not in religion",
+    "why": "The line says he doesn't do business “in the name of religion,” not that he doesn't do business “in religion.”"
+   },
+   {
+    "answer": "MAJESTIC",
+    "level": "hard",
+    "clue": "Station whose late trains will miss the Pink Line connection at Jayadeva",
+    "why": "The story specifies the last trains, not late trains generally."
+   },
+   {
+    "answer": "WARSAW",
+    "level": "hard",
+    "clue": "Polish tournament city where a winner gestured towards the crowd",
+    "why": "The story does not explicitly locate Warsaw in Poland and says Gukesh looked at the crowd while pumping his fist, not that he directed the gesture towards it."
+   },
+   {
+    "answer": "RAEES",
+    "level": "medium",
+    "clue": "Film whose dialogue says its title character does business, not in religion",
+    "why": "“Does business, not in religion” is awkward and changes the meaning of “I don't do business in the name of religion.”"
+   },
+   {
+    "answer": "CHOPRA",
+    "level": "hard",
+    "clue": "Former India opener who doubts 30 innings would yield Kohli's 12 needed centuries",
+    "why": "“Kohli's 12 needed centuries” is awkward; “the 12 centuries Kohli needs” reads more naturally."
+   }
+  ],
+  "creator_version": 0,
+  "safety_nets": [],
+  "words": {
+   "1A": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 0,
+    "crossings": 1,
+    "draft": "Director of Waltair Veerayya who is gearing up for Kaaka",
+    "evidence": "The episode also featured a surprise appearance from director Bobby Kolli, who joined the conversation midway.",
+    "expected": {
+     "sports_fan": 0.291,
+     "entertainment_fan": 0.607,
+     "current_affairs_fan": 0.277
+    }
+   },
+   "1D": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 2,
+    "crossings": 2,
+    "draft": "India fast bowler whose Test workload is back under discussion",
+    "evidence": "Bumrah took just seven wickets over the course of the whole series.",
+    "expected": {
+     "sports_fan": 0.92,
+     "entertainment_fan": 0.8,
+     "current_affairs_fan": 0.813
+    }
+   },
+   "2D": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 2,
+    "crossings": 2,
+    "draft": "State where the RJD has appointed 15 Muslim district presidents",
+    "evidence": "Although Bihar has 38 administrative districts, political parties typically divide the state into a larger number of organisational districts to expand and strengthen their bases.",
+    "expected": {
+     "sports_fan": 0.804,
+     "entertainment_fan": 0.804,
+     "current_affairs_fan": 0.931
+    }
+   },
+   "3A": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 0,
+    "crossings": 2,
+    "draft": "Additional commissioner who called the FC Road experiment very reassuring",
+    "evidence": "“We generated 5,400 traffic violation challans during the 30-day trial period.",
+    "expected": {
+     "sports_fan": 0.312,
+     "entertainment_fan": 0.312,
+     "current_affairs_fan": 0.635
+    }
+   },
+   "4D": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 2,
+    "crossings": 3,
+    "draft": "Singer who reached his Goa concert on a scooter",
+    "evidence": "Arijit Singh's Goa concert took an interesting turn after the singer arrived at the venue on a scooter.",
+    "expected": {
+     "sports_fan": 0.809,
+     "entertainment_fan": 0.924,
+     "current_affairs_fan": 0.822
+    }
+   },
+   "5D": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 1,
+    "crossings": 1,
+    "draft": "Crex Live speaker who counted Kohli's possible remaining ODI innings",
+    "evidence": "“That makes you think if 30 innings might not be enough for him to make 12 centuries,\" Chopra said on Crex Live.",
+    "expected": {
+     "sports_fan": 0.667,
+     "entertainment_fan": 0.356,
+     "current_affairs_fan": 0.346
+    }
+   },
+   "6A": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 1,
+    "crossings": 4,
+    "draft": "Former cricketer who doubts India can win the 2027 World Cup",
+    "evidence": "Former Indian cricketer Subramaniam Badrinath predicts that India can reach the top four, but he does not see them winning, believing other teams are better prepared.",
+    "expected": {
+     "sports_fan": 0.91,
+     "entertainment_fan": 0.771,
+     "current_affairs_fan": 0.785
+    }
+   },
+   "7A": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 1,
+    "crossings": 1,
+    "draft": "Veteran actress who sang with Humayun Saeed at a Dubai party",
+    "evidence": "Along with her daughter Riddhima Kapoor Sahni and sister-in-law Rima Jain, Neetu was seen singing Humayun's famous show's title track 'Mere Paas Tum Ho'.",
+    "expected": {
+     "sports_fan": 0.755,
+     "entertainment_fan": 0.904,
+     "current_affairs_fan": 0.768
+    }
+   }
+  },
+  "expected_solved": {
+   "sports_fan": 5.47,
+   "entertainment_fan": 5.48,
+   "current_affairs_fan": 5.38
+  },
+  "chance_on_target": {
+   "sports_fan": 0.63,
+   "entertainment_fan": 0.62,
+   "current_affairs_fan": 0.62
+  }
+ },
+ "plays": [
+  [
+   {
+    "persona": "sports_fan",
+    "moves": [
+     {
+      "word": "1D",
+      "guess": "BUMRAH",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "memory",
+      "confidence": 100,
+      "thought": "Ashwin said the medical and conditioning teams should decide when Bumrah rests."
+     },
+     {
+      "word": "6A",
+      "guess": "BADRINATH",
+      "right": true,
+      "letters_seen": "_A_______",
+      "basis": "memory",
+      "confidence": 99,
+      "thought": "Badrinath expected India to reach the semifinals but not the final. "
+     },
+     {
+      "word": "4D",
+      "guess": "ARIJIT",
+      "right": true,
+      "letters_seen": "__I___",
+      "basis": "headline",
+      "confidence": 99,
+      "thought": "Arijit Singh reached his Goa concert on a scooter, and the letters fit."
+     },
+     {
+      "word": "2D",
+      "guess": "BIHAR",
+      "right": true,
+      "letters_seen": "___A_",
+      "basis": "memory",
+      "confidence": 99,
+      "thought": "Bihar fits the crossings and the clue about the RJD’s organisational districts."
+     },
+     {
+      "word": "5D",
+      "guess": "CHOPRA",
+      "right": true,
+      "letters_seen": "_H____",
+      "basis": "memory",
+      "confidence": 99,
+      "thought": "Chopra was the one estimating Kohli’s remaining ODI chances."
+     },
+     {
+      "word": "1A",
+      "guess": "BOBBY",
+      "right": true,
+      "letters_seen": "B____",
+      "basis": "general",
+      "confidence": 18,
+      "thought": "Bobby is a five-letter director’s name that fits the starting B, though I’m not sure it’s the one in the clue."
+     },
+     {
+      "word": "3A",
+      "guess": "PATIL",
+      "right": true,
+      "letters_seen": "_A_I_",
+      "basis": "general",
+      "confidence": 32,
+      "thought": "Patil fits the crossing letters and sounds plausible for a Pune police official."
+     },
+     {
+      "word": "7A",
+      "guess": "NEETU",
+      "right": true,
+      "letters_seen": "___T_",
+      "basis": "headline",
+      "confidence": 90,
+      "thought": "Neetu Kapoor is the actress mentioned in the Dubai headline, and NEETU fits the letters."
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 8,
+    "safety_nets": []
+   },
+   {
+    "persona": "entertainment_fan",
+    "moves": [
+     {
+      "word": "4D",
+      "guess": "ARIJIT",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "memory",
+      "confidence": 100,
+      "thought": "I read the story about Arijit taking a scooter to his Goa concert."
+     },
+     {
+      "word": "6A",
+      "guess": "BADRINATH",
+      "right": true,
+      "letters_seen": "____I____",
+      "basis": "headline",
+      "confidence": 99,
+      "thought": "The headline names Badrinath as the one weighing India’s 2027 World Cup chances."
+     },
+     {
+      "word": "2D",
+      "guess": "BIHAR",
+      "right": true,
+      "letters_seen": "___A_",
+      "basis": "headline",
+      "confidence": 99,
+      "thought": "The RJD and Congress headlines point to Bihar."
+     },
+     {
+      "word": "7A",
+      "guess": "NEETU",
+      "right": true,
+      "letters_seen": "___T_",
+      "basis": "memory",
+      "confidence": 95,
+      "thought": "Neetu Kapoor was at the Dubai party, and her name fits the crossings."
+     },
+     {
+      "word": "3A",
+      "guess": "PATIL",
+      "right": true,
+      "letters_seen": "_A_I_",
+      "basis": "letters",
+      "confidence": 38,
+      "thought": "Patil fits the crossing pattern and sounds plausible for a Pune police official."
+     },
+     {
+      "word": "1D",
+      "guess": "BUMRAH",
+      "right": true,
+      "letters_seen": "____A_",
+      "basis": "headline",
+      "confidence": 99,
+      "thought": "The headline says Ashwin weighed in on which Tests Bumrah can skip."
+     },
+     {
+      "word": "1A",
+      "guess": "BOBBY",
+      "right": true,
+      "letters_seen": "B____",
+      "basis": "general",
+      "confidence": 18,
+      "thought": "Bobby is the only five-letter director I can think of that fits the B, though I’m not sure."
+     },
+     {
+      "word": "5D",
+      "guess": "DHAWAN",
+      "right": false,
+      "letters_seen": "_H____",
+      "basis": "headline",
+      "confidence": 78,
+      "thought": "The headline says it was a former India opener, and Dhawan fits the six letters."
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7,
+    "safety_nets": []
+   },
+   {
+    "persona": "current_affairs_fan",
+    "moves": [
+     {
+      "word": "4D",
+      "guess": "ARIJIT",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "headline",
+      "confidence": 99,
+      "thought": "The headline says Arijit Singh reached his Goa concert on a scooter."
+     },
+     {
+      "word": "6A",
+      "guess": "BADRINATH",
+      "right": true,
+      "letters_seen": "____I____",
+      "basis": "headline",
+      "confidence": 99,
+      "thought": "Badrinath was the former cricketer quoted about India’s 2027 World Cup chances."
+     },
+     {
+      "word": "1D",
+      "guess": "BUMRAH",
+      "right": true,
+      "letters_seen": "____A_",
+      "basis": "headline",
+      "confidence": 95,
+      "thought": "The headline names Jasprit Bumrah, and BUMRAH fits the crossing letters."
+     },
+     {
+      "word": "2D",
+      "guess": "BIHAR",
+      "right": true,
+      "letters_seen": "___A_",
+      "basis": "general",
+      "confidence": 98,
+      "thought": "Bihar has 38 administrative districts, so that fits the clue."
+     },
+     {
+      "word": "7A",
+      "guess": "NEETU",
+      "right": true,
+      "letters_seen": "___T_",
+      "basis": "headline",
+      "confidence": 82,
+      "thought": "Neetu Kapoor was at the Dubai performance, and NEETU fits the pattern."
+     },
+     {
+      "word": "1A",
+      "guess": "BALKI",
+      "right": false,
+      "letters_seen": "B____",
+      "basis": "general",
+      "confidence": 28,
+      "thought": "Balki is a director whose name fits the five letters, though I’m not sure he matches the clue."
+     },
+     {
+      "word": "5D",
+      "guess": "DHAWAN",
+      "right": false,
+      "letters_seen": "_H____",
+      "basis": "general",
+      "confidence": 35,
+      "thought": "Dhawan is a former India opener, and his name fits the crossing letters."
+     },
+     {
+      "word": "3A",
+      "guess": "",
+      "right": false,
+      "letters_seen": "_A_I_",
+      "basis": "none",
+      "confidence": 0,
+      "thought": "I can’t identify the officer confidently from the clue and crossing letters."
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 5,
+    "safety_nets": []
+   }
+  ],
+  [
+   {
+    "persona": "sports_fan",
+    "moves": [
+     {
+      "word": "1D",
+      "guess": "BUMRAH",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "memory",
+      "confidence": 99,
+      "thought": "Ashwin said the medical and conditioning teams should decide when Bumrah rests."
+     },
+     {
+      "word": "4D",
+      "guess": "ARIJIT",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "headline",
+      "confidence": 99,
+      "thought": "Arijit Singh took a scooter to reach his Goa concert."
+     },
+     {
+      "word": "6A",
+      "guess": "BADRINATH",
+      "right": true,
+      "letters_seen": "_A__I____",
+      "basis": "memory",
+      "confidence": 100,
+      "thought": "Badrinath expected India to reach the semifinals, but not the final."
+     },
+     {
+      "word": "5D",
+      "guess": "CHOPRA",
+      "right": true,
+      "letters_seen": "_H____",
+      "basis": "memory",
+      "confidence": 99,
+      "thought": "Aakash Chopra was the one estimating Kohli’s remaining ODI chances."
+     },
+     {
+      "word": "2D",
+      "guess": "BIHAR",
+      "right": true,
+      "letters_seen": "___A_",
+      "basis": "headline",
+      "confidence": 94,
+      "thought": "Bihar has 38 districts, so that fits the clue and the A crossing."
+     },
+     {
+      "word": "7A",
+      "guess": "NEETU",
+      "right": true,
+      "letters_seen": "___T_",
+      "basis": "headline",
+      "confidence": 62,
+      "thought": "Neetu Kapoor was at the Dubai performance, and her name fits the crossing letters."
+     },
+     {
+      "word": "1A",
+      "guess": "BOBBY",
+      "right": true,
+      "letters_seen": "B____",
+      "basis": "general",
+      "confidence": 55,
+      "thought": "Bobby sounds like the director being referred to in the clue."
+     },
+     {
+      "word": "3A",
+      "guess": "PATIL",
+      "right": true,
+      "letters_seen": "_A_I_",
+      "basis": "letters",
+      "confidence": 43,
+      "thought": "Patil fits the crossings and sounds like a likely name for a Pune police official."
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 8,
+    "safety_nets": []
+   },
+   {
+    "persona": "entertainment_fan",
+    "moves": [
+     {
+      "word": "4D",
+      "guess": "ARIJIT",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "memory",
+      "confidence": 100,
+      "thought": "I remember reading that Arijit took a scooter to his Goa concert."
+     },
+     {
+      "word": "7A",
+      "guess": "NEETU",
+      "right": true,
+      "letters_seen": "___T_",
+      "basis": "memory",
+      "confidence": 96,
+      "thought": "Neetu Kapoor was at the Dubai party, and NEETU fits the crossing T."
+     },
+     {
+      "word": "6A",
+      "guess": "BADRINATH",
+      "right": true,
+      "letters_seen": "____I____",
+      "basis": "headline",
+      "confidence": 99,
+      "thought": "The headline names Badrinath as the former cricketer making that prediction."
+     },
+     {
+      "word": "2D",
+      "guess": "BIHAR",
+      "right": true,
+      "letters_seen": "___A_",
+      "basis": "headline",
+      "confidence": 98,
+      "thought": "Bihar has 38 districts, and it fits the crossing letters."
+     },
+     {
+      "word": "1D",
+      "guess": "BUMRAH",
+      "right": true,
+      "letters_seen": "____A_",
+      "basis": "headline",
+      "confidence": 98,
+      "thought": "The headline says Ashwin weighed in on which Tests Jasprit Bumrah can skip."
+     },
+     {
+      "word": "3A",
+      "guess": "PATIL",
+      "right": true,
+      "letters_seen": "_A_I_",
+      "basis": "letters",
+      "confidence": 62,
+      "thought": "PATIL fits the crossing pattern and sounds like the officer’s surname."
+     },
+     {
+      "word": "1A",
+      "guess": "BOBBY",
+      "right": true,
+      "letters_seen": "B____",
+      "basis": "general",
+      "confidence": 14,
+      "thought": "Bobby is a director’s name that fits the five-letter pattern, though I’m not sure it’s the one the clue means."
+     },
+     {
+      "word": "5D",
+      "guess": "CHETAN",
+      "right": false,
+      "letters_seen": "_H____",
+      "basis": "letters",
+      "confidence": 23,
+      "thought": "Chetan fits the crossing pattern and is a former India opener, though I’m not sure he was the speaker."
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7,
+    "safety_nets": []
+   },
+   {
+    "persona": "current_affairs_fan",
+    "moves": [
+     {
+      "word": "4D",
+      "guess": "ARIJIT",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "headline",
+      "confidence": 99,
+      "thought": "Arijit Singh took a scooter to reach his Goa concert."
+     },
+     {
+      "word": "2D",
+      "guess": "BIHAR",
+      "right": true,
+      "letters_seen": "_____",
+      "basis": "general",
+      "confidence": 95,
+      "thought": "That’s Bihar, where the RJD’s district organisation outnumbers the state’s administrative districts."
+     },
+     {
+      "word": "1D",
+      "guess": "BUMRAH",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "headline",
+      "confidence": 99,
+      "thought": "That headline is about Ashwin weighing in on which Tests Bumrah can skip."
+     },
+     {
+      "word": "6A",
+      "guess": "BADRINATH",
+      "right": true,
+      "letters_seen": "_A__I_A__",
+      "basis": "headline",
+      "confidence": 99,
+      "thought": "Badrinath is the former cricketer named in the World Cup headline, and it fits the letters."
+     },
+     {
+      "word": "7A",
+      "guess": "NEETU",
+      "right": true,
+      "letters_seen": "___T_",
+      "basis": "headline",
+      "confidence": 83,
+      "thought": "Neetu Kapoor is the veteran actress mentioned in the Dubai headline."
+     },
+     {
+      "word": "1A",
+      "guess": "BONEY",
+      "right": false,
+      "letters_seen": "B____",
+      "basis": "general",
+      "confidence": 18,
+      "thought": "Boney Kapoor is the only five-letter film name starting with B that comes to mind, though I’m not sure he fits the clue."
+     },
+     {
+      "word": "3A",
+      "guess": "RAJIV",
+      "right": false,
+      "letters_seen": "_A_I_",
+      "basis": "general",
+      "confidence": 28,
+      "thought": "Rajiv fits the crossing pattern, though I can’t recall the officer’s name clearly."
+     },
+     {
+      "word": "5D",
+      "guess": "DHAWAN",
+      "right": false,
+      "letters_seen": "_H____",
+      "basis": "headline",
+      "confidence": 78,
+      "thought": "Dhawan is a former India opener, and his name fits the crossing letters."
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 5,
+    "safety_nets": []
+   }
+  ],
+  [
+   {
+    "persona": "sports_fan",
+    "moves": [
+     {
+      "word": "1D",
+      "guess": "BUMRAH",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "memory",
+      "confidence": 99,
+      "thought": "Ashwin said the medical and conditioning teams should decide when Bumrah rests."
+     },
+     {
+      "word": "6A",
+      "guess": "BADRINATH",
+      "right": true,
+      "letters_seen": "_A_______",
+      "basis": "memory",
+      "confidence": 99,
+      "thought": "Badrinath said India could reach the semifinals but not the final."
+     },
+     {
+      "word": "2D",
+      "guess": "BIHAR",
+      "right": true,
+      "letters_seen": "___A_",
+      "basis": "headline",
+      "confidence": 98,
+      "thought": "RJD’s organisational-seat story points to Bihar."
+     },
+     {
+      "word": "7A",
+      "guess": "NEETU",
+      "right": true,
+      "letters_seen": "_____",
+      "basis": "headline",
+      "confidence": 67,
+      "thought": "Neetu Kapoor is the veteran actress mentioned in the Dubai headline."
+     },
+     {
+      "word": "5D",
+      "guess": "CHOPRA",
+      "right": true,
+      "letters_seen": "_H____",
+      "basis": "memory",
+      "confidence": 99,
+      "thought": "That was Aakash Chopra’s estimate about Kohli’s remaining ODI chances."
+     },
+     {
+      "word": "1A",
+      "guess": "BOBBY",
+      "right": true,
+      "letters_seen": "B____",
+      "basis": "general",
+      "confidence": 18,
+      "thought": "Bobby might fit the director clue, though I’m not sure."
+     },
+     {
+      "word": "4D",
+      "guess": "ARIJIT",
+      "right": true,
+      "letters_seen": "__I__T",
+      "basis": "headline",
+      "confidence": 100,
+      "thought": "The scooter-to-concert headline was about Arijit Singh."
+     },
+     {
+      "word": "3A",
+      "guess": "PATIL",
+      "right": true,
+      "letters_seen": "_A_I_",
+      "basis": "headline",
+      "confidence": 40,
+      "thought": "The Pune traffic headline points to a senior police officer, and PATIL fits the crossings."
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 8,
+    "safety_nets": []
+   },
+   {
+    "persona": "entertainment_fan",
+    "moves": [
+     {
+      "word": "4D",
+      "guess": "ARIJIT",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "memory",
+      "confidence": 100,
+      "thought": "I remember Arijit took a scooter to reach his Goa concert."
+     },
+     {
+      "word": "7A",
+      "guess": "NEETU",
+      "right": true,
+      "letters_seen": "___T_",
+      "basis": "memory",
+      "confidence": 99,
+      "thought": "Neetu Kapoor was filmed singing with Humayun Saeed in Dubai."
+     },
+     {
+      "word": "1D",
+      "guess": "BUMRAH",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "headline",
+      "confidence": 72,
+      "thought": "The headline is about Ashwin discussing which Tests Bumrah can skip, so his name fits the six-letter entry."
+     },
+     {
+      "word": "6A",
+      "guess": "BADRINATH",
+      "right": true,
+      "letters_seen": "_A__I____",
+      "basis": "headline",
+      "confidence": 99,
+      "thought": "The headline says Badrinath doubts India can reach or win the final, and the letters fit."
+     },
+     {
+      "word": "2D",
+      "guess": "BIHAR",
+      "right": true,
+      "letters_seen": "___A_",
+      "basis": "headline",
+      "confidence": 95,
+      "thought": "The RJD and the Bihar alliance stories make Bihar the clear fit."
+     },
+     {
+      "word": "1A",
+      "guess": "BOBBY",
+      "right": true,
+      "letters_seen": "B____",
+      "basis": "general",
+      "confidence": 22,
+      "thought": "Bobby is a film director, though I’m not sure he’s the one the clue means."
+     },
+     {
+      "word": "3A",
+      "guess": "PATIL",
+      "right": true,
+      "letters_seen": "_A_I_",
+      "basis": "letters",
+      "confidence": 35,
+      "thought": "PATIL fits the crossing letters and sounds plausible for the Pune traffic official."
+     },
+     {
+      "word": "5D",
+      "guess": "DHAWAN",
+      "right": false,
+      "letters_seen": "_H____",
+      "basis": "general",
+      "confidence": 24,
+      "thought": "Dhawan fits the crossings and is a former India opener, though I’m not sure he was the speaker."
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7,
+    "safety_nets": []
+   },
+   {
+    "persona": "current_affairs_fan",
+    "moves": [
+     {
+      "word": "4D",
+      "guess": "ARIJIT",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "headline",
+      "confidence": 99,
+      "thought": "The Goa scooter headline names Arijit Singh."
+     },
+     {
+      "word": "2D",
+      "guess": "BIHAR",
+      "right": true,
+      "letters_seen": "_____",
+      "basis": "general",
+      "confidence": 99,
+      "thought": "Bihar has 38 districts, and the clue says the RJD still has 50 organisational ones."
+     },
+     {
+      "word": "1D",
+      "guess": "BUMRAH",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "headline",
+      "confidence": 99,
+      "thought": "Ashwin was talking about who decides which Tests Bumrah can skip."
+     },
+     {
+      "word": "7A",
+      "guess": "NEETU",
+      "right": true,
+      "letters_seen": "___T_",
+      "basis": "headline",
+      "confidence": 98,
+      "thought": "Neetu Kapoor is the veteran actress mentioned in the Dubai headline, and it fits the pattern."
+     },
+     {
+      "word": "6A",
+      "guess": "BADRINATH",
+      "right": true,
+      "letters_seen": "_A__I_A__",
+      "basis": "headline",
+      "confidence": 99,
+      "thought": "The headline quotes Badrinath saying India may not reach or win the final."
+     },
+     {
+      "word": "5D",
+      "guess": "",
+      "right": false,
+      "letters_seen": "_H____",
+      "basis": "none",
+      "confidence": 0,
+      "thought": "I can’t confidently identify the speaker from the crossing letters or the stories I remember."
+     },
+     {
+      "word": "3A",
+      "guess": "",
+      "right": false,
+      "letters_seen": "_A_I_",
+      "basis": "none",
+      "confidence": 0,
+      "thought": "I can’t identify the additional commissioner from the letters I have."
+     },
+     {
+      "word": "1A",
+      "guess": "BOBBY",
+      "right": true,
+      "letters_seen": "B____",
+      "basis": "general",
+      "confidence": 18,
+      "thought": "Bobby is a five-letter director’s name, though I’m not sure it fits the clue."
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 6,
+    "safety_nets": []
+   }
+  ]
+ ]
+}

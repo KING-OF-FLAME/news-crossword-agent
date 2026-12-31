@@ -1,0 +1,1173 @@
+{
+ "puzzle": {
+  "puzzle_id": "compare-2026-12-29-first",
+  "news_date": "2026-12-29",
+  "grid": [
+   "####K###K",
+   "#AKHILESH",
+   "##I#N###A",
+   "##R#G#P#R",
+   "AXIS##R#G",
+   "##B###A#E",
+   "##ARJUN##",
+   "##T###A##",
+   "VAIBHAV##"
+  ],
+  "words": [
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 5,
+    "answer": "KING",
+    "clue": "Shah Rukh Khan thriller that took nearly 10,000 shows from Avengers: Doomsday",
+    "topic": "entertainment",
+    "source": {
+     "title": "Avengers Doomsday box office day 12: Marvel movie drops by 58%, eyes Rs 600 cr in India",
+     "url": "https://indianexpress.com/article/entertainment/hollywood/avengers-doomsday-box-office-collection-day-12-marvel-movie-earns-rs-575-crore-in-india-loses-shows-to-king-11024958/",
+     "published_date": "2026-12-29"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 9,
+    "answer": "KHARGE",
+    "clue": "Congress president who told the Rajya Sabha that Adivasis wanted rights, not charity",
+    "topic": "current_affairs",
+    "source": {
+     "title": "‘My community ruined’: Kharge blames BJP, RSS, V-P cites Razakars",
+     "url": "https://indianexpress.com/article/india/mallikarjun-kharge-rss-bjp-ruined-adivasis-vanvasi-row-rajya-sabha-11025518/",
+     "published_date": "2026-12-29"
+    }
+   },
+   {
+    "id": "3A",
+    "direction": "across",
+    "row": 2,
+    "col": 2,
+    "answer": "AKHILESH",
+    "clue": "Samajwadi Party chief who sought Congress candidate names and admitted leaving an envelope unopened",
+    "topic": "current_affairs",
+    "source": {
+     "title": "‘Will never share’: Congress rejects SP demand for candidate names on seats it wishes to contest",
+     "url": "https://indianexpress.com/article/india/congress-samajwadi-party-alliance-up-elections-seat-sharing-candidates-list-11024800/",
+     "published_date": "2026-12-29"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 2,
+    "col": 3,
+    "answer": "KIRIBATI",
+    "clue": "Nation where an island's New Year midnight comes at India's 3:30 pm",
+    "topic": "entertainment",
+    "source": {
+     "title": "Happy New Year 2027: Top 120+ Wishes, Messages, Greeting Cards, Pictures, GIFs, Images, Whatsapp Status and Quotes to share with your loved ones",
+     "url": "https://timesofindia.indiatimes.com/etimes/trending/happy-new-year-2027-top-50-wishes-messages-greetings-card-gifs-whatsapp-app-facebook-story-and-quotes-to-share-with-your-loved-ones/articleshow/137111419.cms",
+     "published_date": "2026-12-29"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 4,
+    "col": 7,
+    "answer": "PRANAV",
+    "clue": "Indian grandmaster who broke a four-way tie to win the 2026 World Rapid",
+    "topic": "sports",
+    "source": {
+     "title": "Carlsen questions world title again; Pranav’s move-by-move quality shoots down critique",
+     "url": "https://indianexpress.com/article/sports/chess/magnus-carlsen-world-title-pranav-venkatesh-quality-critique-11025683/",
+     "published_date": "2026-12-29"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 5,
+    "col": 1,
+    "answer": "AXIS",
+    "clue": "Bank ordered to thaw a Junagadh account frozen over a single rupee",
+    "topic": "other",
+    "source": {
+     "title": "Rs 12 lakh frozen over Re 1 credit, Gujarat High Court orders bank to unlock account",
+     "url": "https://indianexpress.com/article/legal-news/rs-12-lakh-frozen-re-1-credit-gujarat-high-court-bank-account-11025077/",
+     "published_date": "2026-12-29"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 7,
+    "col": 3,
+    "answer": "ARJUN",
+    "clue": "Returning Blitz bronze medalist seeded second in the Open",
+    "topic": "sports",
+    "source": {
+     "title": "World Blitz Championship 2026: Full list of Indians in Open and Women’s sections, seedings, ratings, and IST schedule",
+     "url": "https://indianexpress.com/article/sports/chess/world-blitz-championship-2026-india-squad-seeding-rating-schedule-11024971/",
+     "published_date": "2026-12-29"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 9,
+    "col": 1,
+    "answer": "VAIBHAV",
+    "clue": "Batter who hit a 17-ball fifty in Pune after a first-ball six",
+    "topic": "sports",
+    "source": {
+     "title": "What goes on in Vaibhav Sooryavanshi’s head before facing first ball?",
+     "url": "https://indianexpress.com/article/sports/cricket/inside-vaibhav-sooryavanshi-head-facing-first-ball-india-crowd-feeling-11025409/",
+     "published_date": "2026-12-29"
+    }
+   }
+  ],
+  "plays": [
+   {
+    "persona": "sports_fan",
+    "attempts": [
+     {
+      "word": "5D",
+      "guess": "PRANAV"
+     },
+     {
+      "word": "1D",
+      "guess": "KING"
+     },
+     {
+      "word": "3A",
+      "guess": "AKHILESH"
+     },
+     {
+      "word": "7A",
+      "guess": "ARJUN"
+     },
+     {
+      "word": "2D",
+      "guess": "KHARGE"
+     },
+     {
+      "word": "8A",
+      "guess": "VAIBHAV"
+     },
+     {
+      "word": "4D",
+      "guess": "KIRIBATI"
+     },
+     {
+      "word": "6A",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7
+   },
+   {
+    "persona": "entertainment_fan",
+    "attempts": [
+     {
+      "word": "2D",
+      "guess": "KHARGE"
+     },
+     {
+      "word": "5D",
+      "guess": "PRANAV"
+     },
+     {
+      "word": "1D",
+      "guess": "KING"
+     },
+     {
+      "word": "3A",
+      "guess": "AKHILESH"
+     },
+     {
+      "word": "4D",
+      "guess": "KIRIBATI"
+     },
+     {
+      "word": "8A",
+      "guess": "VAIBHAV"
+     },
+     {
+      "word": "7A",
+      "guess": "ARJUN"
+     },
+     {
+      "word": "6A",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7
+   },
+   {
+    "persona": "current_affairs_fan",
+    "attempts": [
+     {
+      "word": "2D",
+      "guess": "KHARGE"
+     },
+     {
+      "word": "3A",
+      "guess": "AKHILESH"
+     },
+     {
+      "word": "5D",
+      "guess": "PRANAV"
+     },
+     {
+      "word": "4D",
+      "guess": "KIRIBATI"
+     },
+     {
+      "word": "7A",
+      "guess": "ARJUN"
+     },
+     {
+      "word": "1D",
+      "guess": "KING"
+     },
+     {
+      "word": "6A",
+      "guess": "AXIS"
+     },
+     {
+      "word": "8A",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7
+   }
+  ]
+ },
+ "why": {
+  "candidates": {
+   "offered": 36,
+   "kept": 33,
+   "dropped": {
+    "same answer twice": 3
+   }
+  },
+  "rejected": [
+   {
+    "answer": "JUNAGADH",
+    "level": "hard",
+    "clue": "City whose Axis Bank branch held the account frozen over one rupee",
+    "why": "The story names the Junagadh branch but does not identify Junagadh as a city."
+   },
+   {
+    "answer": "SUHANA",
+    "level": "easy",
+    "clue": "Actor playing Mahek, seen by the waterfront as Vijay plays saxophone in King",
+    "why": "The story places the waterfront and saxophone sequence in the promo, not necessarily in the film."
+   },
+   {
+    "answer": "PUNE",
+    "level": "easy",
+    "clue": "City where Vaibhav Sooryavanshi opened with a six en route to a 17-ball fifty",
+    "why": "The story names Pune as the venue but does not identify it as a city."
+   },
+   {
+    "answer": "JUNAGADH",
+    "level": "hard",
+    "clue": "City whose superintendent of police received the petitioner's notice",
+    "why": "The story does not explicitly call Junagadh a city or confirm receipt. It says the petitioner issued a notice to the superintendent; the confirmed service was of the court’s notice to Hyderabad Cyber Police."
+   },
+   {
+    "answer": "PUNE",
+    "level": "easy",
+    "clue": "City where Vaibhav Sooryavanshi hit a 17-ball fifty",
+    "why": "The story locates the fifty in Pune but does not explicitly identify Pune as a city."
+   },
+   {
+    "answer": "CARLSEN",
+    "level": "easy",
+    "clue": "Chess star who called the World Rapid finish a bit random",
+    "why": "The story identifies Carlsen as a leading contender but does not establish his star status."
+   },
+   {
+    "answer": "CARLSEN",
+    "level": "easy",
+    "clue": "Chess star who questioned the World Rapid Championship format",
+    "why": "The story shows Carlsen as a top finisher but does not call him a star. Aagaard is also seven letters and more explicitly questioned the format."
+   },
+   {
+    "answer": "BAADSHAH",
+    "level": "easy",
+    "clue": "1999 Shah Rukh film whose \"Wo Ladki\" gets a rap in King's promo",
+    "why": "“King” is an English translation of “Baadshah,” even though it appears as a separate film title."
+   },
+   {
+    "answer": "ADIVASI",
+    "level": "easy",
+    "clue": "Tribal term Kharge defined as \"original inhabitants\" in Rajya Sabha",
+    "why": "“Original inhabitants” gives the English meaning of “Adivasi.”"
+   },
+   {
+    "answer": "BAADSHAH",
+    "level": "easy",
+    "clue": "1999 Shah Rukh film whose song returns in the King promo",
+    "why": "“King” is an English translation of “Baadshah,” so the clue gives away the answer."
+   },
+   {
+    "answer": "ADIVASI",
+    "level": "easy",
+    "clue": "Term for tribal communities at the centre of a parliamentary row",
+    "why": "VANVASI is also seven letters and fits the clue equally well."
+   }
+  ],
+  "creator_version": 0,
+  "safety_nets": [],
+  "words": {
+   "1D": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 2,
+    "crossings": 1,
+    "draft": "Shah Rukh Khan thriller competing with Avengers: Doomsday in India",
+    "evidence": "Ever since the release of King this past Thursday on Christmas Eve, Avengers: Doomsday has lost almost 10,000 shows, as its count went from 16,309 to 6,379, to King, which opened with 18,000+ shows across India.",
+    "expected": {
+     "sports_fan": 0.796,
+     "entertainment_fan": 0.919,
+     "current_affairs_fan": 0.809
+    }
+   },
+   "2D": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 2,
+    "crossings": 1,
+    "draft": "Congress president who challenged the BJP and RSS over tribal rights",
+    "evidence": "Congress president Mallikarjun Kharge on Tuesday accused the BJP and the Rashtriya Swayamsevak Sangh of “ruining” tribal communities with their ideology, escalating the political row in Parliament over the use of the terms Adivasi and Vanvasi.",
+    "expected": {
+     "sports_fan": 0.791,
+     "entertainment_fan": 0.791,
+     "current_affairs_fan": 0.926
+    }
+   },
+   "3A": {
+    "level": "easy",
+    "in_headline": false,
+    "fame": 2,
+    "crossings": 3,
+    "draft": "Samajwadi Party chief seeking Congress candidate names in seat talks",
+    "evidence": "Speaking to the reporters in Lucknow, Akhilesh said, “We hope that the list will come with names.",
+    "expected": {
+     "sports_fan": 0.687,
+     "entertainment_fan": 0.687,
+     "current_affairs_fan": 0.886
+    }
+   },
+   "4D": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 1,
+    "crossings": 4,
+    "draft": "Nation where an island reaches midnight when India is at 3:30 pm",
+    "evidence": "Kiritimati, an island in the Pacific nation of Kiribati, is among the first places to welcome the new year.",
+    "expected": {
+     "sports_fan": 0.392,
+     "entertainment_fan": 0.695,
+     "current_affairs_fan": 0.385
+    }
+   },
+   "5D": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 1,
+    "crossings": 2,
+    "draft": "Indian grandmaster who won the 2026 World Rapid title",
+    "evidence": "On Monday in Istanbul, 20-year-old Grandmaster Pranav Venkatesh held his nerve on a tense final day to win the 2026 FIDE World Rapid Championship.",
+    "expected": {
+     "sports_fan": 0.908,
+     "entertainment_fan": 0.764,
+     "current_affairs_fan": 0.778
+    }
+   },
+   "6A": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 2,
+    "crossings": 1,
+    "draft": "Bank whose Junagadh branch maintained Puja Sachin Tita's account",
+    "evidence": "The Gujarat High Court has directed Axis Bank to defreeze a woman's account containing over Rs 12 lakh after it was frozen over a suspicious credit transaction of just Re 1.",
+    "expected": {
+     "sports_fan": 0.439,
+     "entertainment_fan": 0.439,
+     "current_affairs_fan": 0.435
+    }
+   },
+   "7A": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 1,
+    "crossings": 2,
+    "draft": "Top Indian seed in the Open section, rated 2788",
+    "evidence": "Arjun won bronze at last year's edition and will once again be gunning for a podium finish.",
+    "expected": {
+     "sports_fan": 0.687,
+     "entertainment_fan": 0.381,
+     "current_affairs_fan": 0.373
+    }
+   },
+   "8A": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 1,
+    "crossings": 2,
+    "draft": "Batter who smacked a 17-ball fifty in Pune",
+    "evidence": "The Vaibhav Sooryavanshi vibe-train keeps chugging and had pit-stopped in Pune the other day when he smacked a 17-ball 50.",
+    "expected": {
+     "sports_fan": 0.906,
+     "entertainment_fan": 0.761,
+     "current_affairs_fan": 0.774
+    }
+   }
+  },
+  "expected_solved": {
+   "sports_fan": 5.61,
+   "entertainment_fan": 5.44,
+   "current_affairs_fan": 5.36
+  },
+  "chance_on_target": {
+   "sports_fan": 0.6,
+   "entertainment_fan": 0.59,
+   "current_affairs_fan": 0.61
+  }
+ },
+ "plays": [
+  [
+   {
+    "persona": "sports_fan",
+    "moves": [
+     {
+      "word": "5D",
+      "guess": "PRANAV",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "memory",
+      "confidence": 100,
+      "thought": "I remember Pranav Venkatesh won the World Rapid title."
+     },
+     {
+      "word": "1D",
+      "guess": "KING",
+      "right": true,
+      "letters_seen": "____",
+      "basis": "headline",
+      "confidence": 95,
+      "thought": "That has to be King, Shah Rukh Khan’s thriller."
+     },
+     {
+      "word": "3A",
+      "guess": "AKHILESH",
+      "right": true,
+      "letters_seen": "___I____",
+      "basis": "headline",
+      "confidence": 99,
+      "thought": "Akhilesh Yadav is the Samajwadi Party chief, and his name fits the crossing letters."
+     },
+     {
+      "word": "7A",
+      "guess": "ARJUN",
+      "right": true,
+      "letters_seen": "____N",
+      "basis": "memory",
+      "confidence": 99,
+      "thought": "Arjun Erigaisi was the second seed in the Open Blitz."
+     },
+     {
+      "word": "2D",
+      "guess": "KHARGE",
+      "right": true,
+      "letters_seen": "_H____",
+      "basis": "headline",
+      "confidence": 99,
+      "thought": "Kharge is the Congress president mentioned in the headline, and it fits the crossing letters."
+     },
+     {
+      "word": "8A",
+      "guess": "VAIBHAV",
+      "right": true,
+      "letters_seen": "______V",
+      "basis": "headline",
+      "confidence": 95,
+      "thought": "The first-ball-six headline points to Vaibhav Sooryavanshi."
+     },
+     {
+      "word": "4D",
+      "guess": "KIRIBATI",
+      "right": true,
+      "letters_seen": "K____A_I",
+      "basis": "general",
+      "confidence": 96,
+      "thought": "Kiribati’s islands are among the first places to welcome the New Year."
+     },
+     {
+      "word": "6A",
+      "guess": "",
+      "right": false,
+      "letters_seen": "__I_",
+      "basis": "none",
+      "confidence": 0,
+      "thought": "I can’t find a four-letter answer that fits the crossing letters."
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7,
+    "safety_nets": []
+   },
+   {
+    "persona": "entertainment_fan",
+    "moves": [
+     {
+      "word": "2D",
+      "guess": "KHARGE",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "headline",
+      "confidence": 99,
+      "thought": "Kharge is the Congress president mentioned in the headline."
+     },
+     {
+      "word": "5D",
+      "guess": "PRANAV",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "headline",
+      "confidence": 99,
+      "thought": "The headline names Pranav Venkatesh as the World Rapid champion."
+     },
+     {
+      "word": "1D",
+      "guess": "KING",
+      "right": true,
+      "letters_seen": "____",
+      "basis": "headline",
+      "confidence": 98,
+      "thought": "King is the Shah Rukh Khan film competing with Avengers: Doomsday."
+     },
+     {
+      "word": "3A",
+      "guess": "AKHILESH",
+      "right": true,
+      "letters_seen": "___I___H",
+      "basis": "headline",
+      "confidence": 98,
+      "thought": "Akhilesh fits the crossing letters and the clue about the Samajwadi Party chief."
+     },
+     {
+      "word": "4D",
+      "guess": "KIRIBATI",
+      "right": true,
+      "letters_seen": "K_______",
+      "basis": "general",
+      "confidence": 95,
+      "thought": "Kiribati is the nation whose islands are among the first to reach New Year midnight."
+     },
+     {
+      "word": "8A",
+      "guess": "VAIBHAV",
+      "right": true,
+      "letters_seen": "__I___V",
+      "basis": "headline",
+      "confidence": 91,
+      "thought": "The headline about Vaibhav facing the first ball points to him, and VAIBHAV fits the pattern."
+     },
+     {
+      "word": "7A",
+      "guess": "ARJUN",
+      "right": true,
+      "letters_seen": "A___N",
+      "basis": "general",
+      "confidence": 86,
+      "thought": "Arjun fits the pattern and sounds like the returning Blitz bronze medalist."
+     },
+     {
+      "word": "6A",
+      "guess": "",
+      "right": false,
+      "letters_seen": "__I_",
+      "basis": "none",
+      "confidence": 0,
+      "thought": "I can’t think of a four-letter answer that fits the crossing letters."
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7,
+    "safety_nets": []
+   },
+   {
+    "persona": "current_affairs_fan",
+    "moves": [
+     {
+      "word": "2D",
+      "guess": "KHARGE",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "memory",
+      "confidence": 99,
+      "thought": "Kharge was the Congress president in the Rajya Sabha exchange."
+     },
+     {
+      "word": "3A",
+      "guess": "AKHILESH",
+      "right": true,
+      "letters_seen": "_______H",
+      "basis": "memory",
+      "confidence": 99,
+      "thought": "Akhilesh Yadav was the SP chief in the candidate-name dispute."
+     },
+     {
+      "word": "5D",
+      "guess": "PRANAV",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "headline",
+      "confidence": 99,
+      "thought": "The headline names Pranav Venkatesh as the World Rapid champion."
+     },
+     {
+      "word": "4D",
+      "guess": "KIRIBATI",
+      "right": true,
+      "letters_seen": "K_______",
+      "basis": "general",
+      "confidence": 99,
+      "thought": "Kiribati is the island nation whose time zones reach the earliest New Year midnight."
+     },
+     {
+      "word": "7A",
+      "guess": "ARJUN",
+      "right": true,
+      "letters_seen": "A___N",
+      "basis": "general",
+      "confidence": 93,
+      "thought": "Arjun Erigaisi fits the five-letter pattern and the chess clue."
+     },
+     {
+      "word": "1D",
+      "guess": "KING",
+      "right": true,
+      "letters_seen": "_I__",
+      "basis": "headline",
+      "confidence": 95,
+      "thought": "King is the four-letter Shah Rukh Khan thriller in the headline."
+     },
+     {
+      "word": "6A",
+      "guess": "AXIS",
+      "right": true,
+      "letters_seen": "__I_",
+      "basis": "headline",
+      "confidence": 58,
+      "thought": "Axis fits the four-letter pattern and sounds like the bank named in the headline."
+     },
+     {
+      "word": "8A",
+      "guess": "",
+      "right": false,
+      "letters_seen": "__I___V",
+      "basis": "none",
+      "confidence": 0,
+      "thought": "I can’t identify the batter confidently from this clue."
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7,
+    "safety_nets": []
+   }
+  ],
+  [
+   {
+    "persona": "sports_fan",
+    "moves": [
+     {
+      "word": "5D",
+      "guess": "PRANAV",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "memory",
+      "confidence": 100,
+      "thought": "I remember Pranav won the World Rapid title."
+     },
+     {
+      "word": "1D",
+      "guess": "KING",
+      "right": true,
+      "letters_seen": "____",
+      "basis": "headline",
+      "confidence": 99,
+      "thought": "King is the Shah Rukh Khan thriller mentioned in the headline."
+     },
+     {
+      "word": "7A",
+      "guess": "ARJUN",
+      "right": true,
+      "letters_seen": "____N",
+      "basis": "memory",
+      "confidence": 100,
+      "thought": "Arjun Erigaisi was the second seed in the Open Blitz."
+     },
+     {
+      "word": "2D",
+      "guess": "KHARGE",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "headline",
+      "confidence": 98,
+      "thought": "Kharge is the Congress president named in the headline."
+     },
+     {
+      "word": "4D",
+      "guess": "KIRIBATI",
+      "right": true,
+      "letters_seen": "_____A__",
+      "basis": "general",
+      "confidence": 95,
+      "thought": "Kiribati’s time zones put its New Year ahead of India by eight and a half hours."
+     },
+     {
+      "word": "3A",
+      "guess": "AKHILESH",
+      "right": true,
+      "letters_seen": "_K_I___H",
+      "basis": "headline",
+      "confidence": 99,
+      "thought": "Akhilesh is the Samajwadi Party chief, and it fits the crossing letters."
+     },
+     {
+      "word": "8A",
+      "guess": "VAIBHAV",
+      "right": true,
+      "letters_seen": "__I___V",
+      "basis": "headline",
+      "confidence": 99,
+      "thought": "The headline names Vaibhav Sooryavanshi, and VAIBHAV fits the seven-letter pattern."
+     },
+     {
+      "word": "6A",
+      "guess": "AXIS",
+      "right": true,
+      "letters_seen": "__I_",
+      "basis": "headline",
+      "confidence": 62,
+      "thought": "Axis is a likely bank named in the account-freezing story, and it fits the crossing letters."
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 8,
+    "safety_nets": []
+   },
+   {
+    "persona": "entertainment_fan",
+    "moves": [
+     {
+      "word": "2D",
+      "guess": "KHARGE",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "headline",
+      "confidence": 99,
+      "thought": "That has to be Kharge, the Congress president named in the headline."
+     },
+     {
+      "word": "5D",
+      "guess": "PRANAV",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "headline",
+      "confidence": 98,
+      "thought": "Pranav Venkatesh won the 2026 World Rapid, so that fits the clue."
+     },
+     {
+      "word": "1D",
+      "guess": "KING",
+      "right": true,
+      "letters_seen": "____",
+      "basis": "headline",
+      "confidence": 98,
+      "thought": "The headline says King took nearly 10,000 shows from Avengers: Doomsday."
+     },
+     {
+      "word": "3A",
+      "guess": "AKHILESH",
+      "right": true,
+      "letters_seen": "___I___H",
+      "basis": "headline",
+      "confidence": 98,
+      "thought": "Akhilesh Yadav fits the crossings and the clue about the unopened envelope."
+     },
+     {
+      "word": "4D",
+      "guess": "KIRIBATI",
+      "right": true,
+      "letters_seen": "K_______",
+      "basis": "general",
+      "confidence": 95,
+      "thought": "Kiribati is the island nation whose New Year arrives that early."
+     },
+     {
+      "word": "7A",
+      "guess": "ARJUN",
+      "right": true,
+      "letters_seen": "A___N",
+      "basis": "headline",
+      "confidence": 88,
+      "thought": "Arjun is the five-letter name that fits the clue and the crossing pattern."
+     },
+     {
+      "word": "6A",
+      "guess": "UNIT",
+      "right": false,
+      "letters_seen": "__I_",
+      "basis": "headline",
+      "confidence": 18,
+      "thought": "The headline mentions a single-rupee credit, so I’ll try “unit.”"
+     },
+     {
+      "word": "8A",
+      "guess": "",
+      "right": false,
+      "letters_seen": "__I___V",
+      "basis": "none",
+      "confidence": 0,
+      "thought": "I can’t identify the batter from the clue, and I don’t have a confident seven-letter fit for the crossing letters."
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 6,
+    "safety_nets": []
+   },
+   {
+    "persona": "current_affairs_fan",
+    "moves": [
+     {
+      "word": "2D",
+      "guess": "KHARGE",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "memory",
+      "confidence": 99,
+      "thought": "Kharge was the Congress president speaking in the Rajya Sabha."
+     },
+     {
+      "word": "3A",
+      "guess": "AKHILESH",
+      "right": true,
+      "letters_seen": "_______H",
+      "basis": "memory",
+      "confidence": 99,
+      "thought": "Akhilesh Yadav was the SP chief asking Congress for candidate names, and it fits the final H."
+     },
+     {
+      "word": "1D",
+      "guess": "KING",
+      "right": true,
+      "letters_seen": "_I__",
+      "basis": "headline",
+      "confidence": 97,
+      "thought": "The Shah Rukh Khan thriller is King, and it fits the crossing letters."
+     },
+     {
+      "word": "4D",
+      "guess": "KIRIBATI",
+      "right": true,
+      "letters_seen": "K_______",
+      "basis": "general",
+      "confidence": 99,
+      "thought": "Kiribati is eight letters and is the island nation whose midnight falls at 3:30 pm in India."
+     },
+     {
+      "word": "5D",
+      "guess": "PRANAV",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "headline",
+      "confidence": 95,
+      "thought": "The headline names Pranav Venkatesh as the new World Rapid champion."
+     },
+     {
+      "word": "7A",
+      "guess": "ARJUN",
+      "right": true,
+      "letters_seen": "A___N",
+      "basis": "general",
+      "confidence": 91,
+      "thought": "Arjun Erigaisi fits the five letters and the chess headline."
+     },
+     {
+      "word": "6A",
+      "guess": "",
+      "right": false,
+      "letters_seen": "__I_",
+      "basis": "none",
+      "confidence": 0,
+      "thought": "I can’t identify the account-related answer from the clue and crossing letters."
+     },
+     {
+      "word": "8A",
+      "guess": "",
+      "right": false,
+      "letters_seen": "__I___V",
+      "basis": "none",
+      "confidence": 0,
+      "thought": "I can’t place the batter from the clue or the letters I have."
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 6,
+    "safety_nets": []
+   }
+  ],
+  [
+   {
+    "persona": "sports_fan",
+    "moves": [
+     {
+      "word": "5D",
+      "guess": "PRANAV",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "memory",
+      "confidence": 99,
+      "thought": "Pranav won the World Rapid, so this one’s clear."
+     },
+     {
+      "word": "3A",
+      "guess": "AKHILESH",
+      "right": true,
+      "letters_seen": "________",
+      "basis": "headline",
+      "confidence": 99,
+      "thought": "Akhilesh Yadav is the Samajwadi Party chief mentioned in the headline."
+     },
+     {
+      "word": "7A",
+      "guess": "ARJUN",
+      "right": true,
+      "letters_seen": "____N",
+      "basis": "memory",
+      "confidence": 99,
+      "thought": "Arjun Erigaisi is the second seed in the Open, so ARJUN fits."
+     },
+     {
+      "word": "1D",
+      "guess": "KING",
+      "right": true,
+      "letters_seen": "_I__",
+      "basis": "headline",
+      "confidence": 99,
+      "thought": "King is the Shah Rukh Khan thriller mentioned in the headline."
+     },
+     {
+      "word": "2D",
+      "guess": "KHARGE",
+      "right": true,
+      "letters_seen": "_H____",
+      "basis": "headline",
+      "confidence": 98,
+      "thought": "Kharge fits the clue and the crossing letters."
+     },
+     {
+      "word": "4D",
+      "guess": "KIRIBATI",
+      "right": true,
+      "letters_seen": "K____A__",
+      "basis": "general",
+      "confidence": 96,
+      "thought": "Kiritimati in Kiribati hits midnight when it’s 3:30 pm in India."
+     },
+     {
+      "word": "6A",
+      "guess": "ANIL",
+      "right": false,
+      "letters_seen": "__I_",
+      "basis": "general",
+      "confidence": 12,
+      "thought": "I can’t recall the account holder’s name, so ANIL is only a tentative fit for the pattern."
+     },
+     {
+      "word": "8A",
+      "guess": "",
+      "right": false,
+      "letters_seen": "__I___V",
+      "basis": "none",
+      "confidence": 0,
+      "thought": "I can’t think of a seven-letter batter’s name that fits the crossings."
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 6,
+    "safety_nets": []
+   },
+   {
+    "persona": "entertainment_fan",
+    "moves": [
+     {
+      "word": "1D",
+      "guess": "KING",
+      "right": true,
+      "letters_seen": "____",
+      "basis": "headline",
+      "confidence": 98,
+      "thought": "The headline says Shah Rukh Khan’s King took shows from Avengers: Doomsday."
+     },
+     {
+      "word": "3A",
+      "guess": "AKHILESH",
+      "right": true,
+      "letters_seen": "___I____",
+      "basis": "headline",
+      "confidence": 99,
+      "thought": "Akhilesh Yadav is the Samajwadi Party chief, and the eight letters fit the crossings."
+     },
+     {
+      "word": "2D",
+      "guess": "KHARGE",
+      "right": true,
+      "letters_seen": "_H____",
+      "basis": "headline",
+      "confidence": 99,
+      "thought": "The headline mentions Kharge, and the six letters fit."
+     },
+     {
+      "word": "5D",
+      "guess": "PRANAV",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "headline",
+      "confidence": 98,
+      "thought": "The headline names Pranav Venkatesh as the new World Rapid champion."
+     },
+     {
+      "word": "4D",
+      "guess": "KIRIBATI",
+      "right": true,
+      "letters_seen": "K_______",
+      "basis": "general",
+      "confidence": 99,
+      "thought": "Kiribati is the Pacific island nation whose New Year arrives when it’s 3:30 pm in India."
+     },
+     {
+      "word": "7A",
+      "guess": "ARJUN",
+      "right": true,
+      "letters_seen": "A___N",
+      "basis": "headline",
+      "confidence": 87,
+      "thought": "Arjun is the returning blitz bronze medallist, and it fits the letters."
+     },
+     {
+      "word": "6A",
+      "guess": "AXIS",
+      "right": true,
+      "letters_seen": "__I_",
+      "basis": "headline",
+      "confidence": 64,
+      "thought": "I think the bank was Axis, which fits the crossing letters."
+     },
+     {
+      "word": "8A",
+      "guess": "VAIBHAV",
+      "right": true,
+      "letters_seen": "__I___V",
+      "basis": "headline",
+      "confidence": 94,
+      "thought": "Vaibhav Sooryavanshi fits the crossing letters and the cricket clue."
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 8,
+    "safety_nets": []
+   },
+   {
+    "persona": "current_affairs_fan",
+    "moves": [
+     {
+      "word": "2D",
+      "guess": "KHARGE",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "memory",
+      "confidence": 99,
+      "thought": "Kharge made the Rajya Sabha remarks in the story I read."
+     },
+     {
+      "word": "3A",
+      "guess": "AKHILESH",
+      "right": true,
+      "letters_seen": "_______H",
+      "basis": "memory",
+      "confidence": 99,
+      "thought": "Akhilesh Yadav was the Samajwadi Party chief in the seat-talks story."
+     },
+     {
+      "word": "5D",
+      "guess": "PRANAV",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "headline",
+      "confidence": 99,
+      "thought": "The headline names Pranav Venkatesh as the World Rapid champion."
+     },
+     {
+      "word": "4D",
+      "guess": "KIRIBATI",
+      "right": true,
+      "letters_seen": "K_______",
+      "basis": "general",
+      "confidence": 96,
+      "thought": "Kiribati is the island nation known for being among the first to reach New Year."
+     },
+     {
+      "word": "1D",
+      "guess": "KING",
+      "right": true,
+      "letters_seen": "_I__",
+      "basis": "headline",
+      "confidence": 96,
+      "thought": "The headline says Shah Rukh’s King took shows from Avengers: Doomsday."
+     },
+     {
+      "word": "8A",
+      "guess": "VAIBHAV",
+      "right": true,
+      "letters_seen": "__I___V",
+      "basis": "headline",
+      "confidence": 88,
+      "thought": "Vaibhav fits the letters and the headline about Sooryavanshi facing the first ball."
+     },
+     {
+      "word": "7A",
+      "guess": "ARJUN",
+      "right": true,
+      "letters_seen": "A___N",
+      "basis": "general",
+      "confidence": 78,
+      "thought": "Arjun is the likely Indian returning as a Blitz bronze medallist and seeded second in the Open."
+     },
+     {
+      "word": "6A",
+      "guess": "RBIK",
+      "right": false,
+      "letters_seen": "__I_",
+      "basis": "headline",
+      "confidence": 5,
+      "thought": "The headline says the Gujarat High Court ordered the bank to unlock the account, but I’m unsure of the four-letter answer."
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7,
+    "safety_nets": []
+   }
+  ]
+ ]
+}

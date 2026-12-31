@@ -1,0 +1,1122 @@
+{
+ "puzzle": {
+  "puzzle_id": "compare-2026-12-29-learned",
+  "news_date": "2026-12-29",
+  "grid": [
+   "##P###A#V",
+   "#PRIYANKA",
+   "##A###A#N",
+   "JANUS#N#V",
+   "E#A#U#D#A",
+   "N#V#H###S",
+   "N###A###I",
+   "E###N####",
+   "R#CHARVI#"
+  ],
+  "words": [
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 3,
+    "answer": "PRANAV",
+    "clue": "2026 World Rapid champion who broke a four-way tie in the final round",
+    "topic": "sports",
+    "source": {
+     "title": "Carlsen questions world title again; Pranav’s move-by-move quality shoots down critique",
+     "url": "https://indianexpress.com/article/sports/chess/magnus-carlsen-world-title-pranav-venkatesh-quality-critique-11025683/",
+     "published_date": "2026-12-29"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 7,
+    "answer": "ANAND",
+    "clue": "India's first open World Rapid champion, who gave its second extra lessons",
+    "topic": "sports",
+    "source": {
+     "title": "Pranav Venkatesh: the making of India’s new World Rapid chess champion",
+     "url": "https://indianexpress.com/article/sports/chess/pranav-venkatesh-the-making-of-indias-new-world-rapid-chess-champion-11026030/",
+     "published_date": "2026-12-29"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 1,
+    "col": 9,
+    "answer": "VANVASI",
+    "clue": "RSS-preferred term that Rahul Gandhi said diminished tribal identity and rights",
+    "topic": "current_affairs",
+    "source": {
+     "title": "‘My community ruined’: Kharge blames BJP, RSS, V-P cites Razakars",
+     "url": "https://indianexpress.com/article/india/mallikarjun-kharge-rss-bjp-ruined-adivasis-vanvasi-row-rajya-sabha-11025518/",
+     "published_date": "2026-12-29"
+    }
+   },
+   {
+    "id": "4A",
+    "direction": "across",
+    "row": 2,
+    "col": 2,
+    "answer": "PRIYANKA",
+    "clue": "Negotiator who said no answer had arrived for six days",
+    "topic": "current_affairs",
+    "source": {
+     "title": "‘Will never share’: Congress rejects SP demand for candidate names on seats it wishes to contest",
+     "url": "https://indianexpress.com/article/india/congress-samajwadi-party-alliance-up-elections-seat-sharing-candidates-list-11024800/",
+     "published_date": "2026-12-29"
+    }
+   },
+   {
+    "id": "5A",
+    "direction": "across",
+    "row": 4,
+    "col": 1,
+    "answer": "JANUS",
+    "clue": "Roman god of doorways with one face looking back and one ahead",
+    "topic": "entertainment",
+    "source": {
+     "title": "Happy New Year 2027: Top 120+ Wishes, Messages, Greeting Cards, Pictures, GIFs, Images, Whatsapp Status and Quotes to share with your loved ones",
+     "url": "https://timesofindia.indiatimes.com/etimes/trending/happy-new-year-2027-top-50-wishes-messages-greetings-card-gifs-whatsapp-app-facebook-story-and-quotes-to-share-with-your-loved-ones/articleshow/137111419.cms",
+     "published_date": "2026-12-29"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 4,
+    "col": 1,
+    "answer": "JENNER",
+    "clue": "Jersey player who fielded for England as Broad's substitute against South Africa",
+    "topic": "sports",
+    "source": {
+     "title": "Jersey – the smallest country trying to qualify for the 2027 Cricket World Cup",
+     "url": "https://indianexpress.com/article/sports/cricket/jersey-qualify-icc-world-cup-qualifier-odi-status-island-nation-11025278/",
+     "published_date": "2026-12-29"
+    }
+   },
+   {
+    "id": "6D",
+    "direction": "down",
+    "row": 4,
+    "col": 5,
+    "answer": "SUHANA",
+    "clue": "Actor playing Mahek opposite the hug-averse Vijay in the new King promo",
+    "topic": "entertainment",
+    "source": {
+     "title": "SRK, Suhana, Baadshah throwback: What’s in King’s new promo released after Durga Puja scene row",
+     "url": "https://indianexpress.com/article/entertainment/bollywood/king-shah-rukh-khan-drops-new-promo-featuring-suhana-after-durga-puja-scene-row-11025878/",
+     "published_date": "2026-12-29"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 9,
+    "col": 3,
+    "answer": "CHARVI",
+    "clue": "Twelve-year-old who entered the Women's Blitz three rating points above Vantika Agrawal",
+    "topic": "sports",
+    "source": {
+     "title": "World Blitz Championship 2026: Full list of Indians in Open and Women’s sections, seedings, ratings, and IST schedule",
+     "url": "https://indianexpress.com/article/sports/chess/world-blitz-championship-2026-india-squad-seeding-rating-schedule-11024971/",
+     "published_date": "2026-12-29"
+    }
+   }
+  ],
+  "plays": [
+   {
+    "persona": "sports_fan",
+    "attempts": [
+     {
+      "word": "1D",
+      "guess": "PRANAV"
+     },
+     {
+      "word": "2D",
+      "guess": "ANAND"
+     },
+     {
+      "word": "5A",
+      "guess": "JANUS"
+     },
+     {
+      "word": "5D",
+      "guess": "JENNER"
+     },
+     {
+      "word": "3D",
+      "guess": "VANVASI"
+     },
+     {
+      "word": "6D",
+      "guess": "SUHANA"
+     },
+     {
+      "word": "7A",
+      "guess": "ANANYA"
+     },
+     {
+      "word": "4A",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 6
+   },
+   {
+    "persona": "entertainment_fan",
+    "attempts": [
+     {
+      "word": "5A",
+      "guess": "JANUS"
+     },
+     {
+      "word": "6D",
+      "guess": "SUHANA"
+     },
+     {
+      "word": "1D",
+      "guess": "PRANAV"
+     },
+     {
+      "word": "5D",
+      "guess": "JENNER"
+     },
+     {
+      "word": "3D",
+      "guess": "VANVASI"
+     },
+     {
+      "word": "7A",
+      "guess": ""
+     },
+     {
+      "word": "2D",
+      "guess": ""
+     },
+     {
+      "word": "4A",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 5
+   },
+   {
+    "persona": "current_affairs_fan",
+    "attempts": [
+     {
+      "word": "1D",
+      "guess": "PRANAV"
+     },
+     {
+      "word": "3D",
+      "guess": "VANVASI"
+     },
+     {
+      "word": "5A",
+      "guess": "JANUS"
+     },
+     {
+      "word": "6D",
+      "guess": "SUHANA"
+     },
+     {
+      "word": "2D",
+      "guess": ""
+     },
+     {
+      "word": "5D",
+      "guess": "JENNER"
+     },
+     {
+      "word": "7A",
+      "guess": "ANANYA"
+     },
+     {
+      "word": "4A",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 5
+   }
+  ]
+ },
+ "why": {
+  "candidates": {
+   "offered": 37,
+   "kept": 34,
+   "dropped": {
+    "same answer twice": 3
+   }
+  },
+  "rejected": [
+   {
+    "answer": "PRIYANKA",
+    "level": "hard",
+    "clue": "Chief Congress negotiator who counted six days without a reply on seat-sharing",
+    "why": "“Counted six days without a reply” is awkward; she said they had gone six days without a reply."
+   }
+  ],
+  "creator_version": 5,
+  "safety_nets": [],
+  "words": {
+   "1D": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 1,
+    "crossings": 2,
+    "draft": "Indian grandmaster who won the 2026 World Rapid Championship",
+    "evidence": "On Monday in Istanbul, 20-year-old Grandmaster Pranav Venkatesh held his nerve on a tense final day to win the 2026 FIDE World Rapid Championship.",
+    "expected": {
+     "sports_fan": 0.974,
+     "entertainment_fan": 0.936,
+     "current_affairs_fan": 0.917
+    }
+   },
+   "2D": {
+    "level": "easy",
+    "in_headline": false,
+    "fame": 2,
+    "crossings": 1,
+    "draft": "Former World Rapid champion who gave Pranav extra classes",
+    "evidence": "Anand also gave him extra classes.",
+    "expected": {
+     "sports_fan": 0.938,
+     "entertainment_fan": 0.859,
+     "current_affairs_fan": 0.822
+    }
+   },
+   "3D": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 1,
+    "crossings": 1,
+    "draft": "Term at the centre of a confrontation between Rahul Gandhi and Kiren Rijiju",
+    "evidence": "While many tribals call themselves Adivasi, the RSS prefers the term Vanvasi.",
+    "expected": {
+     "sports_fan": 0.499,
+     "entertainment_fan": 0.583,
+     "current_affairs_fan": 0.802
+    }
+   },
+   "4A": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 2,
+    "crossings": 3,
+    "draft": "Negotiator who said no answer had arrived for six days",
+    "evidence": "Earlier in the day, Priyanka Gandhi Vadra, Congress MP and the party’s chief negotiator in the Uttar Pradesh seat-sharing talks, told reporters that they are in talks with the SP and are waiting for their reply to its proposal.",
+    "expected": {
+     "sports_fan": 0.709,
+     "entertainment_fan": 0.772,
+     "current_affairs_fan": 0.902
+    }
+   },
+   "5A": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 1,
+    "crossings": 3,
+    "draft": "Roman figure whose two faces echo the feeling of New Year's Eve",
+    "evidence": "The month is widely linked to Janus, the Roman god of doorways and beginnings, who was shown with two faces.",
+    "expected": {
+     "sports_fan": 0.585,
+     "entertainment_fan": 0.885,
+     "current_affairs_fan": 0.582
+    }
+   },
+   "5D": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 0,
+    "crossings": 1,
+    "draft": "Substitute fielder for Broad in an England versus South Africa Test",
+    "evidence": "Its most famous cricketer could be Jonty Jenner, turning out for Jersey since 2014, who played for Sussex, and slotted in as substitute fielder for Stuart Broad during the first Test between England and South Africa once.",
+    "expected": {
+     "sports_fan": 0.669,
+     "entertainment_fan": 0.405,
+     "current_affairs_fan": 0.321
+    }
+   },
+   "6D": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 1,
+    "crossings": 2,
+    "draft": "Actor whose character Mahek features in the new King promo",
+    "evidence": "While the earlier version of the song featured the actor taking on a group of women dressed in sarees, the new video focuses on the relationship between Shah Rukh and Suhana Khan’s characters, their comic exchanges and action sequences.",
+    "expected": {
+     "sports_fan": 0.915,
+     "entertainment_fan": 0.98,
+     "current_affairs_fan": 0.917
+    }
+   },
+   "7A": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 0,
+    "crossings": 1,
+    "draft": "Contender placed one seed ahead of Vantika Agrawal",
+    "evidence": "After turning heads with a massive rating surge in the Rapid event, 12-year-old Charvi Anilkumar (2333) enters the Women’s Blitz as the 32nd seed, sitting one spot ahead of Vantika Agrawal (2330) at 33rd.",
+    "expected": {
+     "sports_fan": 0.669,
+     "entertainment_fan": 0.405,
+     "current_affairs_fan": 0.321
+    }
+   }
+  },
+  "expected_solved": {
+   "sports_fan": 5.96,
+   "entertainment_fan": 5.82,
+   "current_affairs_fan": 5.59
+  },
+  "chance_on_target": {
+   "sports_fan": 0.56,
+   "entertainment_fan": 0.61,
+   "current_affairs_fan": 0.64
+  }
+ },
+ "plays": [
+  [
+   {
+    "persona": "sports_fan",
+    "moves": [
+     {
+      "word": "1D",
+      "guess": "PRANAV",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "memory",
+      "confidence": 100,
+      "thought": "Pranav won the World Rapid title, so that’s a sure fit."
+     },
+     {
+      "word": "2D",
+      "guess": "ANAND",
+      "right": true,
+      "letters_seen": "_____",
+      "basis": "memory",
+      "confidence": 99,
+      "thought": "Anand was India’s first open champion and spotted Pranav for WACA."
+     },
+     {
+      "word": "5A",
+      "guess": "JANUS",
+      "right": true,
+      "letters_seen": "__N__",
+      "basis": "general",
+      "confidence": 99,
+      "thought": "Janus is the Roman god of beginnings and doorways, looking both backward and forward."
+     },
+     {
+      "word": "5D",
+      "guess": "JENNER",
+      "right": true,
+      "letters_seen": "J_____",
+      "basis": "general",
+      "confidence": 85,
+      "thought": "Jonty Jenner is the Jersey cricketer who fielded as Broad’s substitute."
+     },
+     {
+      "word": "3D",
+      "guess": "VANVASI",
+      "right": true,
+      "letters_seen": "_______",
+      "basis": "general",
+      "confidence": 91,
+      "thought": "Vanvasi is the term Rahul Gandhi criticized as diminishing tribal identity."
+     },
+     {
+      "word": "6D",
+      "guess": "SUHANA",
+      "right": true,
+      "letters_seen": "S_____",
+      "basis": "headline",
+      "confidence": 78,
+      "thought": "Suhana seems the likely actor in the King promo."
+     },
+     {
+      "word": "7A",
+      "guess": "ANANYA",
+      "right": false,
+      "letters_seen": "__A___",
+      "basis": "letters",
+      "confidence": 23,
+      "thought": "Ananya fits the six-letter pattern, though I’m not sure she’s the player in the clue."
+     },
+     {
+      "word": "4A",
+      "guess": "",
+      "right": false,
+      "letters_seen": "_R___N_A",
+      "basis": "none",
+      "confidence": 0,
+      "thought": "I can’t identify the negotiator from the clue and crossings."
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 6,
+    "safety_nets": []
+   },
+   {
+    "persona": "entertainment_fan",
+    "moves": [
+     {
+      "word": "5A",
+      "guess": "JANUS",
+      "right": true,
+      "letters_seen": "_____",
+      "basis": "general",
+      "confidence": 99,
+      "thought": "Janus is the Roman god of doorways, looking both backward and forward."
+     },
+     {
+      "word": "6D",
+      "guess": "SUHANA",
+      "right": true,
+      "letters_seen": "S_____",
+      "basis": "memory",
+      "confidence": 91,
+      "thought": "I remember Suhana Khan is part of the King promo, and her name fits the six letters."
+     },
+     {
+      "word": "1D",
+      "guess": "PRANAV",
+      "right": true,
+      "letters_seen": "___N__",
+      "basis": "headline",
+      "confidence": 98,
+      "thought": "Pranav Venkatesh is the World Rapid champion, and PRANAV fits the letters."
+     },
+     {
+      "word": "5D",
+      "guess": "JENNER",
+      "right": true,
+      "letters_seen": "J_____",
+      "basis": "general",
+      "confidence": 43,
+      "thought": "Jonty Jenner is associated with Jersey cricket, so his surname may fit the six-letter entry."
+     },
+     {
+      "word": "3D",
+      "guess": "VANVASI",
+      "right": true,
+      "letters_seen": "_______",
+      "basis": "headline",
+      "confidence": 91,
+      "thought": "Rahul Gandhi’s objection to the RSS-preferred term points to “Vanvasi.”"
+     },
+     {
+      "word": "7A",
+      "guess": "",
+      "right": false,
+      "letters_seen": "__A___",
+      "basis": "none",
+      "confidence": 0,
+      "thought": "I can’t identify the young player from the clues I have."
+     },
+     {
+      "word": "2D",
+      "guess": "",
+      "right": false,
+      "letters_seen": "_____",
+      "basis": "none",
+      "confidence": 0,
+      "thought": "I remember Pranav, but that name is six letters, so I can’t make it fit."
+     },
+     {
+      "word": "4A",
+      "guess": "",
+      "right": false,
+      "letters_seen": "_R_____A",
+      "basis": "none",
+      "confidence": 0,
+      "thought": "I can’t identify the negotiator confidently, and the names I can think of don’t fit the crossing letters."
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 5,
+    "safety_nets": []
+   },
+   {
+    "persona": "current_affairs_fan",
+    "moves": [
+     {
+      "word": "1D",
+      "guess": "PRANAV",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "headline",
+      "confidence": 98,
+      "thought": "Pranav Venkatesh is the World Rapid champion in the headlines."
+     },
+     {
+      "word": "3D",
+      "guess": "VANVASI",
+      "right": true,
+      "letters_seen": "_______",
+      "basis": "memory",
+      "confidence": 94,
+      "thought": "‘Vanvasi’ is the term Rahul Gandhi objected to as diminishing tribal identity."
+     },
+     {
+      "word": "5A",
+      "guess": "JANUS",
+      "right": true,
+      "letters_seen": "__N__",
+      "basis": "general",
+      "confidence": 100,
+      "thought": "Janus is the Roman god of doorways, and it fits the crossing pattern."
+     },
+     {
+      "word": "6D",
+      "guess": "SUHANA",
+      "right": true,
+      "letters_seen": "S_____",
+      "basis": "headline",
+      "confidence": 74,
+      "thought": "Suhana seems the likeliest match for the actor in the King promo."
+     },
+     {
+      "word": "2D",
+      "guess": "",
+      "right": false,
+      "letters_seen": "_____",
+      "basis": "none",
+      "confidence": 0,
+      "thought": "I can’t identify this one confidently from the clue or the letters."
+     },
+     {
+      "word": "5D",
+      "guess": "JENNER",
+      "right": true,
+      "letters_seen": "J_____",
+      "basis": "general",
+      "confidence": 65,
+      "thought": "Jonty Jenner sounds like the Jersey player who could have fielded as Broad’s substitute."
+     },
+     {
+      "word": "7A",
+      "guess": "ANANYA",
+      "right": false,
+      "letters_seen": "__A___",
+      "basis": "general",
+      "confidence": 12,
+      "thought": "I can’t identify the young player confidently, but Ananya fits the crossing pattern."
+     },
+     {
+      "word": "4A",
+      "guess": "",
+      "right": false,
+      "letters_seen": "_R_____A",
+      "basis": "none",
+      "confidence": 0,
+      "thought": "I can’t identify the negotiator from the stories or headlines, and I don’t have a fitting name for these letters."
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 5,
+    "safety_nets": []
+   }
+  ],
+  [
+   {
+    "persona": "sports_fan",
+    "moves": [
+     {
+      "word": "1D",
+      "guess": "PRANAV",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "memory",
+      "confidence": 100,
+      "thought": "Pranav won the World Rapid title in the final round."
+     },
+     {
+      "word": "2D",
+      "guess": "ANAND",
+      "right": true,
+      "letters_seen": "_____",
+      "basis": "memory",
+      "confidence": 95,
+      "thought": "Anand was India’s first open World Rapid champion."
+     },
+     {
+      "word": "5A",
+      "guess": "JANUS",
+      "right": true,
+      "letters_seen": "__N__",
+      "basis": "general",
+      "confidence": 99,
+      "thought": "Janus is the Roman god with one face looking back and one ahead."
+     },
+     {
+      "word": "3D",
+      "guess": "VANVASI",
+      "right": true,
+      "letters_seen": "_______",
+      "basis": "general",
+      "confidence": 88,
+      "thought": "Vanvasi is the RSS-preferred term Rahul Gandhi objected to."
+     },
+     {
+      "word": "5D",
+      "guess": "JENNER",
+      "right": true,
+      "letters_seen": "J_____",
+      "basis": "general",
+      "confidence": 83,
+      "thought": "Jonty Jenner is the Jersey cricketer who fits the clue and the six-letter pattern."
+     },
+     {
+      "word": "6D",
+      "guess": "SUHANA",
+      "right": true,
+      "letters_seen": "S_____",
+      "basis": "headline",
+      "confidence": 85,
+      "thought": "Suhana seems the likely Mahek in the King promo."
+     },
+     {
+      "word": "7A",
+      "guess": "",
+      "right": false,
+      "letters_seen": "__A___",
+      "basis": "none",
+      "confidence": 0,
+      "thought": "I can’t identify the 12-year-old from the clue and crossings yet."
+     },
+     {
+      "word": "4A",
+      "guess": "",
+      "right": false,
+      "letters_seen": "_R___N_A",
+      "basis": "none",
+      "confidence": 0,
+      "thought": "I can’t identify the negotiator from the clue and crossing letters alone."
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 6,
+    "safety_nets": []
+   },
+   {
+    "persona": "entertainment_fan",
+    "moves": [
+     {
+      "word": "1D",
+      "guess": "PRANAV",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "headline",
+      "confidence": 99,
+      "thought": "The headline names Pranav Venkatesh as the new World Rapid champion."
+     },
+     {
+      "word": "6D",
+      "guess": "SUHANA",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "memory",
+      "confidence": 90,
+      "thought": "I remember the promo centers on Vijay and Mahek’s father-daughter bond, so Mahek is Suhana."
+     },
+     {
+      "word": "5A",
+      "guess": "JANUS",
+      "right": true,
+      "letters_seen": "__N_S",
+      "basis": "general",
+      "confidence": 99,
+      "thought": "Janus is the Roman god of doorways, and it fits the crossing letters."
+     },
+     {
+      "word": "3D",
+      "guess": "VANVASI",
+      "right": true,
+      "letters_seen": "_______",
+      "basis": "headline",
+      "confidence": 95,
+      "thought": "Vanvasi is the term Rahul Gandhi said diminishes tribal identity and rights."
+     },
+     {
+      "word": "5D",
+      "guess": "JENNER",
+      "right": true,
+      "letters_seen": "J_____",
+      "basis": "headline",
+      "confidence": 85,
+      "thought": "Jonty Jenner is the Jersey cricketer who stepped in as a substitute fielder."
+     },
+     {
+      "word": "7A",
+      "guess": "",
+      "right": false,
+      "letters_seen": "__A___",
+      "basis": "none",
+      "confidence": 0,
+      "thought": "I can’t identify the twelve-year-old from the clues I have."
+     },
+     {
+      "word": "4A",
+      "guess": "",
+      "right": false,
+      "letters_seen": "_R_____A",
+      "basis": "none",
+      "confidence": 0,
+      "thought": "I can’t recall which negotiator this refers to, and the crossings don’t give me enough to identify them."
+     },
+     {
+      "word": "2D",
+      "guess": "ANAND",
+      "right": true,
+      "letters_seen": "_____",
+      "basis": "general",
+      "confidence": 63,
+      "thought": "Anand was India’s first World Rapid champion, so his surname seems to fit the clue."
+     },
+     {
+      "word": "4A",
+      "guess": "",
+      "right": false,
+      "letters_seen": "_R___N_A",
+      "basis": "none",
+      "confidence": 0,
+      "thought": "I can’t think of an eight-letter negotiator that fits the crossing letters."
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 6,
+    "safety_nets": []
+   },
+   {
+    "persona": "current_affairs_fan",
+    "moves": [
+     {
+      "word": "2D",
+      "guess": "ANAND",
+      "right": true,
+      "letters_seen": "_____",
+      "basis": "general",
+      "confidence": 90,
+      "thought": "Anand was India’s first open World Rapid champion."
+     },
+     {
+      "word": "1D",
+      "guess": "PRANAV",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "headline",
+      "confidence": 99,
+      "thought": "Pranav Venkatesh won the 2026 World Rapid title, and PRANAV fits six letters."
+     },
+     {
+      "word": "3D",
+      "guess": "VANVASI",
+      "right": true,
+      "letters_seen": "_______",
+      "basis": "general",
+      "confidence": 95,
+      "thought": "Vanvasi is the term used to frame tribal identity from an RSS perspective."
+     },
+     {
+      "word": "5A",
+      "guess": "JANUS",
+      "right": true,
+      "letters_seen": "__N__",
+      "basis": "general",
+      "confidence": 99,
+      "thought": "Janus is the Roman god of doorways, looking both backward and forward."
+     },
+     {
+      "word": "6D",
+      "guess": "SUHANA",
+      "right": true,
+      "letters_seen": "S_____",
+      "basis": "headline",
+      "confidence": 91,
+      "thought": "Suhana is named in the King promo headlines and fits the six-letter pattern."
+     },
+     {
+      "word": "7A",
+      "guess": "",
+      "right": false,
+      "letters_seen": "__A___",
+      "basis": "none",
+      "confidence": 0,
+      "thought": "I can’t place the young player’s name confidently from these clues."
+     },
+     {
+      "word": "4A",
+      "guess": "",
+      "right": false,
+      "letters_seen": "_R___N_A",
+      "basis": "none",
+      "confidence": 18,
+      "thought": "I can’t identify the negotiator from the clue and crossing letters with enough confidence."
+     },
+     {
+      "word": "5D",
+      "guess": "JENNER",
+      "right": true,
+      "letters_seen": "J_____",
+      "basis": "general",
+      "confidence": 78,
+      "thought": "Jonty Jenner is the Jersey cricketer, so his surname fits the six-letter slot."
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 6,
+    "safety_nets": []
+   }
+  ],
+  [
+   {
+    "persona": "sports_fan",
+    "moves": [
+     {
+      "word": "1D",
+      "guess": "PRANAV",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "memory",
+      "confidence": 100,
+      "thought": "Pranav won the 2026 World Rapid title, so this one’s certain."
+     },
+     {
+      "word": "2D",
+      "guess": "ANAND",
+      "right": true,
+      "letters_seen": "_____",
+      "basis": "memory",
+      "confidence": 99,
+      "thought": "Anand was India’s first open World Rapid champion and spotted Pranav for WACA."
+     },
+     {
+      "word": "5A",
+      "guess": "JANUS",
+      "right": true,
+      "letters_seen": "__N__",
+      "basis": "general",
+      "confidence": 99,
+      "thought": "Janus is the Roman god of doorways, with one face looking forward and one back."
+     },
+     {
+      "word": "3D",
+      "guess": "VANVASI",
+      "right": true,
+      "letters_seen": "_______",
+      "basis": "general",
+      "confidence": 90,
+      "thought": "Vanvasi is the term often contrasted with Adivasi in debates about tribal identity."
+     },
+     {
+      "word": "5D",
+      "guess": "JENNER",
+      "right": true,
+      "letters_seen": "J_____",
+      "basis": "general",
+      "confidence": 72,
+      "thought": "Jonty Jenner is the Jersey cricketer I remember filling in as a substitute fielder."
+     },
+     {
+      "word": "6D",
+      "guess": "SUHANA",
+      "right": true,
+      "letters_seen": "S_____",
+      "basis": "headline",
+      "confidence": 78,
+      "thought": "Suhana seems the likely Mahek opposite Vijay in the King promo."
+     },
+     {
+      "word": "4A",
+      "guess": "",
+      "right": false,
+      "letters_seen": "_R___N_A",
+      "basis": "none",
+      "confidence": 0,
+      "thought": "I can’t connect the negotiator clue to a name that fits the crossings."
+     },
+     {
+      "word": "7A",
+      "guess": "ANANYA",
+      "right": false,
+      "letters_seen": "__A___",
+      "basis": "letters",
+      "confidence": 46,
+      "thought": "Ananya fits the pattern, though I’m not sure she’s the player named in the clue."
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 6,
+    "safety_nets": []
+   },
+   {
+    "persona": "entertainment_fan",
+    "moves": [
+     {
+      "word": "1D",
+      "guess": "PRANAV",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "headline",
+      "confidence": 98,
+      "thought": "Pranav Venkatesh was the 2026 World Rapid champion."
+     },
+     {
+      "word": "6D",
+      "guess": "SUHANA",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "memory",
+      "confidence": 95,
+      "thought": "Mahek is Vijay’s daughter, so I think she’s played by Suhana Khan."
+     },
+     {
+      "word": "5A",
+      "guess": "JANUS",
+      "right": true,
+      "letters_seen": "__N_S",
+      "basis": "general",
+      "confidence": 99,
+      "thought": "Janus is the Roman god of doorways, and it fits the crossing letters."
+     },
+     {
+      "word": "3D",
+      "guess": "VANVASI",
+      "right": true,
+      "letters_seen": "_______",
+      "basis": "headline",
+      "confidence": 92,
+      "thought": "“Vanvasi” is the seven-letter term at the center of the tribal-identity row."
+     },
+     {
+      "word": "5D",
+      "guess": "JENNER",
+      "right": true,
+      "letters_seen": "J_____",
+      "basis": "general",
+      "confidence": 45,
+      "thought": "I think the Jersey substitute fielder was Jonty Jenner, so I’ll try his surname."
+     },
+     {
+      "word": "2D",
+      "guess": "VISHY",
+      "right": false,
+      "letters_seen": "_____",
+      "basis": "general",
+      "confidence": 35,
+      "thought": "Vishy Anand was an early Indian rapid champion, and the five-letter length fits."
+     },
+     {
+      "word": "7A",
+      "guess": "ANANYA",
+      "right": false,
+      "letters_seen": "__A___",
+      "basis": "general",
+      "confidence": 28,
+      "thought": "Ananya fits the six-letter pattern, though I’m not sure she’s the player."
+     },
+     {
+      "word": "4A",
+      "guess": "PRASANNA",
+      "right": false,
+      "letters_seen": "_R_____A",
+      "basis": "letters",
+      "confidence": 10,
+      "thought": "I can make the crossing pattern fit, but I’m not sure who the negotiator is."
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 5,
+    "safety_nets": []
+   },
+   {
+    "persona": "current_affairs_fan",
+    "moves": [
+     {
+      "word": "1D",
+      "guess": "PRANAV",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "headline",
+      "confidence": 98,
+      "thought": "Pranav Venkatesh is the World Rapid champion named in the headlines."
+     },
+     {
+      "word": "2D",
+      "guess": "ANAND",
+      "right": true,
+      "letters_seen": "_____",
+      "basis": "general",
+      "confidence": 18,
+      "thought": "Anand is a five-letter Indian chess name, though I’m not sure how it fits the clue."
+     },
+     {
+      "word": "5A",
+      "guess": "JANUS",
+      "right": true,
+      "letters_seen": "__N__",
+      "basis": "general",
+      "confidence": 99,
+      "thought": "Janus is the Roman god of doorways, looking both backward and forward."
+     },
+     {
+      "word": "3D",
+      "guess": "VANVASI",
+      "right": true,
+      "letters_seen": "_______",
+      "basis": "general",
+      "confidence": 87,
+      "thought": "Vanvasi is the term often contrasted with Adivasi in this debate."
+     },
+     {
+      "word": "5D",
+      "guess": "JENNER",
+      "right": true,
+      "letters_seen": "J_____",
+      "basis": "general",
+      "confidence": 55,
+      "thought": "Jonty Jenner is the Jersey cricketer who fits the clue, so I’ll try his surname."
+     },
+     {
+      "word": "6D",
+      "guess": "SUHANA",
+      "right": true,
+      "letters_seen": "S_____",
+      "basis": "headline",
+      "confidence": 85,
+      "thought": "The King promo headline mentions Suhana, and it fits the six-letter pattern."
+     },
+     {
+      "word": "4A",
+      "guess": "",
+      "right": false,
+      "letters_seen": "_R___N_A",
+      "basis": "none",
+      "confidence": 0,
+      "thought": "I can’t identify the negotiator confidently from the clues and letters."
+     },
+     {
+      "word": "7A",
+      "guess": "SRAVYA",
+      "right": false,
+      "letters_seen": "__A___",
+      "basis": "headline",
+      "confidence": 22,
+      "thought": "I only glanced at the blitz headline, but Sravya seems like a plausible young player."
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 6,
+    "safety_nets": []
+   }
+  ]
+ ]
+}

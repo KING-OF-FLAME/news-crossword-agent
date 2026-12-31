@@ -1,0 +1,1182 @@
+{
+ "puzzle": {
+  "puzzle_id": "compare-2026-12-30-learned",
+  "news_date": "2026-12-30",
+  "grid": [
+   "C#P#DILIP",
+   "A#R#H####",
+   "B#I#O#T##",
+   "R#Y#L#E#A",
+   "AKASA#T#R",
+   "L#N#KOHLI",
+   "##K#I#E#J",
+   "##A#A#R#I",
+   "########T"
+  ],
+  "words": [
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 1,
+    "answer": "CABRAL",
+    "clue": "Scorer whose extra-time strike nearly sent the defending champions home",
+    "topic": "sports",
+    "source": {
+     "title": "2026 Re-imagined: What if Cape Verde had sent Messi’s Argentina out of FIFA WC in R32",
+     "url": "https://indianexpress.com/article/sports/football/2026-reimagined-what-if-cape-verde-beat-messi-argentina-fifa-world-cup-r32-11026418/",
+     "published_date": "2026-12-30"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 3,
+    "answer": "PRIYANKA",
+    "clue": "Congress leader who met Akhilesh for alliance talks after the 'gaddar' row",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Will the UP alliance hold? Akhilesh Yadav and Priyanka Gandhi meet after ‘gaddar’ row",
+     "url": "https://indianexpress.com/article/political-pulse/akhilesh-yadav-priyanka-gandhi-meet-congress-sp-up-elections-11026912/",
+     "published_date": "2026-12-30"
+    }
+   },
+   {
+    "id": "3A",
+    "direction": "across",
+    "row": 1,
+    "col": 5,
+    "answer": "DILIP",
+    "clue": "Former selector who praised Jaiswal for going big after reaching a hundred",
+    "topic": "sports",
+    "source": {
+     "title": "‘Very hard to ignore him’: Former Indian selector on Yashasvi Jaiswal",
+     "url": "https://indianexpress.com/article/sports/cricket/dilip-vengsarkar-backs-yashasvi-jaiswal-2027-world-cup-vijay-hazare-trophy-11027124/",
+     "published_date": "2026-12-30"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 1,
+    "col": 5,
+    "answer": "DHOLAKIA",
+    "clue": "Parzania director who rallied to Shah Rukh's defense during the orange-outfit uproar",
+    "topic": "entertainment",
+    "source": {
+     "title": "Shah Rukh Khan’s Raees director hits back at King controversy: ‘Dharam ka dhandha nahi karta’",
+     "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khans-raees-director-hits-back-at-king-controversy-dharam-ka-dhandha-nahi-karta-11026556/",
+     "published_date": "2026-12-30"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 3,
+    "col": 7,
+    "answer": "TETHER",
+    "clue": "Cryptocurrency linked to funds from 19 accounts under investigation",
+    "topic": "current_affairs",
+    "source": {
+     "title": "6 more arrested in Rs 92.5-crore Bank of Maharashtra cyber heist; total arrests hit 10",
+     "url": "https://indianexpress.com/article/cities/pune/bank-of-maharashtra-cyber-heist-six-more-arrested-total-ten-pune-11026599/",
+     "published_date": "2026-12-30"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 4,
+    "col": 9,
+    "answer": "ARIJIT",
+    "clue": "Singer who reached his Goa concert on a scooter",
+    "topic": "entertainment",
+    "source": {
+     "title": "Arijit Singh reaches Goa concert on a scooter amid traffic jam, fans say, ‘Mad respect’",
+     "url": "https://indianexpress.com/article/entertainment/music/arijit-singh-earns-mad-respect-from-fans-after-he-reaches-goa-concert-on-a-scooter-11026391/",
+     "published_date": "2026-12-30"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 5,
+    "col": 1,
+    "answer": "AKASA",
+    "clue": "Airline accused of canceling a 640-seat holiday booking and reselling the tickets",
+    "topic": "other",
+    "source": {
+     "title": "‘Judge in the loop’: What Delhi High Court said about AI use in judgments",
+     "url": "https://indianexpress.com/article/legal-news/delhi-high-court-ai-use-judgements-11026531/",
+     "published_date": "2026-12-30"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 6,
+    "col": 5,
+    "answer": "KOHLI",
+    "clue": "India batter 12 international centuries shy of Sachin Tendulkar's record",
+    "topic": "sports",
+    "source": {
+     "title": "Can Virat Kohli reach 100 hundreds? Not if he retires after 2027 World Cup, says former India opener",
+     "url": "https://indianexpress.com/article/sports/cricket/virat-kohli-100-centuries-hundreds-sachin-tendulkar-2027-world-cup-retirement-11027042/",
+     "published_date": "2026-12-30"
+    }
+   }
+  ],
+  "plays": [
+   {
+    "persona": "sports_fan",
+    "attempts": [
+     {
+      "word": "1D",
+      "guess": "CABRAL"
+     },
+     {
+      "word": "3A",
+      "guess": "DILIP"
+     },
+     {
+      "word": "7A",
+      "guess": "KOHLI"
+     },
+     {
+      "word": "5D",
+      "guess": "ARIJIT"
+     },
+     {
+      "word": "3D",
+      "guess": "DHOLAKIA"
+     },
+     {
+      "word": "4D",
+      "guess": "TETHER"
+     },
+     {
+      "word": "2D",
+      "guess": "PRIYANKA"
+     },
+     {
+      "word": "6A",
+      "guess": "AKASA"
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 8
+   },
+   {
+    "persona": "entertainment_fan",
+    "attempts": [
+     {
+      "word": "5D",
+      "guess": "ARIJIT"
+     },
+     {
+      "word": "3D",
+      "guess": "DHOLAKIA"
+     },
+     {
+      "word": "2D",
+      "guess": "PRIYANKA"
+     },
+     {
+      "word": "3A",
+      "guess": "DILIP"
+     },
+     {
+      "word": "7A",
+      "guess": "KOHLI"
+     },
+     {
+      "word": "4D",
+      "guess": "TETHER"
+     },
+     {
+      "word": "6A",
+      "guess": "AKASA"
+     },
+     {
+      "word": "1D",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7
+   },
+   {
+    "persona": "current_affairs_fan",
+    "attempts": [
+     {
+      "word": "2D",
+      "guess": "PRIYANKA"
+     },
+     {
+      "word": "4D",
+      "guess": "TETHER"
+     },
+     {
+      "word": "5D",
+      "guess": "ARIJIT"
+     },
+     {
+      "word": "7A",
+      "guess": "KOHLI"
+     },
+     {
+      "word": "3D",
+      "guess": "DHOLAKIA"
+     },
+     {
+      "word": "6A",
+      "guess": "AKASA"
+     },
+     {
+      "word": "3A",
+      "guess": "DILIP"
+     },
+     {
+      "word": "1D",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7
+   }
+  ]
+ },
+ "why": {
+  "candidates": {
+   "offered": 47,
+   "kept": 44,
+   "dropped": {
+    "same answer twice": 3
+   }
+  },
+  "rejected": [
+   {
+    "answer": "TETHER",
+    "level": "hard",
+    "clue": "Cryptocurrency investigators are tracing after Rs 54 crore reached 19 accounts",
+    "why": "The story says around Rs 54 crore, not exactly Rs 54 crore."
+   },
+   {
+    "answer": "SENSEI",
+    "level": "hard",
+    "clue": "Company behind 5,400 challans in 30 days without a constable on the road",
+    "why": "The story names Sensei AI as the implementer but does not identify it as a company."
+   },
+   {
+    "answer": "SENSEI",
+    "level": "hard",
+    "clue": "Company whose trial system captured vehicles obstructing traffic for over three minutes",
+    "why": "The story names Sensei AI as the implementer but does not identify it as a company."
+   },
+   {
+    "answer": "SENSEI",
+    "level": "medium",
+    "clue": "Company behind Pune's 30-day traffic trial with 5,400 challans and zero constables",
+    "why": "The story names Sensei AI as the implementer but does not identify it as a company."
+   },
+   {
+    "answer": "SENSEI",
+    "level": "medium",
+    "clue": "Company behind the system detecting obstructive parking on FC Road",
+    "why": "The story names Sensei AI as the implementer but does not explicitly identify it as a company."
+   },
+   {
+    "answer": "SENSEI",
+    "level": "easy",
+    "clue": "Company behind Pune's AI traffic trial: 5,400 challans, zero constables",
+    "why": "The story identifies Sensei AI as the implementer but does not explicitly call it a company."
+   },
+   {
+    "answer": "SENSEI",
+    "level": "easy",
+    "clue": "Company that implemented Pune's AI traffic enforcement trial",
+    "why": "The story names Sensei AI as the implementer but does not explicitly identify it as a company."
+   },
+   {
+    "answer": "ARIJIT",
+    "level": "easy",
+    "clue": "Goa concert singer who thanked people for making way for his scooter",
+    "why": "He credited people on the street for making way, but explicitly thanked the audience for coming."
+   }
+  ],
+  "creator_version": 5,
+  "safety_nets": [],
+  "words": {
+   "1D": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 0,
+    "crossings": 1,
+    "draft": "Cape Verde player whose goal might have become football folklore",
+    "evidence": "Sidny Lopes Cabral had set the stage for one of the greatest upsets in the tournament’s history with a stunning strike in extra time against the defending champions in the Round of 32.",
+    "expected": {
+     "sports_fan": 0.669,
+     "entertainment_fan": 0.405,
+     "current_affairs_fan": 0.321
+    }
+   },
+   "2D": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 2,
+    "crossings": 1,
+    "draft": "Congress leader who represented her party at the meeting with Akhilesh",
+    "evidence": "Priyanka Gandhi Vadra represented the Congress.",
+    "expected": {
+     "sports_fan": 0.947,
+     "entertainment_fan": 0.96,
+     "current_affairs_fan": 0.984
+    }
+   },
+   "3A": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 1,
+    "crossings": 1,
+    "draft": "Former selector who praised the habit of turning hundreds into big ones",
+    "evidence": "Former Indian cricketer and selector Dilip Vengsarkar said no one owns Indian cricket, and it is an injustice not to play Jaiswal.",
+    "expected": {
+     "sports_fan": 0.809,
+     "entertainment_fan": 0.594,
+     "current_affairs_fan": 0.506
+    }
+   },
+   "3D": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 0,
+    "crossings": 3,
+    "draft": "Parzania director who had previously condemned a hate attack on Shah Rukh",
+    "evidence": "While the film industry has largely kept mum on this controversy, director Rahul Dholakia became one of the few people to extend his support to SRK's latest foray.",
+    "expected": {
+     "sports_fan": 0.363,
+     "entertainment_fan": 0.765,
+     "current_affairs_fan": 0.358
+    }
+   },
+   "4D": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 0,
+    "crossings": 1,
+    "draft": "Cryptocurrency linked to funds from 19 accounts under investigation",
+    "evidence": "Officials said the six people received portions of siphoned funds and then converted the money into Tether (USDT) cryptocurrency.",
+    "expected": {
+     "sports_fan": 0.327,
+     "entertainment_fan": 0.405,
+     "current_affairs_fan": 0.667
+    }
+   },
+   "5D": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 2,
+    "crossings": 1,
+    "draft": "Singer who reached his Goa concert on a scooter",
+    "evidence": "Arijit Singh's Goa concert took an interesting turn after the singer arrived at the venue on a scooter.",
+    "expected": {
+     "sports_fan": 0.948,
+     "entertainment_fan": 0.987,
+     "current_affairs_fan": 0.95
+    }
+   },
+   "6A": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 1,
+    "crossings": 3,
+    "draft": "Airline for which an agency booked 640 Delhi-Goa seats",
+    "evidence": "The Delhi High Court has set aside a trial court judgment against the company that runs Akasa Air as Artificial Intelligence (AI) had been used in it “without proper application of mind”.",
+    "expected": {
+     "sports_fan": 0.585,
+     "entertainment_fan": 0.664,
+     "current_affairs_fan": 0.582
+    }
+   },
+   "7A": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 2,
+    "crossings": 3,
+    "draft": "India batter chasing 100 international hundreds before a possible retirement",
+    "evidence": "Virat Kohli may be in the twilight of his career but one wouldn't be able to tell judging by his form.",
+    "expected": {
+     "sports_fan": 0.988,
+     "entertainment_fan": 0.971,
+     "current_affairs_fan": 0.962
+    }
+   }
+  },
+  "expected_solved": {
+   "sports_fan": 5.64,
+   "entertainment_fan": 5.75,
+   "current_affairs_fan": 5.33
+  },
+  "chance_on_target": {
+   "sports_fan": 0.64,
+   "entertainment_fan": 0.62,
+   "current_affairs_fan": 0.63
+  }
+ },
+ "plays": [
+  [
+   {
+    "persona": "sports_fan",
+    "moves": [
+     {
+      "word": "1D",
+      "guess": "CABRAL",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "memory",
+      "confidence": 99,
+      "thought": "Cabral was the scorer of that imagined extra-time winner."
+     },
+     {
+      "word": "3A",
+      "guess": "DILIP",
+      "right": true,
+      "letters_seen": "_____",
+      "basis": "memory",
+      "confidence": 95,
+      "thought": "That was Dilip Vengsarkar praising Jaiswal’s form."
+     },
+     {
+      "word": "7A",
+      "guess": "KOHLI",
+      "right": true,
+      "letters_seen": "_____",
+      "basis": "memory",
+      "confidence": 100,
+      "thought": "Kohli is the batter the headlines say is 12 centuries short of the record."
+     },
+     {
+      "word": "5D",
+      "guess": "ARIJIT",
+      "right": true,
+      "letters_seen": "__I___",
+      "basis": "headline",
+      "confidence": 99,
+      "thought": "The Goa scooter headline points straight to Arijit Singh."
+     },
+     {
+      "word": "3D",
+      "guess": "DHOLAKIA",
+      "right": true,
+      "letters_seen": "D____K__",
+      "basis": "headline",
+      "confidence": 99,
+      "thought": "Rahul Dholakia is the Parzania director, and his name fits the crossing letters."
+     },
+     {
+      "word": "4D",
+      "guess": "TETHER",
+      "right": true,
+      "letters_seen": "___H__",
+      "basis": "headline",
+      "confidence": 94,
+      "thought": "The headline mentions USDT conversion, and TETHER fits the six-letter pattern."
+     },
+     {
+      "word": "2D",
+      "guess": "PRIYANKA",
+      "right": true,
+      "letters_seen": "________",
+      "basis": "headline",
+      "confidence": 99,
+      "thought": "The headline says Akhilesh and Priyanka met after the row."
+     },
+     {
+      "word": "6A",
+      "guess": "AKASA",
+      "right": true,
+      "letters_seen": "A_A_A",
+      "basis": "general",
+      "confidence": 85,
+      "thought": "Akasa fits the pattern and is an airline that could be involved in the booking dispute."
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 8,
+    "safety_nets": []
+   },
+   {
+    "persona": "entertainment_fan",
+    "moves": [
+     {
+      "word": "5D",
+      "guess": "ARIJIT",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "memory",
+      "confidence": 100,
+      "thought": "I remember the story about Arijit taking a scooter to his Goa concert."
+     },
+     {
+      "word": "3D",
+      "guess": "DHOLAKIA",
+      "right": true,
+      "letters_seen": "________",
+      "basis": "memory",
+      "confidence": 98,
+      "thought": "I remember Rahul Dholakia defending Shah Rukh Khan during the controversy."
+     },
+     {
+      "word": "2D",
+      "guess": "PRIYANKA",
+      "right": true,
+      "letters_seen": "________",
+      "basis": "headline",
+      "confidence": 99,
+      "thought": "The headline says Akhilesh and Priyanka Gandhi met after the row."
+     },
+     {
+      "word": "3A",
+      "guess": "DILIP",
+      "right": true,
+      "letters_seen": "D____",
+      "basis": "headline",
+      "confidence": 62,
+      "thought": "The headline points to a former selector, and Dilip is the best fit I can think of."
+     },
+     {
+      "word": "7A",
+      "guess": "KOHLI",
+      "right": true,
+      "letters_seen": "K___I",
+      "basis": "headline",
+      "confidence": 95,
+      "thought": "The headline about Kohli chasing Sachin’s record points to KOHLI."
+     },
+     {
+      "word": "4D",
+      "guess": "TETHER",
+      "right": true,
+      "letters_seen": "___H__",
+      "basis": "headline",
+      "confidence": 99,
+      "thought": "USDT is Tether, and it fits the crossing letters."
+     },
+     {
+      "word": "6A",
+      "guess": "AKASA",
+      "right": true,
+      "letters_seen": "__A_A",
+      "basis": "letters",
+      "confidence": 60,
+      "thought": "AKASA fits the five-letter pattern, though I don’t remember the airline story."
+     },
+     {
+      "word": "1D",
+      "guess": "",
+      "right": false,
+      "letters_seen": "____A_",
+      "basis": "none",
+      "confidence": 0,
+      "thought": "I can’t identify the scorer from the clue and crossing letters alone."
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7,
+    "safety_nets": []
+   },
+   {
+    "persona": "current_affairs_fan",
+    "moves": [
+     {
+      "word": "2D",
+      "guess": "PRIYANKA",
+      "right": true,
+      "letters_seen": "________",
+      "basis": "memory",
+      "confidence": 99,
+      "thought": "Priyanka Gandhi met Akhilesh after the ‘gaddar’ row."
+     },
+     {
+      "word": "4D",
+      "guess": "TETHER",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "memory",
+      "confidence": 95,
+      "thought": "The USDT trail points to Tether."
+     },
+     {
+      "word": "5D",
+      "guess": "ARIJIT",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "headline",
+      "confidence": 100,
+      "thought": "Arijit Singh was the singer who reached his Goa concert on a scooter."
+     },
+     {
+      "word": "7A",
+      "guess": "KOHLI",
+      "right": true,
+      "letters_seen": "__H_I",
+      "basis": "letters",
+      "confidence": 99,
+      "thought": "Kohli fits the crossing letters and the clue about Sachin’s century record."
+     },
+     {
+      "word": "3D",
+      "guess": "DHOLAKIA",
+      "right": true,
+      "letters_seen": "_____K__",
+      "basis": "headline",
+      "confidence": 95,
+      "thought": "The Raees director is Rahul Dholakia, and DHOLAKIA fits the eight-letter pattern."
+     },
+     {
+      "word": "6A",
+      "guess": "AKASA",
+      "right": true,
+      "letters_seen": "__A_A",
+      "basis": "letters",
+      "confidence": 78,
+      "thought": "Akasa fits the five-letter pattern and is an airline."
+     },
+     {
+      "word": "3A",
+      "guess": "DILIP",
+      "right": true,
+      "letters_seen": "D____",
+      "basis": "general",
+      "confidence": 38,
+      "thought": "Dilip Vengsarkar is a former selector, and his name fits the five-letter pattern."
+     },
+     {
+      "word": "1D",
+      "guess": "",
+      "right": false,
+      "letters_seen": "____A_",
+      "basis": "none",
+      "confidence": 0,
+      "thought": "I can’t confidently identify the scorer from the clue and crossings."
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7,
+    "safety_nets": []
+   }
+  ],
+  [
+   {
+    "persona": "sports_fan",
+    "moves": [
+     {
+      "word": "1D",
+      "guess": "CABRAL",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "memory",
+      "confidence": 94,
+      "thought": "Sidny Lopes Cabral was the player imagined scoring the extra-time winner."
+     },
+     {
+      "word": "7A",
+      "guess": "VIRAT",
+      "right": false,
+      "letters_seen": "_____",
+      "basis": "memory",
+      "confidence": 99,
+      "thought": "Kohli is the batter the headline is talking about."
+     },
+     {
+      "word": "5D",
+      "guess": "ARIJIT",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "headline",
+      "confidence": 99,
+      "thought": "Arijit Singh was the singer who reached his Goa concert on a scooter."
+     },
+     {
+      "word": "3A",
+      "guess": "DILIP",
+      "right": true,
+      "letters_seen": "_____",
+      "basis": "memory",
+      "confidence": 97,
+      "thought": "That’s Dilip Vengsarkar, the former selector who backed Jaiswal."
+     },
+     {
+      "word": "2D",
+      "guess": "PRIYANKA",
+      "right": true,
+      "letters_seen": "________",
+      "basis": "headline",
+      "confidence": 99,
+      "thought": "The headline says Akhilesh met Priyanka Gandhi after the ‘gaddar’ row."
+     },
+     {
+      "word": "7A",
+      "guess": "KOHLI",
+      "right": true,
+      "letters_seen": "____I",
+      "basis": "memory",
+      "confidence": 100,
+      "thought": "Kohli has 88 hundreds, so KOHLI fits the clue and the final I."
+     },
+     {
+      "word": "3D",
+      "guess": "DHOLAKIA",
+      "right": true,
+      "letters_seen": "D____K__",
+      "basis": "headline",
+      "confidence": 98,
+      "thought": "Rahul Dholakia directed Parzania, and the crossing K fits."
+     },
+     {
+      "word": "4D",
+      "guess": "TETHER",
+      "right": true,
+      "letters_seen": "___H__",
+      "basis": "headline",
+      "confidence": 95,
+      "thought": "The headline mentions USDT conversion, and TETHER fits the crossing letters."
+     },
+     {
+      "word": "6A",
+      "guess": "AKASA",
+      "right": true,
+      "letters_seen": "A_A_A",
+      "basis": "general",
+      "confidence": 85,
+      "thought": "Akasa fits the airline clue and the A _ A _ A pattern."
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 8,
+    "safety_nets": []
+   },
+   {
+    "persona": "entertainment_fan",
+    "moves": [
+     {
+      "word": "5D",
+      "guess": "ARIJIT",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "memory",
+      "confidence": 100,
+      "thought": "Arijit took a scooter to his Goa concert."
+     },
+     {
+      "word": "3D",
+      "guess": "DHOLAKIA",
+      "right": true,
+      "letters_seen": "________",
+      "basis": "memory",
+      "confidence": 99,
+      "thought": "I remember Rahul Dholakia backed Shah Rukh during the controversy."
+     },
+     {
+      "word": "2D",
+      "guess": "PRIYANKA",
+      "right": true,
+      "letters_seen": "________",
+      "basis": "headline",
+      "confidence": 94,
+      "thought": "The headline says Akhilesh met Priyanka Gandhi after the row."
+     },
+     {
+      "word": "4D",
+      "guess": "TETHER",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "headline",
+      "confidence": 95,
+      "thought": "The headline mentions USDT, which is Tether, and it fits six letters."
+     },
+     {
+      "word": "7A",
+      "guess": "KOHLI",
+      "right": true,
+      "letters_seen": "K_H_I",
+      "basis": "letters",
+      "confidence": 99,
+      "thought": "Kohli fits the pattern and the clue about chasing Sachin’s century record."
+     },
+     {
+      "word": "6A",
+      "guess": "AKASA",
+      "right": true,
+      "letters_seen": "__A_A",
+      "basis": "general",
+      "confidence": 78,
+      "thought": "Akasa fits the five-letter pattern and sounds like the airline in the clue."
+     },
+     {
+      "word": "3A",
+      "guess": "DILIP",
+      "right": true,
+      "letters_seen": "D____",
+      "basis": "headline",
+      "confidence": 65,
+      "thought": "Dilip Vengsarkar sounds like the former selector quoted about Jaiswal."
+     },
+     {
+      "word": "1D",
+      "guess": "",
+      "right": false,
+      "letters_seen": "____A_",
+      "basis": "none",
+      "confidence": 0,
+      "thought": "I can’t identify the scorer from the clues I have."
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7,
+    "safety_nets": []
+   },
+   {
+    "persona": "current_affairs_fan",
+    "moves": [
+     {
+      "word": "2D",
+      "guess": "PRIYANKA",
+      "right": true,
+      "letters_seen": "________",
+      "basis": "memory",
+      "confidence": 98,
+      "thought": "Priyanka Gandhi met Akhilesh after the ‘gaddar’ row."
+     },
+     {
+      "word": "4D",
+      "guess": "TETHER",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "memory",
+      "confidence": 94,
+      "thought": "The heist report said investigators were checking whether the money was converted to USDT, which is Tether."
+     },
+     {
+      "word": "5D",
+      "guess": "ARIJIT",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "headline",
+      "confidence": 99,
+      "thought": "Arijit Singh reached his Goa concert on a scooter."
+     },
+     {
+      "word": "3A",
+      "guess": "KIRAN",
+      "right": false,
+      "letters_seen": "_____",
+      "basis": "headline",
+      "confidence": 78,
+      "thought": "Kiran More is a former selector, and his first name fits the five letters."
+     },
+     {
+      "word": "3D",
+      "guess": "DHOLAKIA",
+      "right": true,
+      "letters_seen": "________",
+      "basis": "general",
+      "confidence": 95,
+      "thought": "Rahul Dholakia directed Parzania, and his surname fits the eight letters."
+     },
+     {
+      "word": "7A",
+      "guess": "KOHLI",
+      "right": true,
+      "letters_seen": "K_H_I",
+      "basis": "general",
+      "confidence": 99,
+      "thought": "Kohli fits the letters and the clue about international centuries."
+     },
+     {
+      "word": "3A",
+      "guess": "DILIP",
+      "right": true,
+      "letters_seen": "D____",
+      "basis": "headline",
+      "confidence": 35,
+      "thought": "Dilip Vengsarkar is a former selector, so his first name fits the five-letter pattern."
+     },
+     {
+      "word": "1D",
+      "guess": "MBAPPE",
+      "right": false,
+      "letters_seen": "______",
+      "basis": "general",
+      "confidence": 28,
+      "thought": "Mbappé’s extra-time goal is the best fit I can think of for the scorer clue."
+     },
+     {
+      "word": "6A",
+      "guess": "AKASA",
+      "right": true,
+      "letters_seen": "__A_A",
+      "basis": "general",
+      "confidence": 78,
+      "thought": "Akasa fits the pattern and is an Indian airline."
+     },
+     {
+      "word": "1D",
+      "guess": "",
+      "right": false,
+      "letters_seen": "____A_",
+      "basis": "none",
+      "confidence": 0,
+      "thought": "I can’t identify the scorer from the clue and crossings."
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7,
+    "safety_nets": []
+   }
+  ],
+  [
+   {
+    "persona": "sports_fan",
+    "moves": [
+     {
+      "word": "1D",
+      "guess": "CABRAL",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "memory",
+      "confidence": 98,
+      "thought": "Cabral was the scorer of that imagined extra-time winner."
+     },
+     {
+      "word": "5D",
+      "guess": "ARIJIT",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "headline",
+      "confidence": 100,
+      "thought": "The headline says Arijit Singh reached his Goa concert on a scooter."
+     },
+     {
+      "word": "7A",
+      "guess": "KOHLI",
+      "right": true,
+      "letters_seen": "____I",
+      "basis": "memory",
+      "confidence": 100,
+      "thought": "Kohli is the batter the clue is pointing to."
+     },
+     {
+      "word": "4D",
+      "guess": "TETHER",
+      "right": true,
+      "letters_seen": "___H__",
+      "basis": "headline",
+      "confidence": 94,
+      "thought": "The heist headline mentions USDT, which is Tether, and it fits the crossing pattern."
+     },
+     {
+      "word": "3A",
+      "guess": "DILIP",
+      "right": true,
+      "letters_seen": "_____",
+      "basis": "memory",
+      "confidence": 99,
+      "thought": "That’s Dilip Vengsarkar praising Jaiswal’s form."
+     },
+     {
+      "word": "3D",
+      "guess": "DHOLAKIA",
+      "right": true,
+      "letters_seen": "D____K__",
+      "basis": "headline",
+      "confidence": 98,
+      "thought": "That’s Parzania director Rahul Dholakia."
+     },
+     {
+      "word": "2D",
+      "guess": "PRIYANKA",
+      "right": true,
+      "letters_seen": "________",
+      "basis": "headline",
+      "confidence": 99,
+      "thought": "The headline says Akhilesh and Priyanka met after the ‘gaddar’ row."
+     },
+     {
+      "word": "6A",
+      "guess": "AKASA",
+      "right": true,
+      "letters_seen": "A_A_A",
+      "basis": "general",
+      "confidence": 78,
+      "thought": "Akasa fits the letters and sounds like the airline in the clue."
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 8,
+    "safety_nets": []
+   },
+   {
+    "persona": "entertainment_fan",
+    "moves": [
+     {
+      "word": "5D",
+      "guess": "ARIJIT",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "memory",
+      "confidence": 100,
+      "thought": "Arijit Singh made it to the Goa concert on a scooter."
+     },
+     {
+      "word": "2D",
+      "guess": "PRIYANKA",
+      "right": true,
+      "letters_seen": "________",
+      "basis": "headline",
+      "confidence": 99,
+      "thought": "The headline says Akhilesh and Priyanka Gandhi met after the ‘gaddar’ row."
+     },
+     {
+      "word": "3D",
+      "guess": "DHOLAKIA",
+      "right": true,
+      "letters_seen": "________",
+      "basis": "memory",
+      "confidence": 99,
+      "thought": "I remember Rahul Dholakia defended Shah Rukh Khan, and Dholakia fits eight letters."
+     },
+     {
+      "word": "7A",
+      "guess": "KOHLI",
+      "right": true,
+      "letters_seen": "K___I",
+      "basis": "general",
+      "confidence": 99,
+      "thought": "Kohli is the India batter chasing Sachin’s international-century record."
+     },
+     {
+      "word": "4D",
+      "guess": "TETHER",
+      "right": true,
+      "letters_seen": "___H__",
+      "basis": "headline",
+      "confidence": 98,
+      "thought": "The report specifically says investigators are focusing on USDT conversion, which is Tether."
+     },
+     {
+      "word": "6A",
+      "guess": "AKASA",
+      "right": true,
+      "letters_seen": "__A_A",
+      "basis": "letters",
+      "confidence": 82,
+      "thought": "Akasa fits the five-letter pattern and is an airline that could be involved in the booking dispute."
+     },
+     {
+      "word": "1D",
+      "guess": "",
+      "right": false,
+      "letters_seen": "____A_",
+      "basis": "none",
+      "confidence": 0,
+      "thought": "I can’t identify the scorer from the headline, and the crossing letters aren’t enough to make a reliable guess."
+     },
+     {
+      "word": "3A",
+      "guess": "DILIP",
+      "right": true,
+      "letters_seen": "D____",
+      "basis": "general",
+      "confidence": 34,
+      "thought": "Dilip Vengsarkar seems like the likely former selector, though I’m not fully sure."
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7,
+    "safety_nets": []
+   },
+   {
+    "persona": "current_affairs_fan",
+    "moves": [
+     {
+      "word": "2D",
+      "guess": "PRIYANKA",
+      "right": true,
+      "letters_seen": "________",
+      "basis": "memory",
+      "confidence": 99,
+      "thought": "Priyanka met Akhilesh after the ‘gaddar’ row."
+     },
+     {
+      "word": "4D",
+      "guess": "TETHER",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "memory",
+      "confidence": 88,
+      "thought": "The heist report mentions USDT, which is Tether."
+     },
+     {
+      "word": "5D",
+      "guess": "ARIJIT",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "headline",
+      "confidence": 99,
+      "thought": "The headline says Arijit Singh reached his Goa concert on a scooter."
+     },
+     {
+      "word": "3D",
+      "guess": "DHOLAKIA",
+      "right": true,
+      "letters_seen": "________",
+      "basis": "general",
+      "confidence": 98,
+      "thought": "Rahul Dholakia directed Parzania and spoke up for Shah Rukh."
+     },
+     {
+      "word": "7A",
+      "guess": "KOHLI",
+      "right": true,
+      "letters_seen": "K_H_I",
+      "basis": "headline",
+      "confidence": 99,
+      "thought": "The headline about reaching 100 hundreds points to Kohli."
+     },
+     {
+      "word": "6A",
+      "guess": "AKASA",
+      "right": true,
+      "letters_seen": "__A_A",
+      "basis": "general",
+      "confidence": 65,
+      "thought": "Akasa fits the five-letter pattern and sounds like the airline in the clue."
+     },
+     {
+      "word": "3A",
+      "guess": "DILIP",
+      "right": true,
+      "letters_seen": "D____",
+      "basis": "general",
+      "confidence": 48,
+      "thought": "Dilip Vengsarkar is a former selector, so that may fit the clue."
+     },
+     {
+      "word": "1D",
+      "guess": "",
+      "right": false,
+      "letters_seen": "____A_",
+      "basis": "none",
+      "confidence": 0,
+      "thought": "I can’t identify the scorer confidently, and the names I can think of don’t fit the letters."
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7,
+    "safety_nets": []
+   }
+  ]
+ ]
+}

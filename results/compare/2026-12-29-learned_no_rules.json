@@ -1,0 +1,1173 @@
+{
+ "puzzle": {
+  "puzzle_id": "compare-2026-12-29-learned_no_rules",
+  "news_date": "2026-12-29",
+  "grid": [
+   "JENNER###",
+   "#N###O##K",
+   "#V#CHARVI",
+   "#E###D##R",
+   "#L#AXIS#I",
+   "#O###E##B",
+   "#PIYUSH#A",
+   "#E######T",
+   "##ADIVASI"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 1,
+    "answer": "JENNER",
+    "clue": "Jersey cricketer who once fielded for Stuart Broad against South Africa",
+    "topic": "sports",
+    "source": {
+     "title": "Jersey – the smallest country trying to qualify for the 2027 Cricket World Cup",
+     "url": "https://indianexpress.com/article/sports/cricket/jersey-qualify-icc-world-cup-qualifier-odi-status-island-nation-11025278/",
+     "published_date": "2026-12-29"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 2,
+    "answer": "ENVELOPE",
+    "clue": "Sealed cover Akhilesh Yadav said his side should have opened",
+    "topic": "current_affairs",
+    "source": {
+     "title": "‘Will never share’: Congress rejects SP demand for candidate names on seats it wishes to contest",
+     "url": "https://indianexpress.com/article/india/congress-samajwadi-party-alliance-up-elections-seat-sharing-candidates-list-11024800/",
+     "published_date": "2026-12-29"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 1,
+    "col": 6,
+    "answer": "ROADIES",
+    "clue": "Reality TV show where double Asian Games silver medallist Harmilan Bains made her debut",
+    "topic": "sports",
+    "source": {
+     "title": "Who is Harmilan Bains, double Asian Games medallist, selected for WWE tryouts",
+     "url": "https://indianexpress.com/article/sports/harmilan-bains-double-asian-games-medallist-profile-wwe-tryouts-11025663/",
+     "published_date": "2026-12-29"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 2,
+    "col": 9,
+    "answer": "KIRIBATI",
+    "clue": "Pacific nation where an island's New Year begins at 3:30 pm India time",
+    "topic": "entertainment",
+    "source": {
+     "title": "Happy New Year 2027: Top 120+ Wishes, Messages, Greeting Cards, Pictures, GIFs, Images, Whatsapp Status and Quotes to share with your loved ones",
+     "url": "https://timesofindia.indiatimes.com/etimes/trending/happy-new-year-2027-top-50-wishes-messages-greetings-card-gifs-whatsapp-app-facebook-story-and-quotes-to-share-with-your-loved-ones/articleshow/137111419.cms",
+     "published_date": "2026-12-29"
+    }
+   },
+   {
+    "id": "5A",
+    "direction": "across",
+    "row": 3,
+    "col": 4,
+    "answer": "CHARVI",
+    "clue": "Twelve-year-old seeded just above Vantika Agrawal after a Rapid rating surge",
+    "topic": "sports",
+    "source": {
+     "title": "World Blitz Championship 2026: Full list of Indians in Open and Women’s sections, seedings, ratings, and IST schedule",
+     "url": "https://indianexpress.com/article/sports/chess/world-blitz-championship-2026-india-squad-seeding-rating-schedule-11024971/",
+     "published_date": "2026-12-29"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 5,
+    "col": 4,
+    "answer": "AXIS",
+    "clue": "Bank that froze a Junagadh account on instructions from Hyderabad's Cyber Police",
+    "topic": "other",
+    "source": {
+     "title": "Rs 12 lakh frozen over Re 1 credit, Gujarat High Court orders bank to unlock account",
+     "url": "https://indianexpress.com/article/legal-news/rs-12-lakh-frozen-re-1-credit-gujarat-high-court-bank-account-11025077/",
+     "published_date": "2026-12-29"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 7,
+    "col": 2,
+    "answer": "PIYUSH",
+    "clue": "Actor who let heartbreak keep him from pursuing the Maine Pyar Kiya lead",
+    "topic": "entertainment",
+    "source": {
+     "title": "Was Piyush Mishra offered Salman Khan’s role in Maine Pyar Kiya? Actor says ‘it is half true’",
+     "url": "https://indianexpress.com/article/entertainment/bollywood/was-piyush-mishra-offered-salman-khans-role-in-maine-pyar-kiya-actor-says-it-is-half-true-11025694/",
+     "published_date": "2026-12-29"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 9,
+    "col": 3,
+    "answer": "ADIVASI",
+    "clue": "Word many tribals use for themselves rather than the RSS-preferred alternative",
+    "topic": "current_affairs",
+    "source": {
+     "title": "‘My community ruined’: Kharge blames BJP, RSS, V-P cites Razakars",
+     "url": "https://indianexpress.com/article/india/mallikarjun-kharge-rss-bjp-ruined-adivasis-vanvasi-row-rajya-sabha-11025518/",
+     "published_date": "2026-12-29"
+    }
+   }
+  ],
+  "plays": [
+   {
+    "persona": "sports_fan",
+    "attempts": [
+     {
+      "word": "3D",
+      "guess": "ROADIES"
+     },
+     {
+      "word": "4D",
+      "guess": "KIRIBATI"
+     },
+     {
+      "word": "7A",
+      "guess": "PIYUSH"
+     },
+     {
+      "word": "6A",
+      "guess": "AXIS"
+     },
+     {
+      "word": "1A",
+      "guess": "JENNER"
+     },
+     {
+      "word": "2D",
+      "guess": "ENVELOPE"
+     },
+     {
+      "word": "8A",
+      "guess": "ADIVASI"
+     },
+     {
+      "word": "5A",
+      "guess": "MAANVI"
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7
+   },
+   {
+    "persona": "entertainment_fan",
+    "attempts": [
+     {
+      "word": "7A",
+      "guess": "PIYUSH"
+     },
+     {
+      "word": "8A",
+      "guess": "ADIVASI"
+     },
+     {
+      "word": "1A",
+      "guess": "JENNER"
+     },
+     {
+      "word": "3D",
+      "guess": "ROADIES"
+     },
+     {
+      "word": "2D",
+      "guess": "ENVELOPE"
+     },
+     {
+      "word": "6A",
+      "guess": "AXIS"
+     },
+     {
+      "word": "4D",
+      "guess": "KIRIBATI"
+     },
+     {
+      "word": "5A",
+      "guess": "MAANVI"
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7
+   },
+   {
+    "persona": "current_affairs_fan",
+    "attempts": [
+     {
+      "word": "8A",
+      "guess": "ADIVASI"
+     },
+     {
+      "word": "4D",
+      "guess": "KIRIBATI"
+     },
+     {
+      "word": "2D",
+      "guess": "ENVELOPE"
+     },
+     {
+      "word": "7A",
+      "guess": "PIYUSH"
+     },
+     {
+      "word": "3D",
+      "guess": "ROADIES"
+     },
+     {
+      "word": "6A",
+      "guess": "AXIS"
+     },
+     {
+      "word": "5A",
+      "guess": ""
+     },
+     {
+      "word": "1A",
+      "guess": "JENNER"
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7
+   }
+  ]
+ },
+ "why": {
+  "candidates": {
+   "offered": 36,
+   "kept": 33,
+   "dropped": {
+    "same answer twice": 3
+   }
+  },
+  "rejected": [
+   {
+    "answer": "ROADIES",
+    "level": "hard",
+    "clue": "Reality show debut for the runner selected for WWE tryouts",
+    "why": "The clue names a debut rather than the show on which it happened."
+   },
+   {
+    "answer": "ADIVASI",
+    "level": "hard",
+    "clue": "Term Kharge defined for Nadda as \"original inhabitants\"",
+    "why": "The clue gives the answer’s translation, “original inhabitants.”"
+   },
+   {
+    "answer": "AXIS",
+    "level": "easy",
+    "clue": "Bank ordered to unlock Rs 12 lakh frozen over a one-rupee credit",
+    "why": "“Unlock Rs 12 lakh” is awkward: the bank was ordered to unlock the account, not the money itself."
+   },
+   {
+    "answer": "ADIVASI",
+    "level": "hard",
+    "clue": "Term Kharge explained to Nadda as meaning original inhabitants",
+    "why": "The clue gives the story’s translation of Adivasi: “original inhabitants.”"
+   },
+   {
+    "answer": "ADIVASI",
+    "level": "medium",
+    "clue": "Tribal self-description Kharge told Nadda means 'original inhabitants'",
+    "why": "‘Original inhabitants’ gives the translation of the answer."
+   }
+  ],
+  "creator_version": 5,
+  "safety_nets": [],
+  "words": {
+   "1A": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 0,
+    "crossings": 2,
+    "draft": "Cricketer who substituted in the first England versus South Africa Test",
+    "evidence": "Its most famous cricketer could be Jonty Jenner, turning out for Jersey since 2014, who played for Sussex, and slotted in as substitute fielder for Stuart Broad during the first Test between England and South Africa once.",
+    "expected": {
+     "sports_fan": 0.696,
+     "entertainment_fan": 0.436,
+     "current_affairs_fan": 0.35
+    }
+   },
+   "2D": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 2,
+    "crossings": 2,
+    "draft": "Sealed cover in which a list was provided at a meeting",
+    "evidence": "Akhilesh also said: “The mistake was ours that we did not open the envelope that was given to us.",
+    "expected": {
+     "sports_fan": 0.689,
+     "entertainment_fan": 0.755,
+     "current_affairs_fan": 0.894
+    }
+   },
+   "3D": {
+    "level": "easy",
+    "in_headline": false,
+    "fame": 1,
+    "crossings": 4,
+    "draft": "Reality TV show on which Harmilan Bains made her debut",
+    "evidence": "With her athletic career halted for now, Bains recently even made making her reality TV debut on Roadies.",
+    "expected": {
+     "sports_fan": 0.913,
+     "entertainment_fan": 0.804,
+     "current_affairs_fan": 0.754
+    }
+   },
+   "4D": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 1,
+    "crossings": 2,
+    "draft": "Nation where an island reaches midnight when India is at 3:30 pm",
+    "evidence": "Kiritimati, an island in the Pacific nation of Kiribati, is among the first places to welcome the new year.",
+    "expected": {
+     "sports_fan": 0.52,
+     "entertainment_fan": 0.859,
+     "current_affairs_fan": 0.516
+    }
+   },
+   "5A": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 0,
+    "crossings": 2,
+    "draft": "Indian player seeded one place ahead of Vantika Agrawal",
+    "evidence": "After turning heads with a massive rating surge in the Rapid event, 12-year-old Charvi Anilkumar (2333) enters the Women’s Blitz as the 32nd seed, sitting one spot ahead of Vantika Agrawal (2330) at 33rd.",
+    "expected": {
+     "sports_fan": 0.696,
+     "entertainment_fan": 0.436,
+     "current_affairs_fan": 0.35
+    }
+   },
+   "6A": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 2,
+    "crossings": 1,
+    "draft": "Bank whose Junagadh branch maintained Puja Sachin Tita's account",
+    "evidence": "The Gujarat High Court has directed Axis Bank to defreeze a woman's account containing over Rs 12 lakh after it was frozen over a suspicious credit transaction of just Re 1.",
+    "expected": {
+     "sports_fan": 0.689,
+     "entertainment_fan": 0.755,
+     "current_affairs_fan": 0.687
+    }
+   },
+   "7A": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 1,
+    "crossings": 2,
+    "draft": "Actor who called the Maine Pyar Kiya casting claim half true",
+    "evidence": "In the latest episode of Netflix’s The Great Indian Kapil Show, Piyush addressed the long-standing claim, calling it half true and half false.",
+    "expected": {
+     "sports_fan": 0.915,
+     "entertainment_fan": 0.98,
+     "current_affairs_fan": 0.917
+    }
+   },
+   "8A": {
+    "level": "medium",
+    "in_headline": false,
+    "fame": 2,
+    "crossings": 1,
+    "draft": "Word many tribals use for themselves rather than the RSS-preferred alternative",
+    "evidence": "While many tribals call themselves Adivasi, the RSS prefers the term Vanvasi.",
+    "expected": {
+     "sports_fan": 0.757,
+     "entertainment_fan": 0.812,
+     "current_affairs_fan": 0.921
+    }
+   }
+  },
+  "expected_solved": {
+   "sports_fan": 5.87,
+   "entertainment_fan": 5.84,
+   "current_affairs_fan": 5.39
+  },
+  "chance_on_target": {
+   "sports_fan": 0.55,
+   "entertainment_fan": 0.59,
+   "current_affairs_fan": 0.62
+  }
+ },
+ "plays": [
+  [
+   {
+    "persona": "sports_fan",
+    "moves": [
+     {
+      "word": "3D",
+      "guess": "ROADIES",
+      "right": true,
+      "letters_seen": "_______",
+      "basis": "memory",
+      "confidence": 99,
+      "thought": "Harmilan appeared on Roadies, so that fits the seven-letter entry."
+     },
+     {
+      "word": "4D",
+      "guess": "KIRIBATI",
+      "right": true,
+      "letters_seen": "________",
+      "basis": "general",
+      "confidence": 95,
+      "thought": "Kiribati’s islands are among the first places to welcome the New Year."
+     },
+     {
+      "word": "7A",
+      "guess": "PIYUSH",
+      "right": true,
+      "letters_seen": "____S_",
+      "basis": "headline",
+      "confidence": 78,
+      "thought": "The headline says Piyush Mishra was offered Salman Khan’s role, and PIYUSH fits the six-letter pattern."
+     },
+     {
+      "word": "6A",
+      "guess": "AXIS",
+      "right": true,
+      "letters_seen": "__I_",
+      "basis": "headline",
+      "confidence": 85,
+      "thought": "Axis fits the four-letter pattern and the account-freezing headline."
+     },
+     {
+      "word": "1A",
+      "guess": "JENNER",
+      "right": true,
+      "letters_seen": "_____R",
+      "basis": "general",
+      "confidence": 78,
+      "thought": "Jonty Jenner sounds like the Jersey player who may have fielded as Broad’s substitute."
+     },
+     {
+      "word": "2D",
+      "guess": "ENVELOPE",
+      "right": true,
+      "letters_seen": "E_____P_",
+      "basis": "general",
+      "confidence": 94,
+      "thought": "A sealed cover is an envelope, and it fits the crossing letters."
+     },
+     {
+      "word": "8A",
+      "guess": "ADIVASI",
+      "right": true,
+      "letters_seen": "______I",
+      "basis": "headline",
+      "confidence": 98,
+      "thought": "Adivasi is the term many tribal communities use for themselves, rather than Vanvasi."
+     },
+     {
+      "word": "5A",
+      "guess": "MAANVI",
+      "right": false,
+      "letters_seen": "__A__I",
+      "basis": "general",
+      "confidence": 72,
+      "thought": "Maanvi fits the pattern and sounds like the young Indian chess player the clue points to."
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7,
+    "safety_nets": []
+   },
+   {
+    "persona": "entertainment_fan",
+    "moves": [
+     {
+      "word": "7A",
+      "guess": "PIYUSH",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "headline",
+      "confidence": 100,
+      "thought": "The headline names Piyush Mishra as the actor who passed on the role."
+     },
+     {
+      "word": "8A",
+      "guess": "ADIVASI",
+      "right": true,
+      "letters_seen": "_______",
+      "basis": "headline",
+      "confidence": 92,
+      "thought": "Adivasi is the word contrasted with the RSS-preferred term Vanvasi."
+     },
+     {
+      "word": "1A",
+      "guess": "JENNER",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "general",
+      "confidence": 78,
+      "thought": "Jonty Jenner is the Jersey cricketer I remember seeing mentioned as a substitute fielder."
+     },
+     {
+      "word": "3D",
+      "guess": "ROADIES",
+      "right": true,
+      "letters_seen": "R_____S",
+      "basis": "headline",
+      "confidence": 88,
+      "thought": "The headline says Harmilan Bains was selected for WWE tryouts, and Roadies fits the clue and letters."
+     },
+     {
+      "word": "2D",
+      "guess": "ENVELOPE",
+      "right": true,
+      "letters_seen": "E_____P_",
+      "basis": "letters",
+      "confidence": 98,
+      "thought": "A sealed cover is an envelope, and it fits the crossing letters."
+     },
+     {
+      "word": "6A",
+      "guess": "AXIS",
+      "right": true,
+      "letters_seen": "__I_",
+      "basis": "headline",
+      "confidence": 72,
+      "thought": "The account-freezing headline sounds like it may involve Axis Bank, and AXIS fits the crossing letters."
+     },
+     {
+      "word": "4D",
+      "guess": "KIRIBATI",
+      "right": true,
+      "letters_seen": "_______I",
+      "basis": "general",
+      "confidence": 99,
+      "thought": "Kiribati’s Kiritimati is in the earliest time zone, and the letters fit."
+     },
+     {
+      "word": "5A",
+      "guess": "MAANVI",
+      "right": false,
+      "letters_seen": "__A__I",
+      "basis": "letters",
+      "confidence": 24,
+      "thought": "Maanvi fits the crossing pattern, though I’m not sure she’s the player in the clue."
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7,
+    "safety_nets": []
+   },
+   {
+    "persona": "current_affairs_fan",
+    "moves": [
+     {
+      "word": "8A",
+      "guess": "ADIVASI",
+      "right": true,
+      "letters_seen": "_______",
+      "basis": "general",
+      "confidence": 78,
+      "thought": "Adivasi is the familiar term many tribal communities use for themselves."
+     },
+     {
+      "word": "4D",
+      "guess": "KIRIBATI",
+      "right": true,
+      "letters_seen": "_______I",
+      "basis": "general",
+      "confidence": 96,
+      "thought": "Kiribati is the Pacific nation known for being among the first to enter the New Year."
+     },
+     {
+      "word": "2D",
+      "guess": "ENVELOPE",
+      "right": true,
+      "letters_seen": "________",
+      "basis": "general",
+      "confidence": 72,
+      "thought": "A sealed cover is an envelope, and it fits the eight spaces."
+     },
+     {
+      "word": "7A",
+      "guess": "PIYUSH",
+      "right": true,
+      "letters_seen": "P_____",
+      "basis": "headline",
+      "confidence": 93,
+      "thought": "The headline names Piyush Mishra, and it fits the six letters starting with P."
+     },
+     {
+      "word": "3D",
+      "guess": "ROADIES",
+      "right": true,
+      "letters_seen": "______S",
+      "basis": "headline",
+      "confidence": 68,
+      "thought": "Roadies seems like the likely reality-show debut mentioned in the headline."
+     },
+     {
+      "word": "6A",
+      "guess": "AXIS",
+      "right": true,
+      "letters_seen": "__I_",
+      "basis": "headline",
+      "confidence": 74,
+      "thought": "Axis fits the four-letter pattern, and the headline points to a bank-account freeze."
+     },
+     {
+      "word": "5A",
+      "guess": "",
+      "right": false,
+      "letters_seen": "__A__I",
+      "basis": "none",
+      "confidence": 0,
+      "thought": "I can’t confidently identify the young chess player from the clue and crossing letters."
+     },
+     {
+      "word": "1A",
+      "guess": "JENNER",
+      "right": true,
+      "letters_seen": "_E___R",
+      "basis": "headline",
+      "confidence": 86,
+      "thought": "Jonty Jenner is the Jersey cricketer, and his surname fits the crossings."
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7,
+    "safety_nets": []
+   }
+  ],
+  [
+   {
+    "persona": "sports_fan",
+    "moves": [
+     {
+      "word": "3D",
+      "guess": "ROADIES",
+      "right": true,
+      "letters_seen": "_______",
+      "basis": "memory",
+      "confidence": 99,
+      "thought": "Harmilan appeared on Roadies, and it fits seven letters."
+     },
+     {
+      "word": "4D",
+      "guess": "KIRIBATI",
+      "right": true,
+      "letters_seen": "________",
+      "basis": "general",
+      "confidence": 95,
+      "thought": "Kiribati’s Line Islands are among the first places to enter the New Year."
+     },
+     {
+      "word": "6A",
+      "guess": "AXIS",
+      "right": true,
+      "letters_seen": "__I_",
+      "basis": "headline",
+      "confidence": 65,
+      "thought": "Axis fits the four-letter pattern and sounds like the bank in the account-freeze story."
+     },
+     {
+      "word": "1A",
+      "guess": "DRIVER",
+      "right": false,
+      "letters_seen": "_____R",
+      "basis": "general",
+      "confidence": 87,
+      "thought": "Ryan Driver is the Jersey cricketer who fits the six-letter pattern."
+     },
+     {
+      "word": "2D",
+      "guess": "ENVELOPE",
+      "right": true,
+      "letters_seen": "________",
+      "basis": "general",
+      "confidence": 82,
+      "thought": "A sealed cover is an envelope, and it fits the eight spaces."
+     },
+     {
+      "word": "7A",
+      "guess": "PIYUSH",
+      "right": true,
+      "letters_seen": "P___S_",
+      "basis": "headline",
+      "confidence": 96,
+      "thought": "The headline says Piyush Mishra was offered Salman Khan’s role, and PIYUSH fits the pattern."
+     },
+     {
+      "word": "8A",
+      "guess": "ADIVASI",
+      "right": true,
+      "letters_seen": "______I",
+      "basis": "general",
+      "confidence": 95,
+      "thought": "Adivasi is the term many tribal communities use for themselves."
+     },
+     {
+      "word": "1A",
+      "guess": "",
+      "right": false,
+      "letters_seen": "_E___R",
+      "basis": "none",
+      "confidence": 0,
+      "thought": "I can’t confidently identify the Jersey cricketer from the clue."
+     },
+     {
+      "word": "5A",
+      "guess": "",
+      "right": false,
+      "letters_seen": "__A__I",
+      "basis": "none",
+      "confidence": 0,
+      "thought": "I can’t identify the young player from this clue alone."
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 6,
+    "safety_nets": []
+   },
+   {
+    "persona": "entertainment_fan",
+    "moves": [
+     {
+      "word": "7A",
+      "guess": "PIYUSH",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "memory",
+      "confidence": 99,
+      "thought": "Piyush Mishra was the actor who said heartbreak stopped him pursuing the role."
+     },
+     {
+      "word": "5A",
+      "guess": "PRANAV",
+      "right": false,
+      "letters_seen": "______",
+      "basis": "headline",
+      "confidence": 82,
+      "thought": "The chess headline points to Pranav, and it fits the six-letter space."
+     },
+     {
+      "word": "3D",
+      "guess": "ROADIES",
+      "right": true,
+      "letters_seen": "______S",
+      "basis": "headline",
+      "confidence": 82,
+      "thought": "Harmilan Bains’ reality-TV debut was likely on Roadies."
+     },
+     {
+      "word": "2D",
+      "guess": "ENVELOPE",
+      "right": true,
+      "letters_seen": "______P_",
+      "basis": "general",
+      "confidence": 88,
+      "thought": "A sealed cover is an envelope, and it fits the crossing pattern."
+     },
+     {
+      "word": "4D",
+      "guess": "KIRIBATI",
+      "right": true,
+      "letters_seen": "________",
+      "basis": "general",
+      "confidence": 98,
+      "thought": "Kiribati’s islands are among the first places to welcome the New Year."
+     },
+     {
+      "word": "1A",
+      "guess": "JENNER",
+      "right": true,
+      "letters_seen": "_E___R",
+      "basis": "general",
+      "confidence": 82,
+      "thought": "Jonty Jenner sounds like the Jersey cricketer who once fielded for Broad."
+     },
+     {
+      "word": "6A",
+      "guess": "AXIS",
+      "right": true,
+      "letters_seen": "__I_",
+      "basis": "headline",
+      "confidence": 88,
+      "thought": "The account story likely involved Axis Bank, and AXIS fits the crossing letters."
+     },
+     {
+      "word": "8A",
+      "guess": "ADIVASI",
+      "right": true,
+      "letters_seen": "______I",
+      "basis": "general",
+      "confidence": 98,
+      "thought": "Adivasi is a word many tribal communities use for themselves."
+     },
+     {
+      "word": "5A",
+      "guess": "SAANVI",
+      "right": false,
+      "letters_seen": "__A__I",
+      "basis": "general",
+      "confidence": 42,
+      "thought": "Saanvi fits the crossing letters and sounds like the young chess player the clue describes."
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7,
+    "safety_nets": []
+   },
+   {
+    "persona": "current_affairs_fan",
+    "moves": [
+     {
+      "word": "8A",
+      "guess": "ADIVASI",
+      "right": true,
+      "letters_seen": "_______",
+      "basis": "general",
+      "confidence": 91,
+      "thought": "Adivasi is the common term, contrasted with the RSS-preferred ‘Vanvasi’."
+     },
+     {
+      "word": "4D",
+      "guess": "KIRIBATI",
+      "right": true,
+      "letters_seen": "_______I",
+      "basis": "general",
+      "confidence": 93,
+      "thought": "Kiribati fits the eight-letter length and the Pacific New Year clue."
+     },
+     {
+      "word": "1A",
+      "guess": "JENNER",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "general",
+      "confidence": 85,
+      "thought": "Jonty Jenner is the Jersey cricketer who was once called in to field for Stuart Broad."
+     },
+     {
+      "word": "2D",
+      "guess": "ENVELOPE",
+      "right": true,
+      "letters_seen": "E_______",
+      "basis": "general",
+      "confidence": 99,
+      "thought": "A sealed cover is an envelope."
+     },
+     {
+      "word": "3D",
+      "guess": "ROADIES",
+      "right": true,
+      "letters_seen": "R______",
+      "basis": "headline",
+      "confidence": 90,
+      "thought": "Harmilan Bains’s headline points to Roadies as the reality show where she made her debut."
+     },
+     {
+      "word": "7A",
+      "guess": "PIYUSH",
+      "right": true,
+      "letters_seen": "P___S_",
+      "basis": "headline",
+      "confidence": 98,
+      "thought": "The headline about the Maine Pyar Kiya role points to Piyush Mishra, and it fits the letters."
+     },
+     {
+      "word": "6A",
+      "guess": "AXIS",
+      "right": true,
+      "letters_seen": "__I_",
+      "basis": "letters",
+      "confidence": 42,
+      "thought": "Axis fits the four-letter pattern and could be the bank in the account-freeze headline."
+     },
+     {
+      "word": "5A",
+      "guess": "",
+      "right": false,
+      "letters_seen": "__A__I",
+      "basis": "none",
+      "confidence": 0,
+      "thought": "I can’t identify the player confidently from the clue and pattern."
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7,
+    "safety_nets": []
+   }
+  ],
+  [
+   {
+    "persona": "sports_fan",
+    "moves": [
+     {
+      "word": "3D",
+      "guess": "ROADIES",
+      "right": true,
+      "letters_seen": "_______",
+      "basis": "memory",
+      "confidence": 98,
+      "thought": "Harmilan appeared on Roadies, and it fits the seven-letter space."
+     },
+     {
+      "word": "4D",
+      "guess": "KIRIBATI",
+      "right": true,
+      "letters_seen": "________",
+      "basis": "general",
+      "confidence": 91,
+      "thought": "Kiribati is the Pacific nation whose islands are among the first places to welcome the New Year."
+     },
+     {
+      "word": "8A",
+      "guess": "ADIVASI",
+      "right": true,
+      "letters_seen": "______I",
+      "basis": "headline",
+      "confidence": 99,
+      "thought": "Adivasi is the term contrasted with the RSS-preferred Vanvasi."
+     },
+     {
+      "word": "7A",
+      "guess": "PIYUSH",
+      "right": true,
+      "letters_seen": "____S_",
+      "basis": "headline",
+      "confidence": 95,
+      "thought": "The headline names Piyush Mishra, and PIYUSH fits the six letters and crossing pattern."
+     },
+     {
+      "word": "2D",
+      "guess": "ENVELOPE",
+      "right": true,
+      "letters_seen": "______P_",
+      "basis": "general",
+      "confidence": 95,
+      "thought": "A sealed cover is an envelope, and it fits the crossing pattern."
+     },
+     {
+      "word": "1A",
+      "guess": "JENNER",
+      "right": true,
+      "letters_seen": "_E___R",
+      "basis": "general",
+      "confidence": 91,
+      "thought": "Jonty Jenner is the Jersey cricketer who fits the crossing pattern."
+     },
+     {
+      "word": "5A",
+      "guess": "SHANVI",
+      "right": false,
+      "letters_seen": "__A__I",
+      "basis": "general",
+      "confidence": 42,
+      "thought": "Shanvi seems like a plausible young Indian chess player, and it fits the crossing letters."
+     },
+     {
+      "word": "6A",
+      "guess": "AXIS",
+      "right": true,
+      "letters_seen": "__I_",
+      "basis": "headline",
+      "confidence": 63,
+      "thought": "Axis fits the four-letter pattern, though I can’t recall the bank from the headline."
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7,
+    "safety_nets": []
+   },
+   {
+    "persona": "entertainment_fan",
+    "moves": [
+     {
+      "word": "7A",
+      "guess": "PIYUSH",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "memory",
+      "confidence": 99,
+      "thought": "Piyush Mishra said heartbreak kept him from pursuing the Maine Pyar Kiya role."
+     },
+     {
+      "word": "3D",
+      "guess": "ROADIES",
+      "right": true,
+      "letters_seen": "______S",
+      "basis": "headline",
+      "confidence": 68,
+      "thought": "Roadies seems like the likely reality-show debut for Harmilan Bains."
+     },
+     {
+      "word": "4D",
+      "guess": "KIRIBATI",
+      "right": true,
+      "letters_seen": "________",
+      "basis": "general",
+      "confidence": 88,
+      "thought": "Kiribati is the Pacific nation whose islands are among the first places to welcome the New Year."
+     },
+     {
+      "word": "2D",
+      "guess": "ENVELOPE",
+      "right": true,
+      "letters_seen": "______P_",
+      "basis": "headline",
+      "confidence": 96,
+      "thought": "Akhilesh was talking about a sealed envelope that should have been opened."
+     },
+     {
+      "word": "8A",
+      "guess": "ADIVASI",
+      "right": true,
+      "letters_seen": "______I",
+      "basis": "general",
+      "confidence": 82,
+      "thought": "Adivasi is a common term many tribal communities use for themselves."
+     },
+     {
+      "word": "6A",
+      "guess": "AXIS",
+      "right": true,
+      "letters_seen": "__I_",
+      "basis": "headline",
+      "confidence": 55,
+      "thought": "Axis fits the four-letter pattern and sounds plausible for the bank in the headline."
+     },
+     {
+      "word": "1A",
+      "guess": "",
+      "right": false,
+      "letters_seen": "_E___R",
+      "basis": "none",
+      "confidence": 0,
+      "thought": "I can’t recall the Jersey player’s name."
+     },
+     {
+      "word": "5A",
+      "guess": "SAANVI",
+      "right": false,
+      "letters_seen": "__A__I",
+      "basis": "letters",
+      "confidence": 48,
+      "thought": "Saanvi fits the crossing pattern and sounds like the young chess player in the clue."
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 6,
+    "safety_nets": []
+   },
+   {
+    "persona": "current_affairs_fan",
+    "moves": [
+     {
+      "word": "8A",
+      "guess": "ADIVASI",
+      "right": true,
+      "letters_seen": "_______",
+      "basis": "general",
+      "confidence": 91,
+      "thought": "Adivasi is the common term many tribal communities use for themselves."
+     },
+     {
+      "word": "4D",
+      "guess": "KIRIBATI",
+      "right": true,
+      "letters_seen": "_______I",
+      "basis": "general",
+      "confidence": 95,
+      "thought": "Kiribati fits the eight-letter pattern and is known for its early New Year celebrations."
+     },
+     {
+      "word": "6A",
+      "guess": "HDFC",
+      "right": false,
+      "letters_seen": "____",
+      "basis": "general",
+      "confidence": 45,
+      "thought": "HDFC is a plausible bank name for the four-letter answer."
+     },
+     {
+      "word": "7A",
+      "guess": "SALMAN",
+      "right": false,
+      "letters_seen": "______",
+      "basis": "headline",
+      "confidence": 72,
+      "thought": "The headline says Piyush Mishra was offered Salman Khan’s role in Maine Pyar Kiya."
+     },
+     {
+      "word": "1A",
+      "guess": "JENNER",
+      "right": true,
+      "letters_seen": "______",
+      "basis": "general",
+      "confidence": 90,
+      "thought": "Jonty Jenner is the Jersey cricketer who fielded for Stuart Broad."
+     },
+     {
+      "word": "2D",
+      "guess": "ENVELOPE",
+      "right": true,
+      "letters_seen": "E_______",
+      "basis": "general",
+      "confidence": 95,
+      "thought": "A sealed cover is an envelope, and it fits the E and eight-letter space."
+     },
+     {
+      "word": "3D",
+      "guess": "ROADIES",
+      "right": true,
+      "letters_seen": "R______",
+      "basis": "headline",
+      "confidence": 78,
+      "thought": "Harmilan’s headline mentions WWE tryouts, but Roadies is the likely reality-show debut."
+     },
+     {
+      "word": "6A",
+      "guess": "AXIS",
+      "right": true,
+      "letters_seen": "__I_",
+      "basis": "general",
+      "confidence": 35,
+      "thought": "HDFC is ruled out, and Axis is a plausible bank for the account-freeze case."
+     },
+     {
+      "word": "7A",
+      "guess": "PIYUSH",
+      "right": true,
+      "letters_seen": "P___S_",
+      "basis": "headline",
+      "confidence": 99,
+      "thought": "The headline says Piyush Mishra was offered a role in Maine Pyar Kiya."
+     },
+     {
+      "word": "5A",
+      "guess": "SAANVI",
+      "right": false,
+      "letters_seen": "__A__I",
+      "basis": "general",
+      "confidence": 34,
+      "thought": "Saanvi fits the crossings and sounds like a young Indian chess player, though I’m not certain."
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7,
+    "safety_nets": []
+   }
+  ]
+ ]
+}
