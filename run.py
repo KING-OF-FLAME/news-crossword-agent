@@ -26,6 +26,7 @@ def main():
     ap.add_argument("--creator", choices=list(CREATORS), help="which models write and check, see config.py")
     ap.add_argument("--budget", type=float, help="most to spend on this command, in USD")
     ap.add_argument("--takes", type=int, default=3, help="plays per puzzle in compare")
+    ap.add_argument("--ablation", action="store_true", help="compare: also play the learned creator without its own rules (costs a third more)")
     ap.add_argument("--start", choices=list(CREATORS), help="models: begin the climb here instead of at the cheapest")
     a = ap.parse_args()
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")       # a Windows console may not be UTF-8
@@ -64,7 +65,7 @@ def main():
         run = Run(out, s, StandIn("too easy"), news)
         run.train(s.train_days)
         run.final(s.final_days)
-        run.compare(s.final_days, a.takes)
+        run.compare(s.final_days, a.takes, ablation=True)
         print(f"\nDone. Results are in {out}")
         return
     from newscross.llm import NoAnswer, OpenAI, OutOfBudget
@@ -79,8 +80,10 @@ def main():
         elif a.command == "final":
             run.final(a.days or s.final_days)
         else:
-            run.compare(a.days or s.final_days, a.takes)
+            run.compare(a.days or s.fair_days, a.takes, ablation=a.ablation)
     except OutOfBudget as e:
+        if a.command != "models":
+            run.close(a.command)         # the bill of a run that stopped early belongs in the books too
         sys.exit(str(e))
     except NoAnswer as e:
         sys.exit(f"Stopped, nothing was made up to fill the gap: {e}. Run the same command again, it goes on from here.")

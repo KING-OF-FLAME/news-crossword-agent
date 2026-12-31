@@ -135,7 +135,7 @@ class Learning(unittest.TestCase):
             run = Run(Path(t) / "_demo", settings(), demo.StandIn(), demo.news, QUIET)
             run.train(["a", "b"])
             run.final(["c"])
-            run.compare(["c"], takes=2)
+            run.compare(["c"], takes=2, ablation=True)
             log = json.loads((run.dir / "improvement_log.json").read_text(encoding="utf-8"))
             self.assertEqual([e["round"] for e in log], [1, 2])
             self.assertEqual(len({e["player_fingerprint"] for e in log}), 1)
@@ -257,6 +257,52 @@ class Editing(unittest.TestCase):
         p, why = self.make("was the talk of the day")
         self.assertTrue(all(w["clue"].startswith("Fresh wording") for w in p["words"]))
         self.assertTrue(all(not w["draft"].startswith("Fresh") for w in why["words"].values()))
+
+    def test_the_blind_test_sees_no_story_and_never_two_clues_for_one_word(self):
+        asked = []
+
+        class Spy(demo.StandIn):
+            def creator_guesses(self, system, user, salt):
+                asked.append(user)
+                return super().creator_guesses(system, user, salt)
+        stories = demo.news("d1")
+        p, why = Creator(Spy(), settings(), new_state()).make(stories, "d1", "t", QUIET)
+        self.assertEqual(len(asked), 2)                        # medium, hard. No edits in the demo, so no more
+        for text in asked:
+            self.assertFalse(any("talk of the day" in line for line in text.splitlines()))
+            clues = text.split("CLUES\n")[1]
+            for w in demo.WORDS_KNOWN.values():
+                self.assertFalse(w["easy"] in clues and w["hard"] in clues and w["easy"] != w["hard"])
+        self.assertGreater(why["candidates"]["guessable"], 0)
+        for w in p["words"]:
+            if why["words"][w["id"]]["level"] == "hard":
+                self.assertFalse(demo.no_paper_needed(w["answer"], w["clue"]))
+
+    def test_the_blind_test_does_not_touch_what_the_creator_believes(self):
+        class NobodyKnows(demo.StandIn):
+            def creator_guesses(self, system, user, salt):
+                return {"items": []}
+        for llm in (demo.StandIn(), NobodyKnows()):
+            c = Creator(llm, settings(), new_state())
+            c.make(demo.news("d1"), "d1", "t", QUIET)
+            self.assertEqual(c.beliefs.dump(), Beliefs().dump())
+            self.assertEqual(c.state, new_state())
+
+    def test_an_edit_that_makes_a_clue_guessable_is_undone(self):
+        class Loose(demo.StandIn):
+            def creator_edits(self, system, user, salt):
+                return {"items": [{"id": i, "clue": f"Everyone knows this one, number {i}"} for i in re.findall(r"### item (\d+)", user)]}
+        c = Creator(Loose(), settings(), new_state())
+        real = c.blind_test
+
+        def all_known(pairs):
+            pairs = list(pairs)
+            real(pairs)
+            c.blind.update({p: "Everyone knows" in p[1] for p in pairs})
+        c.blind_test = all_known
+        p, why = c.make(demo.news("d1"), "d1", "t", QUIET)
+        for w in p["words"]:
+            self.assertEqual("Everyone" in w["clue"], why["words"][w["id"]]["level"] == "easy")
 
     def test_an_edited_clue_that_the_story_does_not_prove_goes_back_to_its_draft(self):
         p, why = self.make("")

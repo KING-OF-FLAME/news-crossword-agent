@@ -52,7 +52,7 @@ class Run:
         state, entries = new_state(), []
         save(self.dir / "creator" / "v0.json", state)
         save(self.dir / "setup.json", {k: getattr(self.s, k) for k in (
-            "creator", "creator_model", "creator_effort", "editor_model", "editor_effort", "checker_model", "checker_effort", "creator_backup",
+            "creator", "creator_model", "creator_effort", "editor_model", "editor_effort", "checker_model", "checker_effort", "guesser_model", "guesser_effort", "creator_backup",
             "player_model", "player_effort", "layouts", "max_rules")})
         for n, day in enumerate(days, 1):
             self.log(f"Round {n} of {len(days)}: news of {day}, player {FINGERPRINT}")
@@ -88,12 +88,12 @@ class Run:
             save(self.dir / "final" / "details" / f"final-{n}.json", {"puzzle": puzzle, "why": why, "plays": plays})
         self.close("final")
 
-    def compare(self, days, takes=3):
+    def compare(self, days, takes=3, ablation=False):
         """The untouched first creator against the learned one: same unseen news, same players, each puzzle
-        played several times. Also the learned planner without its rules, to see which part did the work."""
+        played several times. With ablation also the learned planner without its rules, to see which part did the work."""
         first, last = load(self.dir / "creator" / "v0.json"), self.latest()
         arms = {"first": first, "learned": last}
-        if last["rules"]:
+        if ablation and last["rules"]:
             arms["learned_no_rules"] = {**last, "rules": []}
         rows = []
         for day in days:

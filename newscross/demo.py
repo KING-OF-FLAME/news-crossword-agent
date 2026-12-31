@@ -107,7 +107,13 @@ WORLDS = {
     "too easy": {"base": 0.6, "own": 2.2, "head": 1.8, "level": 0.4},
     "too hard": {"base": -2.2, "own": 2.4, "head": 0.6, "level": 0.9},
     "clue-driven": {"base": -0.6, "own": 1.2, "head": 0.4, "level": 1.7},
+    "guessable": {"base": -1.4, "own": 2.2, "head": 1.6, "level": 0.4, "guess": 2.4},      # some clues need no paper
 }
+
+
+def no_paper_needed(answer, clue):
+    """In the made-up worlds, about 4 clues in 10 can be solved by general knowledge."""
+    return int(hashlib.sha256(f"guess{answer}{clue}".encode()).hexdigest()[:8], 16) % 10 < 4
 
 
 class StandIn:
@@ -133,6 +139,13 @@ class StandIn:
         ids = re.findall(r"### item (\d+)", user)
         return {"items": [{"id": i, "facts": [], "supported": True, "fair": True, "gives_away": False, "reads_well": True, "reason": ""} for i in ids]}
 
+    def creator_guesses(self, system, user, salt):
+        out = []
+        for i, clue in re.findall(r"^(\d+)\. \(\d+ letters\) (.*)$", user, re.M):
+            a = next((a for a, w in WORDS_KNOWN.items() if clue in (w["easy"], w["hard"])), None)
+            out.append({"id": i, "guess": a if a and no_paper_needed(a, clue) else ""})
+        return {"items": out}
+
     def creator_edits(self, system, user, salt):
         return {"items": []}                   # the demo keeps its first drafts
 
@@ -156,6 +169,7 @@ class StandIn:
             w = WORDS_KNOWN[a]
             level = 1 if clue == w["easy"] else -1
             z = self.w["base"] + self.w["own"] * (PERSONAS[persona][0] == w["topic"]) + self.w["head"] * (a in heads) + self.w["level"] * level
+            z += self.w.get("guess", 0.0) * no_paper_needed(a, clue)
             u = int(hashlib.sha256(f"{persona}{a}{clue}{salt}{self.salt}{len(heads)}".encode()).hexdigest()[:8], 16) / 16 ** 8
             moves.append((1 / (1 + math.exp(-z)) - u, wid, a))
         gap, wid, a = max(moves)

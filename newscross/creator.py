@@ -4,6 +4,9 @@
    hard clue and the sentence that proves it.
 2. Filter: code drops any word that is not literally in its story, any clue that gives its answer away or
    only blanks out half of a name.
+   Then a blind test: a cheap model that has only seen the day's headlines tries every medium and hard clue.
+   If it gets one, that clue isn't as hard as its label says, and it is thrown out. This only filters clues.
+   It never touches the beliefs or the rules: the creator learns from the readers' plays and nothing else.
 3. Plan: code builds hundreds of legal grids and, with the current beliefs, picks the words and clue
    levels that give all three personas the best chance of solving 5 or 6.
 4. Edit: the model rewrites the 8 chosen clues so that they are worth reading, at the same difficulty.
@@ -78,6 +81,11 @@ CHECK = """You check a news crossword before it is printed. For each item you ge
 - reads_well: it is a natural phrase that could stand in for the answer, with the same part of speech and number.
 Give a short reason only when something is wrong."""
 
+GUESS = """You glanced at today's headlines but did not read a single story. For each crossword clue you get the clue and
+the number of letters. Give the one word you would write in, A to Z only, from the headlines and from what an
+ordinary well-read person in India knows. Leave it empty if you have no idea."""
+
+GUESS_SHAPE = schema(items=array(schema(id=STR, guess=STR)))
 PROPOSE_SHAPE = schema(items=array(schema(
     story=STR, answer=STR, full=STR, evidence=STR, easy=STR, medium=STR, hard=STR, fame=INT, fun=INT)))
 EDIT_SHAPE = schema(items=array(schema(id=STR, detail=STR, drafts=array(STR), clue=STR)))
@@ -131,11 +139,14 @@ class Creator:
         self.llm, self.s, self.state = llm, settings, state
         self.beliefs = Beliefs(**state["beliefs"])
         self.notes = []              # safety nets that were needed for this puzzle
+        self.blind = {}              # (answer, clue) -> True if someone who never read the story got it
+        self.headlines = ""
         self.verdicts = {}           # (answer, clue) -> "" or what was wrong. No clue is ever asked about twice.
 
     def ask(self, role, system, text, shape):
         who = {"creator_checks": (self.s.checker_model, self.s.checker_effort),
-               "creator_edits": (self.s.editor_model, self.s.editor_effort)}.get(role, (self.s.creator_model, self.s.creator_effort))
+               "creator_edits": (self.s.editor_model, self.s.editor_effort),
+               "creator_guesses": (self.s.guesser_model, self.s.guesser_effort)}.get(role, (self.s.creator_model, self.s.creator_effort))
         return ask(self.llm, self.notes, role, *who, system, text, shape, backup=self.s.creator_backup)
 
     # --- 1 and 2: propose and filter --------------------------------------------------------------
@@ -193,6 +204,34 @@ class Creator:
                          "evidence": it["evidence"], "in_headline": answer in heads,
                          "fame": min(max(it["fame"], 0), 2), "fun": min(max(it["fun"], 1), 5)})
         return good, {"offered": len(raw), "kept": len(good), "dropped": dropped}
+
+    def blind_test(self, pairs):
+        """Which of these (answer, clue) pairs fall to someone who only saw the headlines? Each clue is asked once."""
+        todo = [p for p in dict.fromkeys(pairs) if p not in self.blind]
+        if not todo:
+            return
+        text = f"HEADLINES\n{self.headlines}\n\nCLUES\n" + "\n".join(f"{i}. ({len(a)} letters) {clue}" for i, (a, clue) in enumerate(todo))
+        try:
+            got = {re.sub(r"\D", "", x["id"]): x["guess"] for x in self.ask("creator_guesses", GUESS, text, GUESS_SHAPE)["items"]}
+        except NoAnswer:
+            self.notes.append(f"the blind test gave no answer for {len(todo)} clues, so they were kept as they are")
+            got = {}
+        for i, (a, clue) in enumerate(todo):
+            self.blind[a, clue] = re.sub(r"[^A-Z]", "", plain(got.get(str(i), ""))) == a
+
+    def drop_guessable(self, cands):
+        """Throws out medium and hard clues that need no reading. The two clues of one word go into separate
+        questions, because one would give away the other. Easy clues are meant to be easy and are not tested."""
+        gone = 0
+        for lv in ("medium", "hard"):
+            having = [c for c in cands if lv in c["clues"]]
+            self.blind_test([(c["answer"], c["clues"][lv]) for c in having])
+            for c in having:
+                if self.blind.get((c["answer"], c["clues"][lv])):
+                    del c["clues"][lv]
+                    gone += 1
+        cands[:] = [c for c in cands if c["clues"]]
+        return gone
 
     # --- 3: plan ----------------------------------------------------------------------------------
     def chances(self, cand, level, cross_share):
@@ -283,6 +322,10 @@ class Creator:
             clue = tidy(better.get(str(i), ""))
             if clue and not clue_problem(clue, c["answer"], c["full"]):
                 c["clues"][lv] = clue
+        self.blind_test([(c["answer"], c["clues"][lv]) for _, c, lv in todo if lv != "easy"])
+        for i, c, lv in todo:                    # an edit that made a clue guessable is undone: that is not the clue that was planned
+            if lv != "easy" and self.blind.get((c["answer"], c["clues"][lv])):
+                c["clues"][lv] = c["drafts"][lv]
 
     def failed_clues(self, plan, stories):
         by_id = {s["id"]: s for s in stories}
@@ -315,6 +358,9 @@ class Creator:
 
     def make(self, stories, day, puzzle_id, log=print):
         cands, stats = self.candidates(stories)
+        self.headlines = "\n".join(f"- {s['title']}" for s in stories)
+        guessable = self.drop_guessable(cands)
+        log(f"  blind test: threw out {guessable} medium or hard clues that need no reading")
         log(f"  creator v{self.state['version']}: {stats['offered']} words offered, {stats['kept']} kept")
         banned, rejected, thrown = set(), [], 0
 
@@ -347,6 +393,7 @@ class Creator:
         for net in ("", "more stories", "looser mix"):
             if net == "more stories":
                 extra, more = self.candidates(stories, helping=1)
+                guessable += self.drop_guessable(extra)
                 known = {c["answer"] for c in cands}
                 cands += [c for c in extra if c["answer"] not in known]
                 stats = {"offered": stats["offered"] + more["offered"], "kept": len(cands), "dropped": stats["dropped"]}
@@ -362,6 +409,7 @@ class Creator:
                 problem = str(e)
         else:
             raise CannotBuild(f"no fair puzzle from the news of {day}: {problem}")
+        stats["guessable"] = guessable
         return puzzle, {"candidates": stats, "rejected": rejected, "creator_version": self.state["version"],
                         "safety_nets": self.notes, **self.explain(plan)}
 

@@ -48,6 +48,8 @@ class Settings:
     editor_effort: str = ""
     checker_model: str = ""
     checker_effort: str = ""
+    guesser_model: str = "gpt-6-luna"      # the blind test of clues: it needs ordinary knowledge, not a big model
+    guesser_effort: str = "low"
     creator_backup: str = ""         # a second model for the creator if the first gives no answer. Off unless set.
     player_model: str = "gpt-6-luna"
     player_effort: str = "low"
@@ -62,6 +64,7 @@ class Settings:
     step_back: bool = True           # go back when a change made the beliefs worse (policy.py)
     spare_days: tuple = ("2026-12-22", "2026-12-23")          # for trying things out, never scored
     train_days: tuple = ("2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28")
+    fair_days: tuple = ("2026-12-18", "2026-12-19", "2026-12-21")              # first against learned creator, never looked at before
     final_days: tuple = ("2026-12-31", "2027-01-01", "2027-01-02")
     seed: int = 9
 

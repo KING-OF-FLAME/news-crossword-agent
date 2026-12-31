@@ -21,7 +21,7 @@ For the real thing, copy `.env.example` to `.env`, put an OpenAI key in it, then
 ```
 python run.py train       # 5 rounds on 5 different days, nobody touches anything in between
 python run.py final       # 3 puzzles from days it has not seen
-python run.py compare     # the first version against the learned one, on the same unseen news
+python run.py compare     # the first version against the learned one, on the same unseen news (add --ablation to test its own rules too)
 ```
 
 Then open `web/index.html` in a browser. On Windows, `run.bat train` works too.
@@ -37,7 +37,7 @@ Each command stops at 3 USD unless you pass `--budget`. If one stops halfway, ru
 | `python run.py simulate` | Tests the learning itself on many made-up runs, free |
 | `python run.py site` | Builds the two web pages into `runs/_site`, ready for any web host |
 | `python run.py check FILE` | Checks puzzle files against the format |
-| `python -m unittest discover tests` | 34 tests, offline |
+| `python -m unittest discover tests` | 37 tests, offline |
 
 </details>
 
@@ -46,6 +46,8 @@ Each command stops at 3 USD unless you pass `--budget`. If one stops halfway, ru
 <img src="docs/images/flow.webp" width="100%" alt="Eight steps. 1 code reads one day's news. 2 AI writes clues. 3 code plans the grid. 4 AI checks the facts. 5 AI plays as three readers. 6 a code referee says right or wrong. 7 code, then AI, learns. 8 code keeps the change or goes back, and a new day starts.">
 
 **A clue has to be true and worth reading.** The AI writes three clues for each word, and once the puzzle is planned it goes over the 8 chosen ones again as an editor. Then it must quote the story for every fact in every clue, and code looks the quote up. A clue that only blanks out half of a name is thrown out by code.
+
+**A hard clue has to be hard.** Before the grid is planned, the cheapest model takes a blind test: it sees only the day's headlines and tries every medium and hard clue. If it gets one without reading the story, the clue is thrown out. This is a filter on clues, like the fact check. The creator still learns only from how the readers play.
 
 <details><summary><b>The whole system in one figure</b></summary>
 
@@ -100,6 +102,7 @@ No failure is hidden and no result is made up. Whenever one of these is needed, 
 | A newspaper is down or refuses | Use the others. Too few stories: stop and say so |
 | The AI gives no answer | Wait and try again, ask once more, then stop. Running it again goes on from the same spot |
 | A clue isn't true or fair | Go back to its first draft, then ban it and plan again |
+| The blind test gives no answer | Keep those clues and say so |
 | The words don't make a fair puzzle | Read more stories, then loosen its own wishes, never the brief's rules, then stop |
 | A finished puzzle breaks a rule | Throw it away before anyone plays |
 | The player's AI fails | Ask once more, then stop. Another AI never takes its place: that would be another player |
@@ -135,6 +138,8 @@ These marks rest on 16 clues a row from two spare days, so small gaps between ro
 
 ## Results
 
+### First run, 31 December: not proven
+
 **The 5 rounds.** Words solved, of 8. The goal is 5 or 6.
 
 | Round | News of | Sports fan | Film and music fan | Current affairs fan |
@@ -145,7 +150,7 @@ These marks rest on 16 clues a row from two spare days, so small gaps between ro
 | 4 | 27 Dec | **6** | 7 | **6** |
 | 5 | 28 Dec | **6** | **6** | **6** |
 
-Round 1 was already on target, so this table alone proves no improvement. Everything the creator saw and changed is in the [improvement log](results/improvement_log.md), written by the code.
+Round 1 was already on target, so this table alone proves no improvement. Everything the creator saw and changed is in the [improvement log](results/first-run/improvement_log.md), written by the code.
 
 **The fair test.** The first and the learned creator got the same unseen news. Each puzzle was played three times.
 
@@ -156,7 +161,15 @@ Round 1 was already on target, so this table alone proves no improvement. Everyt
 
 9 of 18 plays hit the goal after learning, and 6 of 18 before. But one day was better and the other was worse, so **an improvement is not proven**. The test stopped at its own $1.00 spending limit, which is why one box is empty.
 
-**What went wrong on 30 December.** The creator thought its hard clues would be missed by readers who had not read that story. They got them 82% of the time, not the 46% it expected, by general knowledge or a hint in some headline. It has no measure of how easily a clue can be guessed by someone who never read the story.
+**What went wrong on 30 December.** The creator thought its hard clues would be missed by readers who had not read that story. They got them 82% of the time, not the 46% it expected, by general knowledge or a hint in some headline. It had no measure of how easily a clue can be guessed by someone who never read the story.
+
+Everything from this run is kept as it was in [`results/first-run`](results/first-run).
+
+### Second run
+
+**Why there is one.** The first run showed a fault in how clues were made, not in how the creator learns. So one step was added before planning, the blind test described above, and the 5 rounds start again from zero with the same news. The learning itself is unchanged. 29 and 30 December were used to find the fault, so they no longer count as unseen. The fair test now uses 18, 19 and 21 December, which no version has touched.
+
+Its results will stand here, whatever they say.
 
 ## What is where
 
