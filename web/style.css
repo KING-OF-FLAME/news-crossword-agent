@@ -237,6 +237,7 @@ th,td{padding:8px 10px 8px 0;text-align:left;border-bottom:1px solid rgba(11,60,
   .clues{grid-template-columns:minmax(0,1fr)}.head h2{padding-right:96px}
   .trio{grid-template-columns:minmax(0,1fr)}.reader{padding:18px;max-width:440px;width:100%;margin-inline:auto}.rule,.said{min-height:0}
   .slide{grid-template-columns:minmax(0,1fr);gap:0}.deck{gap:14px}
+  .racebar{justify-content:space-between}.race{order:3;flex:1 0 100%;min-width:0}.race>div{width:100%}.race>div>span{flex:1}.racebar .pick{flex:1}.clock{min-width:0}
   .under{inset:-14px 3% -14px 3%!important}.trio{gap:40px}.bel,.flow{grid-template-columns:minmax(0,1fr)}
   .arm{grid-template-columns:minmax(0,1fr);gap:0}.arm>div:first-child{padding:14px 0 0}.cols9 i{width:12px;height:12px}.cols9{min-height:90px}
   .band>.obj{scale:.46}

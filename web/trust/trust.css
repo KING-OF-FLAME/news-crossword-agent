@@ -53,6 +53,6 @@ dl{margin:0}dt{font-weight:750;margin-top:14px}dd{margin:2px 0 0}
 #models p{font:430 19px/1.45 var(--read);max-width:66ch;margin:12px 0}
 @media(max-width:1100px){.nets{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:1000px){.twoup{grid-template-columns:minmax(0,1fr)}.plain{max-width:640px;margin-top:26px}}
-@media(max-width:680px){.nets,.try,.exam{grid-template-columns:minmax(0,1fr)}.pick2,.pick2 tbody,.pick2 tr,.pick2 th,.pick2 td{display:block;width:auto!important}.pick2 th{padding:18px 0 4px}.pick2 td{padding:0 0 6px;border:0}.plain{padding:22px 22px 26px}}
+@media(max-width:680px){.nets,.try,.exam{grid-template-columns:minmax(0,1fr)}.pick2,.pick2 tbody,.pick2 tr,.pick2 th,.pick2 td{display:block;width:auto!important}.pick2 th{padding:18px 0 4px;border:0}.pick2 td{padding:0 0 6px;border:0}.plain{padding:22px 22px 26px}}
 .twoup .say{grid-area:auto}.twoup h1{font-size:clamp(34px,4.6vw,64px)}.twoup .plain{justify-self:end}
 .pick2 td:last-child{font-size:17px}
