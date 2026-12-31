@@ -23,4 +23,6 @@ python run.py compare     # untouched first creator against the learned one, sam
 On Windows `run.bat train` does the same. Each command stops at a spending limit (3 USD unless you pass
 `--budget`). If it stops half way, run it again: finished model calls are read from disk, not paid twice.
 
+To see it, open `web/index.html` in a browser: play a puzzle, watch the three readers, see what was learned.
+
 Tests: `python -m unittest discover tests`
