@@ -1,0 +1,622 @@
+{
+ "puzzle": {
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-28",
+  "grid": [
+   "##TAGORE#",
+   "####U###K",
+   "##B#K#C#I",
+   "#SULE#H#N",
+   "##D#S#A#S",
+   "SIDDHARTH",
+   "A#Y###V#U",
+   "R#####I#K",
+   "A########"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 3,
+    "answer": "TAGORE",
+    "clue": "Lok Sabha Congress whip who cited confusion over quota remarks from two regions",
+    "topic": "current_affairs",
+    "source": {
+     "title": "‘Blessing in disguise’: Opposition finds brief common cause in ‘anti-quota remarks’",
+     "url": "https://indianexpress.com/article/political-pulse/parliament-opposition-protest-anti-reservation-remarks-bjp-leader-high-court-judge-congress-dmk-sp-11024565/",
+     "published_date": "2026-12-28"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 5,
+    "answer": "GUKESH",
+    "clue": "Youngest-ever world chess champion, dethroned by Sindarov with a game to spare",
+    "topic": "sports",
+    "source": {
+     "title": "2026 Re-imagined: What if Gukesh had broken through Sindarov’s defence in Game 13",
+     "url": "https://indianexpress.com/article/sports/chess/2026-re-imagined-gukesh-vs-sindarov-world-championship-game-13-result-11023516/",
+     "published_date": "2026-12-28"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 2,
+    "col": 9,
+    "answer": "KINSHUK",
+    "clue": "Actor who heard how his father sang for Shah Rukh Khan at school",
+    "topic": "entertainment",
+    "source": {
+     "title": "Palash Sen’s UCLA-educated son is a ‘struggling actor’ in Hollywood; what Shah Rukh Khan told him",
+     "url": "https://indianexpress.com/article/entertainment/bollywood/palash-sens-ucla-educated-son-is-a-struggling-actor-in-hollywood-what-shah-rukh-khan-told-him-11024364/",
+     "published_date": "2026-12-28"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 3,
+    "col": 3,
+    "answer": "BUDDY",
+    "clue": "Carlsen's nickname for the Istanbul champion who drew five of his first seven",
+    "topic": "sports",
+    "source": {
+     "title": "Miracle of Istanbul: 45th seed Pranav beats Pragg, ends Magnus Carlsen’s reign to become World Rapid Champion",
+     "url": "https://indianexpress.com/article/sports/chess/pranav-praggnanandhaa-magnus-carlsen-world-rapid-champion-11024700/",
+     "published_date": "2026-12-28"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 3,
+    "col": 7,
+    "answer": "CHARVI",
+    "clue": "Bengaluru chess prodigy who came home from daycare pestering her parents to play",
+    "topic": "sports",
+    "source": {
+     "title": "143.2 Elo gain and 778 ranks climbed in 2 days! This 12-year-old Indian girl has set World Rapid Championship on fire",
+     "url": "https://indianexpress.com/article/sports/chess/charvi-143-elo-jump-world-rapid-championship-2026-istanbul-11023699/",
+     "published_date": "2026-12-28"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 4,
+    "col": 2,
+    "answer": "SULE",
+    "clue": "Baramati MP who proposed a front outside both the BJP and Congress",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Is a third front a viable option in Maharashtra? What history shows",
+     "url": "https://indianexpress.com/article/political-pulse/maharashtra-third-front-politics-supriya-sule-bjp-shiv-sena-ncp-congress-11023264/",
+     "published_date": "2026-12-28"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 6,
+    "col": 1,
+    "answer": "SIDDHARTH",
+    "clue": "King director who called Shah Rukh Khan \"unshakable\"",
+    "topic": "entertainment",
+    "source": {
+     "title": "Siddharth Anand reacts to claims of paid negativity against King, calls Shah Rukh Khan ‘unshakable’",
+     "url": "https://indianexpress.com/article/entertainment/bollywood/siddharth-anand-reacts-to-claims-of-paid-negativity-against-shah-rukh-khan-film-king-11023691/",
+     "published_date": "2026-12-28"
+    }
+   },
+   {
+    "id": "7D",
+    "direction": "down",
+    "row": 6,
+    "col": 1,
+    "answer": "SARA",
+    "clue": "Actor who showed off her first home's evil-eye pool",
+    "topic": "entertainment",
+    "source": {
+     "title": "Inside Sara Ali Khan’s colorful first house, performs Ganesh puja with Amrita Singh. Watch",
+     "url": "https://indianexpress.com/article/entertainment/bollywood/inside-sara-ali-khans-colorful-first-house-performs-ganesh-puja-with-amrita-singh-watch-11023593/",
+     "published_date": "2026-12-28"
+    }
+   }
+  ],
+  "plays": [
+   {
+    "persona": "sports_fan",
+    "attempts": [
+     {
+      "word": "2D",
+      "guess": "GUKESH"
+     },
+     {
+      "word": "5D",
+      "guess": "CHARVI"
+     },
+     {
+      "word": "7D",
+      "guess": "SARA"
+     },
+     {
+      "word": "7A",
+      "guess": "SIDDHARTH"
+     },
+     {
+      "word": "1A",
+      "guess": "TAGORE"
+     },
+     {
+      "word": "6A",
+      "guess": "SULE"
+     },
+     {
+      "word": "4D",
+      "guess": ""
+     },
+     {
+      "word": "3D",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 6
+   },
+   {
+    "persona": "entertainment_fan",
+    "attempts": [
+     {
+      "word": "3D",
+      "guess": "KINSHUK"
+     },
+     {
+      "word": "7A",
+      "guess": "SIDDHARTH"
+     },
+     {
+      "word": "7D",
+      "guess": "SARA"
+     },
+     {
+      "word": "2D",
+      "guess": "GUKESH"
+     },
+     {
+      "word": "6A",
+      "guess": "SULE"
+     },
+     {
+      "word": "4D",
+      "guess": ""
+     },
+     {
+      "word": "1A",
+      "guess": "TAGORE"
+     },
+     {
+      "word": "5D",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 6
+   },
+   {
+    "persona": "current_affairs_fan",
+    "attempts": [
+     {
+      "word": "6A",
+      "guess": "SULE"
+     },
+     {
+      "word": "2D",
+      "guess": "GUKESH"
+     },
+     {
+      "word": "7A",
+      "guess": "SIDDHARTH"
+     },
+     {
+      "word": "7D",
+      "guess": "SARA"
+     },
+     {
+      "word": "1A",
+      "guess": "TAGORE"
+     },
+     {
+      "word": "4D",
+      "guess": ""
+     },
+     {
+      "word": "3D",
+      "guess": ""
+     },
+     {
+      "word": "5D",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 5
+   }
+  ]
+ },
+ "why": {
+  "candidates": {
+   "offered": 33,
+   "kept": 28,
+   "dropped": {
+    "not one word of 3 to 9 letters": 1,
+    "same answer twice": 4
+   },
+   "guessable": 34
+  },
+  "rejected": [],
+  "creator_version": 4,
+  "safety_nets": [],
+  "words": {
+   "1A": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 1,
+    "crossings": 1,
+    "draft": "Congress whip who questioned the government's agenda on a 2047 stand",
+    "evidence": "“We gave a notice for an adjournment motion asking for a response from the Prime Minister about the ‘no reservation after 2047’ stand of the BJP and the RSS… We wanted to know what's the real agenda of the BJP and the government here.",
+    "expected": {
+     "sports_fan": 0.547,
+     "entertainment_fan": 0.49,
+     "current_affairs_fan": 0.795
+    }
+   },
+   "2D": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 1,
+    "crossings": 3,
+    "draft": "Indian champion who lost the 2026 chess title to Sindarov",
+    "evidence": "The ask was always steep for Gukesh, who entered his first title defence after a conspicuous slump in form.",
+    "expected": {
+     "sports_fan": 0.992,
+     "entertainment_fan": 0.972,
+     "current_affairs_fan": 0.973
+    }
+   },
+   "3D": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 0,
+    "crossings": 1,
+    "draft": "Actor wished luck by his father's old school friend during rehearsals",
+    "evidence": "His son, Kinshuk Sen, followed a similar path.",
+    "expected": {
+     "sports_fan": 0.306,
+     "entertainment_fan": 0.612,
+     "current_affairs_fan": 0.24
+    }
+   },
+   "4D": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 0,
+    "crossings": 2,
+    "draft": "Affectionate chess circuit name for the new World Rapid Champion",
+    "evidence": "But Pranav V — affectionately known on the chess circuit as Buddy ever since Magnus Carlsen christened him — pulled off the improbable by winning the World Rapid Championship, becoming the first Indian to do so after Viswanathan Anand in 2017.",
+    "expected": {
+     "sports_fan": 0.717,
+     "entertainment_fan": 0.315,
+     "current_affairs_fan": 0.293
+    }
+   },
+   "5D": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 0,
+    "crossings": 1,
+    "draft": "Young chess player whose daycare request led to state-level competitions",
+    "evidence": "However, the biggest gain in the event so far belongs to 12-year-old Charvi Anilkumar.",
+    "expected": {
+     "sports_fan": 0.668,
+     "entertainment_fan": 0.265,
+     "current_affairs_fan": 0.244
+    }
+   },
+   "6A": {
+    "level": "easy",
+    "in_headline": false,
+    "fame": 1,
+    "crossings": 2,
+    "draft": "Baramati MP who floated a group outside the BJP and Congress",
+    "evidence": "The speculation gained further traction when NCP (SP) working president and Baramati MP Supriya Sule, shortly after the vote on December 1, floated the idea of bringing together parties outside the BJP and Congress.",
+    "expected": {
+     "sports_fan": 0.938,
+     "entertainment_fan": 0.925,
+     "current_affairs_fan": 0.977
+    }
+   },
+   "7A": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 1,
+    "crossings": 5,
+    "draft": "King director who called Shah Rukh Khan unshakable",
+    "evidence": "While reposting the tweet, Siddharth Anand wrote, \"Too much love,\" along with a red heart emoji.",
+    "expected": {
+     "sports_fan": 0.978,
+     "entertainment_fan": 0.991,
+     "current_affairs_fan": 0.974
+    }
+   },
+   "7D": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 2,
+    "crossings": 1,
+    "draft": "Actor who shared a glimpse of her colourful first house",
+    "evidence": "The actor, Saif Ali Khan and Amrita Singh's daughter, shared the big news with fans on social media, on Sunday.",
+    "expected": {
+     "sports_fan": 0.986,
+     "entertainment_fan": 0.994,
+     "current_affairs_fan": 0.984
+    }
+   }
+  },
+  "expected_solved": {
+   "sports_fan": 6.13,
+   "entertainment_fan": 5.56,
+   "current_affairs_fan": 5.48
+  },
+  "chance_on_target": {
+   "sports_fan": 0.58,
+   "entertainment_fan": 0.69,
+   "current_affairs_fan": 0.75
+  }
+ },
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "moves": [
+    {
+     "word": "2D",
+     "guess": "GUKESH",
+     "right": true,
+     "letters_seen": "______",
+     "basis": "memory",
+     "confidence": 99,
+     "thought": "Gukesh was the reigning champion Sindarov beat with a game to spare."
+    },
+    {
+     "word": "5D",
+     "guess": "CHARVI",
+     "right": true,
+     "letters_seen": "______",
+     "basis": "memory",
+     "confidence": 99,
+     "thought": "Charvi is the young chess player from the story."
+    },
+    {
+     "word": "7D",
+     "guess": "SARA",
+     "right": true,
+     "letters_seen": "____",
+     "basis": "headline",
+     "confidence": 99,
+     "thought": "Sara Ali Khan was the one showing off her first house."
+    },
+    {
+     "word": "7A",
+     "guess": "SIDDHARTH",
+     "right": true,
+     "letters_seen": "S___H_R__",
+     "basis": "headline",
+     "confidence": 99,
+     "thought": "That’s Siddharth Anand, the King director from the headline."
+    },
+    {
+     "word": "1A",
+     "guess": "TAGORE",
+     "right": true,
+     "letters_seen": "__G___",
+     "basis": "headline",
+     "confidence": 88,
+     "thought": "Manickam Tagore sounds like the Congress whip tied to the quota-remarks headline."
+    },
+    {
+     "word": "6A",
+     "guess": "SULE",
+     "right": true,
+     "letters_seen": "___E",
+     "basis": "general",
+     "confidence": 83,
+     "thought": "Baramati’s MP is Supriya Sule, so SULE fits the four-letter slot."
+    },
+    {
+     "word": "4D",
+     "guess": "",
+     "right": false,
+     "letters_seen": "_U_D_",
+     "basis": "none",
+     "confidence": 0,
+     "thought": "I can’t think of a nickname that fits those crossing letters."
+    },
+    {
+     "word": "3D",
+     "guess": "",
+     "right": false,
+     "letters_seen": "____H__",
+     "basis": "none",
+     "confidence": 0,
+     "thought": "I can’t recall the son’s name confidently enough to fill this in."
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6,
+   "safety_nets": []
+  },
+  {
+   "persona": "entertainment_fan",
+   "moves": [
+    {
+     "word": "3D",
+     "guess": "KINSHUK",
+     "right": true,
+     "letters_seen": "_______",
+     "basis": "memory",
+     "confidence": 100,
+     "thought": "I remember Palash Sen’s son is Kinshuk."
+    },
+    {
+     "word": "7A",
+     "guess": "SIDDHARTH",
+     "right": true,
+     "letters_seen": "________H",
+     "basis": "headline",
+     "confidence": 99,
+     "thought": "The King director is Siddharth Anand, and Siddharth fits the nine letters."
+    },
+    {
+     "word": "7D",
+     "guess": "SARA",
+     "right": true,
+     "letters_seen": "S___",
+     "basis": "memory",
+     "confidence": 100,
+     "thought": "Sara Ali Khan’s first home had that evil-eye pool."
+    },
+    {
+     "word": "2D",
+     "guess": "GUKESH",
+     "right": true,
+     "letters_seen": "_____H",
+     "basis": "headline",
+     "confidence": 99,
+     "thought": "Sindarov beat Gukesh in the match, and Gukesh fits the six letters."
+    },
+    {
+     "word": "6A",
+     "guess": "SULE",
+     "right": true,
+     "letters_seen": "___E",
+     "basis": "general",
+     "confidence": 93,
+     "thought": "Supriya Sule is the Baramati MP, so her surname fits the four-letter slot."
+    },
+    {
+     "word": "4D",
+     "guess": "",
+     "right": false,
+     "letters_seen": "_U_D_",
+     "basis": "none",
+     "confidence": 0,
+     "thought": "I can’t confidently identify the nickname from the clue and crossings."
+    },
+    {
+     "word": "1A",
+     "guess": "TAGORE",
+     "right": true,
+     "letters_seen": "__G___",
+     "basis": "headline",
+     "confidence": 84,
+     "thought": "Tagore is the six-letter Congress whip’s surname, and it fits the crossing pattern."
+    },
+    {
+     "word": "5D",
+     "guess": "",
+     "right": false,
+     "letters_seen": "___R__",
+     "basis": "none",
+     "confidence": 0,
+     "thought": "I can’t confidently identify the prodigy from the clue and available letters."
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6,
+   "safety_nets": []
+  },
+  {
+   "persona": "current_affairs_fan",
+   "moves": [
+    {
+     "word": "6A",
+     "guess": "SULE",
+     "right": true,
+     "letters_seen": "____",
+     "basis": "memory",
+     "confidence": 99,
+     "thought": "Supriya Sule was the one who floated the third-front idea."
+    },
+    {
+     "word": "2D",
+     "guess": "GUKESH",
+     "right": true,
+     "letters_seen": "___E__",
+     "basis": "headline",
+     "confidence": 99,
+     "thought": "Gukesh fits the clue and the E already in the grid."
+    },
+    {
+     "word": "7A",
+     "guess": "SIDDHARTH",
+     "right": true,
+     "letters_seen": "____H____",
+     "basis": "headline",
+     "confidence": 99,
+     "thought": "The headline names Siddharth Anand as the King director."
+    },
+    {
+     "word": "7D",
+     "guess": "SARA",
+     "right": true,
+     "letters_seen": "S___",
+     "basis": "headline",
+     "confidence": 95,
+     "thought": "Sara Ali Khan showed off her colorful first home."
+    },
+    {
+     "word": "1A",
+     "guess": "TAGORE",
+     "right": true,
+     "letters_seen": "__G___",
+     "basis": "general",
+     "confidence": 92,
+     "thought": "Manickam Tagore is the Congress whip, and TAGORE fits the six-letter pattern."
+    },
+    {
+     "word": "4D",
+     "guess": "",
+     "right": false,
+     "letters_seen": "_U_D_",
+     "basis": "none",
+     "confidence": 0,
+     "thought": "I can’t identify the nickname, and I don’t want to force a guess that clashes with the letters."
+    },
+    {
+     "word": "3D",
+     "guess": "",
+     "right": false,
+     "letters_seen": "____H__",
+     "basis": "none",
+     "confidence": 0,
+     "thought": "I can’t confidently identify the actor from the clue."
+    },
+    {
+     "word": "5D",
+     "guess": "",
+     "right": false,
+     "letters_seen": "___R__",
+     "basis": "none",
+     "confidence": 0,
+     "thought": "I can’t identify the Bengaluru chess prodigy from the clue with enough confidence."
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5,
+   "safety_nets": []
+  }
+ ]
+}

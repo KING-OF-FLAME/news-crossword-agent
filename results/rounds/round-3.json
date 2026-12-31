@@ -1,0 +1,648 @@
+{
+ "puzzle": {
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-26",
+  "grid": [
+   "###DEEPA#",
+   "#######M#",
+   "#####A#E#",
+   "##BRONNY#",
+   "##A##A#A#",
+   "##S##N##R",
+   "##A##DADA",
+   "##L#####N",
+   "SATISH##A"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 4,
+    "answer": "DEEPA",
+    "clue": "Chief spokesperson who said the voting machines had no numbers on them",
+    "topic": "current_affairs",
+    "source": {
+     "title": "From 14 seats to just 2: What went wrong for AAP in Chandigarh civic polls?",
+     "url": "https://indianexpress.com/article/political-pulse/aap-chandigarh-civic-poll-results-2026-evm-punjab-strategy-11021745/",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 8,
+    "answer": "AMEYA",
+    "clue": "Kathakali dancer who kept performing after rain forced the judges from their seats",
+    "topic": "other",
+    "source": {
+     "title": "Rain battered her dance performance, Kerala High Court gives 17-year-old another chance",
+     "url": "https://indianexpress.com/article/legal-news/rain-dance-performance-kerala-high-court-17-year-old-11021890/",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 3,
+    "col": 6,
+    "answer": "ANAND",
+    "clue": "Director who promised one less sequence and a shorter runtime",
+    "topic": "entertainment",
+    "source": {
+     "title": "King to delete Durga Puja scene after controversy: ‘Don’t want to hurt religious sentiments’",
+     "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khan-king-siddharth-anand-delete-durga-puja-scene-after-controversy-11021808/",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "4A",
+    "direction": "across",
+    "row": 4,
+    "col": 3,
+    "answer": "BRONNY",
+    "clue": "Son who got a stop on Dad in the NBA's first father-son matchup",
+    "topic": "sports",
+    "source": {
+     "title": "Who won the NBA’s first father-son duel when LeBron James faced off against Bronny?",
+     "url": "https://indianexpress.com/article/sports/basketball/lebron-bronny-first-father-son-nba-game-76ers-beat-lakers-11021907/",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 4,
+    "col": 3,
+    "answer": "BASALT",
+    "clue": "Stone salvaged in 74 blocks for a miniature Elphinstone Bridge",
+    "topic": "current_affairs",
+    "source": {
+     "title": "They saved 74 stones from rubble. Now Mumbai’s 113-year-old Elphinstone Bridge lives on",
+     "url": "https://indianexpress.com/article/cities/mumbai/mumbais-113-year-old-elphinstone-bridge-lives-on-11021226/",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 6,
+    "col": 9,
+    "answer": "RANA",
+    "clue": "Former Delhi Capitals batter whose recent good knocks came in the top four",
+    "topic": "sports",
+    "source": {
+     "title": "‘They have gone back to the older philosophy’: Aakash Chopra on CSK",
+     "url": "https://indianexpress.com/article/sports/cricket/aakash-chopra-nitish-rana-csk-ipl-2027-auction-11021711/",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 7,
+    "col": 6,
+    "answer": "DADA",
+    "clue": "Action drama whose show count fell from 3,229 to 2,348",
+    "topic": "entertainment",
+    "source": {
+     "title": "Dada box office collection Day 2: Balakrishna film witnesses 57 percent drop, earns Rs 29 crore",
+     "url": "https://indianexpress.com/article/entertainment/telugu/dada-box-office-collection-day-2-nandamuri-balakrishna-film-57-percent-drop-earns-rs-29-crore-11021527/",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 9,
+    "col": 1,
+    "answer": "SATISH",
+    "clue": "Actor whose coffin scene was one colleague's rare source of amusement",
+    "topic": "entertainment",
+    "source": {
+     "title": "Naseeruddin Shah says Jaane Bhi Do Yaaro’s Mahabharat scene can get ‘you lynched’ now",
+     "url": "https://indianexpress.com/article/entertainment/bollywood/naseeruddin-shah-jaane-bhi-do-yaaro-mahabharat-scene-cant-be-done-today-lynched-now-11021036/",
+     "published_date": "2026-12-26"
+    }
+   }
+  ],
+  "plays": [
+   {
+    "persona": "sports_fan",
+    "attempts": [
+     {
+      "word": "4A",
+      "guess": "BRONNY"
+     },
+     {
+      "word": "5D",
+      "guess": "RANA"
+     },
+     {
+      "word": "4D",
+      "guess": "BASALT"
+     },
+     {
+      "word": "2D",
+      "guess": ""
+     },
+     {
+      "word": "3D",
+      "guess": "ANAND"
+     },
+     {
+      "word": "7A",
+      "guess": "SATISH"
+     },
+     {
+      "word": "6A",
+      "guess": "DADA"
+     },
+     {
+      "word": "1A",
+      "guess": "SINGH"
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 6
+   },
+   {
+    "persona": "entertainment_fan",
+    "attempts": [
+     {
+      "word": "4A",
+      "guess": "BRONNY"
+     },
+     {
+      "word": "3D",
+      "guess": "ANAND"
+     },
+     {
+      "word": "6A",
+      "guess": "DADA"
+     },
+     {
+      "word": "4D",
+      "guess": "BASALT"
+     },
+     {
+      "word": "7A",
+      "guess": "SATISH"
+     },
+     {
+      "word": "2D",
+      "guess": "SREYA"
+     },
+     {
+      "word": "5D",
+      "guess": "NAIR"
+     },
+     {
+      "word": "1A",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 5
+   },
+   {
+    "persona": "current_affairs_fan",
+    "attempts": [
+     {
+      "word": "4A",
+      "guess": "BRONNY"
+     },
+     {
+      "word": "4D",
+      "guess": "BASALT"
+     },
+     {
+      "word": "5D",
+      "guess": "PANT"
+     },
+     {
+      "word": "2D",
+      "guess": "NITYA"
+     },
+     {
+      "word": "7A",
+      "guess": "SATISH"
+     },
+     {
+      "word": "6A",
+      "guess": "DADA"
+     },
+     {
+      "word": "3D",
+      "guess": "ANAND"
+     },
+     {
+      "word": "5D",
+      "guess": "SAHA"
+     },
+     {
+      "word": "1A",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 5
+   }
+  ]
+ },
+ "why": {
+  "candidates": {
+   "offered": 53,
+   "kept": 50,
+   "dropped": {
+    "same answer twice": 2,
+    "every clue gives it away": 1
+   },
+   "guessable": 46
+  },
+  "rejected": [
+   {
+    "answer": "ANAND",
+    "level": "hard",
+    "clue": "Director who said the new runtime would enhance the viewing experience",
+    "why": "Anand stated the purpose of shortening the runtime, not that it would necessarily improve the viewing experience."
+   },
+   {
+    "answer": "RANA",
+    "level": "hard",
+    "clue": "₹50 lakh signing who gives Chennai a left-handed option up top",
+    "why": "The story attributes the top-order assessment to Aakash Chopra and describes it as an aim of the signing; the clue states it outright."
+   }
+  ],
+  "creator_version": 2,
+  "safety_nets": [],
+  "words": {
+   "1A": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 0,
+    "crossings": 1,
+    "draft": "Chief spokesperson who promised to re-strategise ahead of Punjab polls",
+    "evidence": "“Though we accept the mandate of the public, there were certain discrepancies for which we will go to court. The EVMs did not have numbers on them. How do we know which EVM was opened for counting today? There have been too many discrepancies right from the beginning. We have raised these concerns and will challenge the process legally,” AAP chief spokesperson Deepa Dubey said.",
+    "expected": {
+     "sports_fan": 0.569,
+     "entertainment_fan": 0.432,
+     "current_affairs_fan": 0.78
+    }
+   },
+   "2D": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 0,
+    "crossings": 2,
+    "draft": "Second-place dancer who brought recordings of the weather to court",
+    "evidence": "Justice P V Kunhikrishnan was hearing a petition filed by Ameya Santhosh, a minor from Ernakulam, through her father.",
+    "expected": {
+     "sports_fan": 0.619,
+     "entertainment_fan": 0.484,
+     "current_affairs_fan": 0.496
+    }
+   },
+   "3D": {
+    "level": "medium",
+    "in_headline": false,
+    "fame": 1,
+    "crossings": 2,
+    "draft": "Filmmaker who promised a shorter version after hearing fans' thoughts",
+    "evidence": "Now, director Siddharth Anand has said that they will be removing a \"certain sequence\" from the film, and presumably, this is the same sequence that landed in controversy.",
+    "expected": {
+     "sports_fan": 0.866,
+     "entertainment_fan": 0.937,
+     "current_affairs_fan": 0.806
+    }
+   },
+   "4A": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 1,
+    "crossings": 3,
+    "draft": "Son who faced his father in the NBA's first such duel",
+    "evidence": "LeBron walked away with the win as his Philadelphia 76ers routed the Los Angeles Lakers 126-104, though Bronny won their brief head-to-head duel.",
+    "expected": {
+     "sports_fan": 0.988,
+     "entertainment_fan": 0.946,
+     "current_affairs_fan": 0.951
+    }
+   },
+   "4D": {
+    "level": "easy",
+    "in_headline": false,
+    "fame": 1,
+    "crossings": 2,
+    "draft": "Stone from Elphinstone Bridge to be reused in a miniature replica",
+    "evidence": "The Brihanmumbai Municipal Corporation (BMC) has finalised a site near the Worli Koliwada jetty to construct a miniature replica of the erstwhile bridge using 74 original basalt stone blocks salvaged from the structure during its demolition.",
+    "expected": {
+     "sports_fan": 0.906,
+     "entertainment_fan": 0.857,
+     "current_affairs_fan": 0.958
+    }
+   },
+   "5D": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 1,
+    "crossings": 1,
+    "draft": "Former Delhi Capitals batter whose recent good knocks came in the top four",
+    "evidence": "They brought in 32-year-old Nitish Rana for just 50 lakhs.",
+    "expected": {
+     "sports_fan": 0.92,
+     "entertainment_fan": 0.627,
+     "current_affairs_fan": 0.641
+    }
+   },
+   "6A": {
+    "level": "hard",
+    "in_headline": true,
+    "fame": 1,
+    "crossings": 2,
+    "draft": "Action drama whose show count fell from 3,229 to 2,348",
+    "evidence": "The film registered a decline of 57.6% from its opening-day collection, taking its two-day India net total to Rs 17.80 crore.",
+    "expected": {
+     "sports_fan": 0.906,
+     "entertainment_fan": 0.955,
+     "current_affairs_fan": 0.864
+    }
+   },
+   "7A": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 1,
+    "crossings": 1,
+    "draft": "Actor whose coffin scene was one colleague's rare source of amusement",
+    "evidence": "On some occasions, Satish would bring food for the entire unit.",
+    "expected": {
+     "sports_fan": 0.726,
+     "entertainment_fan": 0.866,
+     "current_affairs_fan": 0.62
+    }
+   }
+  },
+  "expected_solved": {
+   "sports_fan": 6.5,
+   "entertainment_fan": 6.1,
+   "current_affairs_fan": 6.12
+  },
+  "chance_on_target": {
+   "sports_fan": 0.44,
+   "entertainment_fan": 0.57,
+   "current_affairs_fan": 0.54
+  }
+ },
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "moves": [
+    {
+     "word": "4A",
+     "guess": "BRONNY",
+     "right": true,
+     "letters_seen": "______",
+     "basis": "memory",
+     "confidence": 100,
+     "thought": "Bronny got the block in the father-son matchup, so that fits."
+    },
+    {
+     "word": "5D",
+     "guess": "RANA",
+     "right": true,
+     "letters_seen": "____",
+     "basis": "memory",
+     "confidence": 94,
+     "thought": "Rana is the former Delhi batter Chopra discussed, with his better knocks coming in the top four."
+    },
+    {
+     "word": "4D",
+     "guess": "BASALT",
+     "right": true,
+     "letters_seen": "B_____",
+     "basis": "general",
+     "confidence": 61,
+     "thought": "Basalt seems plausible for the stone salvaged from the old bridge."
+    },
+    {
+     "word": "2D",
+     "guess": "",
+     "right": false,
+     "letters_seen": "___Y_",
+     "basis": "none",
+     "confidence": 0,
+     "thought": "I can’t recall the dancer’s name with enough confidence."
+    },
+    {
+     "word": "3D",
+     "guess": "ANAND",
+     "right": true,
+     "letters_seen": "_N___",
+     "basis": "headline",
+     "confidence": 18,
+     "thought": "I can’t recall the story clearly, but Anand seems like a possible director’s name."
+    },
+    {
+     "word": "7A",
+     "guess": "SATISH",
+     "right": true,
+     "letters_seen": "__T___",
+     "basis": "general",
+     "confidence": 72,
+     "thought": "Satish Shah’s coffin scene in Jaane Bhi Do Yaaro seems to fit."
+    },
+    {
+     "word": "6A",
+     "guess": "DADA",
+     "right": true,
+     "letters_seen": "D__A",
+     "basis": "letters",
+     "confidence": 35,
+     "thought": "DADA fits the D _ _ A pattern, though I’m not sure it matches the show-count clue."
+    },
+    {
+     "word": "1A",
+     "guess": "SINGH",
+     "right": false,
+     "letters_seen": "_____",
+     "basis": "general",
+     "confidence": 18,
+     "thought": "I can’t pin down the spokesperson, so I’ll try the common surname."
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6,
+   "safety_nets": []
+  },
+  {
+   "persona": "entertainment_fan",
+   "moves": [
+    {
+     "word": "4A",
+     "guess": "BRONNY",
+     "right": true,
+     "letters_seen": "______",
+     "basis": "headline",
+     "confidence": 98,
+     "thought": "The headline says LeBron faced off against his son Bronny."
+    },
+    {
+     "word": "3D",
+     "guess": "ANAND",
+     "right": true,
+     "letters_seen": "_N___",
+     "basis": "memory",
+     "confidence": 99,
+     "thought": "Siddharth Anand was the director behind the King scene controversy."
+    },
+    {
+     "word": "6A",
+     "guess": "DADA",
+     "right": true,
+     "letters_seen": "D___",
+     "basis": "general",
+     "confidence": 54,
+     "thought": "Dada fits the four-letter pattern and is the action film mentioned in the box-office story."
+    },
+    {
+     "word": "4D",
+     "guess": "BASALT",
+     "right": true,
+     "letters_seen": "B_____",
+     "basis": "headline",
+     "confidence": 88,
+     "thought": "The bridge story mentions stones, and basalt seems like a plausible six-letter stone that fits the B."
+    },
+    {
+     "word": "7A",
+     "guess": "SATISH",
+     "right": true,
+     "letters_seen": "__T___",
+     "basis": "letters",
+     "confidence": 65,
+     "thought": "Satish Shah seems to fit the six letters and the Jaane Bhi Do Yaaro clue."
+    },
+    {
+     "word": "2D",
+     "guess": "SREYA",
+     "right": false,
+     "letters_seen": "___Y_",
+     "basis": "letters",
+     "confidence": 18,
+     "thought": "I can’t recall her name, but Sreya fits the crossing pattern."
+    },
+    {
+     "word": "5D",
+     "guess": "NAIR",
+     "right": false,
+     "letters_seen": "_A__",
+     "basis": "general",
+     "confidence": 68,
+     "thought": "Karun Nair fits the former Delhi Capitals batter clue and the crossing pattern."
+    },
+    {
+     "word": "1A",
+     "guess": "",
+     "right": false,
+     "letters_seen": "_____",
+     "basis": "none",
+     "confidence": 0,
+     "thought": "I can’t recall which spokesperson made that claim."
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5,
+   "safety_nets": []
+  },
+  {
+   "persona": "current_affairs_fan",
+   "moves": [
+    {
+     "word": "4A",
+     "guess": "BRONNY",
+     "right": true,
+     "letters_seen": "______",
+     "basis": "general",
+     "confidence": 96,
+     "thought": "Bronny James was the son who faced LeBron in the NBA’s first father-son matchup."
+    },
+    {
+     "word": "4D",
+     "guess": "BASALT",
+     "right": true,
+     "letters_seen": "B_____",
+     "basis": "headline",
+     "confidence": 88,
+     "thought": "The bridge story says its stones were saved, and basalt fits the six-letter pattern."
+    },
+    {
+     "word": "5D",
+     "guess": "PANT",
+     "right": false,
+     "letters_seen": "____",
+     "basis": "general",
+     "confidence": 58,
+     "thought": "Pant is a former Delhi Capitals batter, and the clue’s top-four reference sounds like a batting-position note."
+    },
+    {
+     "word": "2D",
+     "guess": "NITYA",
+     "right": false,
+     "letters_seen": "___Y_",
+     "basis": "headline",
+     "confidence": 18,
+     "thought": "I only glimpsed the headline, but Nitya seems a plausible five-letter name for the young dancer."
+    },
+    {
+     "word": "7A",
+     "guess": "SATISH",
+     "right": true,
+     "letters_seen": "__T___",
+     "basis": "headline",
+     "confidence": 62,
+     "thought": "Satish Shah seems the likely actor linked to the coffin scene in Jaane Bhi Do Yaaro."
+    },
+    {
+     "word": "6A",
+     "guess": "DADA",
+     "right": true,
+     "letters_seen": "____",
+     "basis": "headline",
+     "confidence": 24,
+     "thought": "Dada is the only four-letter film title I remember from the headlines, though I’m not sure it matches the clue."
+    },
+    {
+     "word": "3D",
+     "guess": "ANAND",
+     "right": true,
+     "letters_seen": "_N__D",
+     "basis": "general",
+     "confidence": 25,
+     "thought": "ANAND fits the crossing pattern, though I’m not sure which director the clue refers to."
+    },
+    {
+     "word": "5D",
+     "guess": "SAHA",
+     "right": false,
+     "letters_seen": "_A__",
+     "basis": "general",
+     "confidence": 48,
+     "thought": "Saha fits the crossing pattern and was a former Delhi Capitals batter."
+    },
+    {
+     "word": "1A",
+     "guess": "",
+     "right": false,
+     "letters_seen": "_____",
+     "basis": "none",
+     "confidence": 0,
+     "thought": "I can’t confidently identify the spokesperson from the clues I have."
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5,
+   "safety_nets": []
+  }
+ ]
+}

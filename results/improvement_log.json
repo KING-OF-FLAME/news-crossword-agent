@@ -1,0 +1,408 @@
+[
+ {
+  "round": 1,
+  "news_date": "2026-12-24",
+  "played_by": "creator v0",
+  "solved": {
+   "sports_fan": 8,
+   "entertainment_fan": 6,
+   "current_affairs_fan": 7
+  },
+  "expected": {
+   "sports_fan": 5.27,
+   "entertainment_fan": 5.47,
+   "current_affairs_fan": 5.45
+  },
+  "distance_from_target": 3,
+  "on_target": 1,
+  "signals": {
+   "sports_fan": "too easy",
+   "entertainment_fan": "on target",
+   "current_affairs_fan": "too easy"
+  },
+  "last_change": null,
+  "step": 1.0,
+  "refused": [
+   "Did not take the rule “When a family relationship could identify multiple people, include another detail that distinguishes the intended person.”: not enough readers needed that"
+  ],
+  "safety_nets": [],
+  "sent_back": [
+   "VILLIERS, “Former South African cricketer who called every Sonny Baker delivery an event”: He said every ball “seems to be an event,” which is less definite than the clue."
+  ],
+  "diagnosis": [
+   "Sports fan solved 8 and current-affairs fan 7, above target; entertainment fan reached 6.",
+   "At 1A, current-affairs fan guessed ARPITA; the family-relationship clue may not distinguish the intended daughter clearly enough.",
+   "At 4D, entertainment fan missed a clue relying on rankings, while the other two solved it; at 8A, the same reader left the answer blank.",
+   "All three solved 6D despite its precise, time-sensitive box-office figure. Their results do not establish that it gave the answer away."
+  ],
+  "changes": [
+   "Belief changed, other topic, in a headline, hard clue: 55% -> 79%",
+   "Belief changed, other topic, article only, hard clue: 37% -> 57%",
+   "Belief changed, own topic, hard clue: 69% -> 88%"
+  ],
+  "beliefs_before": {
+   "own topic, easy clue": 0.85,
+   "own topic, medium clue": 0.8,
+   "own topic, hard clue": 0.69,
+   "own topic, in a headline, easy clue": 0.91,
+   "own topic, in a headline, medium clue": 0.88,
+   "own topic, in a headline, hard clue": 0.8,
+   "other topic, in a headline, easy clue": 0.77,
+   "other topic, in a headline, medium clue": 0.68,
+   "other topic, in a headline, hard clue": 0.55,
+   "other topic, article only, easy clue": 0.63,
+   "other topic, article only, medium clue": 0.5,
+   "other topic, article only, hard clue": 0.37
+  },
+  "beliefs_after": {
+   "own topic, easy clue": 0.94,
+   "own topic, medium clue": 0.92,
+   "own topic, hard clue": 0.88,
+   "own topic, in a headline, easy clue": 0.98,
+   "own topic, in a headline, medium clue": 0.97,
+   "own topic, in a headline, hard clue": 0.95,
+   "other topic, in a headline, easy clue": 0.9,
+   "other topic, in a headline, medium clue": 0.87,
+   "other topic, in a headline, hard clue": 0.79,
+   "other topic, article only, easy clue": 0.77,
+   "other topic, article only, medium clue": 0.69,
+   "other topic, article only, hard clue": 0.57
+  },
+  "rules_now": [],
+  "player_fingerprint": "c8094ee3b425"
+ },
+ {
+  "round": 2,
+  "news_date": "2026-12-25",
+  "played_by": "creator v1",
+  "solved": {
+   "sports_fan": 7,
+   "entertainment_fan": 7,
+   "current_affairs_fan": 7
+  },
+  "expected": {
+   "sports_fan": 6.41,
+   "entertainment_fan": 5.6,
+   "current_affairs_fan": 6.0
+  },
+  "distance_from_target": 3,
+  "on_target": 0,
+  "signals": {
+   "sports_fan": "too easy",
+   "entertainment_fan": "too easy",
+   "current_affairs_fan": "too easy"
+  },
+  "last_change": {
+   "verdict": "better",
+   "gain": 0.1699,
+   "error": 0.0519,
+   "results": 24
+  },
+  "step": 1.0,
+  "refused": [
+   "Did not take the rule “When cluing a song through a film-related incident, include the film title to distinguish it from other songs associated with the same star.”: not enough readers needed that"
+  ],
+  "safety_nets": [],
+  "sent_back": [
+   "SHIVOHAAM, “Actor and trainer who thanked his wife for supporting his bad-guy role”: He thanked his wife for supporting him generally, even when he plays a bad guy, not for supporting the role itself.",
+   "MATSUE, “Japanese locale where bird park penguins marched in mini Santa cloaks”: The story names Matsue Bird Park and places it in Japan, but does not explicitly identify Matsue as the locale.",
+   "MATSUE, “Japanese location where cloaked penguins sported green bows and bells”: The story identifies Matsue Bird Park as the Japanese location, but does not identify Matsue itself as a place. The park name still makes the six-letter answer inferable.",
+   "MATSUE, “Japanese locale where penguins paraded in mini red Santa cloaks”: The park’s name points to MATSUE, but the story names only Matsue Bird Park and does not identify Matsue itself as the locale.",
+   "MATSUE, “Place whose bird park staged a penguin Christmas parade”: The park’s name points to Matsue, but the story does not explicitly identify Matsue as a place or locate the park there.",
+   "ARBAAZ, “Son who said his brother's eventual wedding would be a surprise”: “Eventual” makes the wedding sound certain; Arbaaz said it would be a surprise if Salman decided to marry.",
+   "CUTTACK, “City where Iyer was caught pulling a ball that climbed toward his chest”: The story locates the dismissal in Cuttack but does not identify Cuttack as a city.",
+   "GAVASKAR, “Former India captain who backed Iyer, saying great batters deserve the odd lean innings”: “The odd lean innings” is awkward; “a few lean innings” reads more naturally.",
+   "CUTTACK, “City where Chameera dismissed the captain with a rising delivery”: The story locates the dismissal in Cuttack but does not identify Cuttack as a city.",
+   "MATSUE, “Japanese bird park location where penguins paraded in mini Santa cloaks”: The park’s name points to MATSUE, but the story doesn’t explicitly say the park is in a place called Matsue.",
+   "MATSUE, “Japanese bird park location where penguins wore Santa cloaks”: The park’s name points to Matsue, but the story does not explicitly identify Matsue as its location."
+  ],
+  "diagnosis": [
+   "All three readers solved 7 of 8, one above the target; the sports and current-affairs fans were also above target in the earlier round.",
+   "On 1D, all three missed despite the entertainment fan’s 0.751 expected chance. The clue omits the film title, and the two named guesses suggest other songs came to mind.",
+   "All three solved 4A and 7A on their first guess, including the entertainment fan, whose expected chances were 0.489 and 0.466 respectively.",
+   "On 2D, the entertainment fan tried SMITH before MARSH; the signing detail helped resolve the initial ambiguity."
+  ],
+  "changes": [
+   "Belief changed, other topic, article only, medium clue: 69% -> 81%",
+   "Belief changed, other topic, article only, hard clue: 57% -> 69%",
+   "Belief changed, other topic, article only, easy clue: 77% -> 88%"
+  ],
+  "beliefs_before": {
+   "own topic, easy clue": 0.94,
+   "own topic, medium clue": 0.92,
+   "own topic, hard clue": 0.88,
+   "own topic, in a headline, easy clue": 0.98,
+   "own topic, in a headline, medium clue": 0.97,
+   "own topic, in a headline, hard clue": 0.95,
+   "other topic, in a headline, easy clue": 0.9,
+   "other topic, in a headline, medium clue": 0.87,
+   "other topic, in a headline, hard clue": 0.79,
+   "other topic, article only, easy clue": 0.77,
+   "other topic, article only, medium clue": 0.69,
+   "other topic, article only, hard clue": 0.57
+  },
+  "beliefs_after": {
+   "own topic, easy clue": 0.96,
+   "own topic, medium clue": 0.94,
+   "own topic, hard clue": 0.9,
+   "own topic, in a headline, easy clue": 0.98,
+   "own topic, in a headline, medium clue": 0.98,
+   "own topic, in a headline, hard clue": 0.96,
+   "other topic, in a headline, easy clue": 0.95,
+   "other topic, in a headline, medium clue": 0.92,
+   "other topic, in a headline, hard clue": 0.86,
+   "other topic, article only, easy clue": 0.88,
+   "other topic, article only, medium clue": 0.81,
+   "other topic, article only, hard clue": 0.69
+  },
+  "rules_now": [],
+  "player_fingerprint": "c8094ee3b425"
+ },
+ {
+  "round": 3,
+  "news_date": "2026-12-26",
+  "played_by": "creator v2",
+  "solved": {
+   "sports_fan": 6,
+   "entertainment_fan": 5,
+   "current_affairs_fan": 5
+  },
+  "expected": {
+   "sports_fan": 6.5,
+   "entertainment_fan": 6.1,
+   "current_affairs_fan": 6.12
+  },
+  "distance_from_target": 0,
+  "on_target": 3,
+  "signals": {
+   "sports_fan": "on target",
+   "entertainment_fan": "on target",
+   "current_affairs_fan": "on target"
+  },
+  "last_change": {
+   "verdict": "too close to call",
+   "gain": 0.0068,
+   "error": 0.0271,
+   "results": 24
+  },
+  "step": 1.0,
+  "refused": [
+   "Did not take the rule “When a person’s role and reported action could fit several people, add a distinctive identifier such as an organization, work or full-name component.”: all three readers were on target, so nothing needed fixing"
+  ],
+  "safety_nets": [],
+  "sent_back": [
+   "ANAND, “Director who said the new runtime would enhance the viewing experience”: Anand stated the purpose of shortening the runtime, not that it would necessarily improve the viewing experience.",
+   "RANA, “₹50 lakh signing who gives Chennai a left-handed option up top”: The story attributes the top-order assessment to Aakash Chopra and describes it as an aim of the signing; the clue states it outright."
+  ],
+  "diagnosis": [
+   "All three readers hit the target: the sports fan solved 6, and the entertainment and current-affairs fans solved 5 each.",
+   "At 1A, nobody solved the clue, despite a 0.78 expectation for the current-affairs fan; it offers little identification beyond the quoted statement. At 2D, nobody solved, and two readers tried other names.",
+   "At 5D, only the sports fan solved; the other readers’ guesses suggest the description could fit several players. A more distinctive identifier would help.",
+   "All three solved 3D, 4A, 4D, 6A and 7A. The distinctive 4A clue was especially accessible, while 6A’s exact show counts did not prevent success."
+  ],
+  "changes": [
+   "Belief changed, other topic, article only, hard clue: 69% -> 60%",
+   "Belief changed, own topic, hard clue: 90% -> 87%",
+   "Belief changed, other topic, in a headline, hard clue: 86% -> 83%"
+  ],
+  "beliefs_before": {
+   "own topic, easy clue": 0.96,
+   "own topic, medium clue": 0.94,
+   "own topic, hard clue": 0.9,
+   "own topic, in a headline, easy clue": 0.98,
+   "own topic, in a headline, medium clue": 0.98,
+   "own topic, in a headline, hard clue": 0.96,
+   "other topic, in a headline, easy clue": 0.95,
+   "other topic, in a headline, medium clue": 0.92,
+   "other topic, in a headline, hard clue": 0.86,
+   "other topic, article only, easy clue": 0.88,
+   "other topic, article only, medium clue": 0.81,
+   "other topic, article only, hard clue": 0.69
+  },
+  "beliefs_after": {
+   "own topic, easy clue": 0.97,
+   "own topic, medium clue": 0.94,
+   "own topic, hard clue": 0.87,
+   "own topic, in a headline, easy clue": 0.99,
+   "own topic, in a headline, medium clue": 0.98,
+   "own topic, in a headline, hard clue": 0.95,
+   "other topic, in a headline, easy clue": 0.96,
+   "other topic, in a headline, medium clue": 0.93,
+   "other topic, in a headline, hard clue": 0.83,
+   "other topic, article only, easy clue": 0.91,
+   "other topic, article only, medium clue": 0.81,
+   "other topic, article only, hard clue": 0.6
+  },
+  "rules_now": [],
+  "player_fingerprint": "c8094ee3b425"
+ },
+ {
+  "round": 4,
+  "news_date": "2026-12-27",
+  "played_by": "creator v3",
+  "solved": {
+   "sports_fan": 4,
+   "entertainment_fan": 6,
+   "current_affairs_fan": 5
+  },
+  "expected": {
+   "sports_fan": 5.61,
+   "entertainment_fan": 5.71,
+   "current_affairs_fan": 5.72
+  },
+  "distance_from_target": 1,
+  "on_target": 2,
+  "signals": {
+   "sports_fan": "too hard",
+   "entertainment_fan": "on target",
+   "current_affairs_fan": "on target"
+  },
+  "last_change": {
+   "verdict": "better",
+   "gain": 0.081,
+   "error": 0.0374,
+   "results": 24
+  },
+  "step": 1.0,
+  "refused": [
+   "Did not take the rule “When a clue relies on a fleeting incident, add a durable identifying detail such as the person's role, location or other notable association.”: not enough readers needed that"
+  ],
+  "safety_nets": [],
+  "sent_back": [],
+  "diagnosis": [
+   "The sports fan finished at 4; the entertainment and current-affairs fans reached the target with 6 and 5.",
+   "Everyone missed 1A and 2A, including readers with respective expected chances of 0.641 and 0.678. Both clues rely on narrow details that may be hard to recall.",
+   "On 4D, the sports fan guessed PRASOON; “certification chief” may have suggested another familiar figure. The entertainment fan solved it.",
+   "Everyone solved 1D, 3D, 5A and 6A, consistent with their high expected chances; the results alone do not show that the clues gave answers away."
+  ],
+  "changes": [
+   "Belief changed, other topic, article only, hard clue: 60% -> 55%",
+   "Belief changed, own topic, hard clue: 87% -> 84%",
+   "Belief changed, other topic, in a headline, hard clue: 83% -> 80%",
+   "New rule r4a (sports_fan, should be easier): For clues identifying officials, add a distinguishing jurisdiction, institution or time frame when the role could suggest another well-known person."
+  ],
+  "beliefs_before": {
+   "own topic, easy clue": 0.97,
+   "own topic, medium clue": 0.94,
+   "own topic, hard clue": 0.87,
+   "own topic, in a headline, easy clue": 0.99,
+   "own topic, in a headline, medium clue": 0.98,
+   "own topic, in a headline, hard clue": 0.95,
+   "other topic, in a headline, easy clue": 0.96,
+   "other topic, in a headline, medium clue": 0.93,
+   "other topic, in a headline, hard clue": 0.83,
+   "other topic, article only, easy clue": 0.91,
+   "other topic, article only, medium clue": 0.81,
+   "other topic, article only, hard clue": 0.6
+  },
+  "beliefs_after": {
+   "own topic, easy clue": 0.98,
+   "own topic, medium clue": 0.94,
+   "own topic, hard clue": 0.84,
+   "own topic, in a headline, easy clue": 0.99,
+   "own topic, in a headline, medium clue": 0.98,
+   "own topic, in a headline, hard clue": 0.94,
+   "other topic, in a headline, easy clue": 0.97,
+   "other topic, in a headline, medium clue": 0.93,
+   "other topic, in a headline, hard clue": 0.8,
+   "other topic, article only, easy clue": 0.92,
+   "other topic, article only, medium clue": 0.8,
+   "other topic, article only, hard clue": 0.55
+  },
+  "rules_now": [
+   {
+    "id": "r4a",
+    "rule": "For clues identifying officials, add a distinguishing jurisdiction, institution or time frame when the role could suggest another well-known person.",
+    "who": "sports_fan",
+    "aim": "easier",
+    "tested": 0,
+    "held": 0
+   }
+  ],
+  "player_fingerprint": "c8094ee3b425"
+ },
+ {
+  "round": 5,
+  "news_date": "2026-12-28",
+  "played_by": "creator v4",
+  "solved": {
+   "sports_fan": 6,
+   "entertainment_fan": 6,
+   "current_affairs_fan": 5
+  },
+  "expected": {
+   "sports_fan": 6.13,
+   "entertainment_fan": 5.56,
+   "current_affairs_fan": 5.48
+  },
+  "distance_from_target": 0,
+  "on_target": 3,
+  "signals": {
+   "sports_fan": "on target",
+   "entertainment_fan": "on target",
+   "current_affairs_fan": "on target"
+  },
+  "last_change": {
+   "verdict": "too close to call",
+   "gain": 0.0204,
+   "error": 0.0212,
+   "results": 24
+  },
+  "step": 1.0,
+  "refused": [
+   "Did not take the rule “For nickname answers, include a hint to the nickname’s meaning rather than relying solely on an anecdote or tournament statistics.”: all three readers were on target, so nothing needed fixing"
+  ],
+  "safety_nets": [],
+  "sent_back": [],
+  "diagnosis": [
+   "All three readers reached the target: sports and entertainment solved 6; current affairs solved 5.",
+   "At 4D, everyone drew a blank, including the sports fan, despite a 0.717 expectation. The clue relies on a nickname and a hard-to-recall tournament detail.",
+   "At 3D and 5D, only the relevant specialist solved the clue; the other readers left them blank. No wrong guess points to a competing answer.",
+   "Everyone solved 1A, 2D, 6A, 7A and 7D. The latter four had very high expectations, so their success is unsurprising; 1A also gives the official’s institution and role."
+  ],
+  "changes": [
+   "Belief changed, own topic, medium clue: 94% -> 95%",
+   "Belief changed, own topic, hard clue: 84% -> 85%",
+   "Belief changed, other topic, article only, easy clue: 92% -> 93%"
+  ],
+  "beliefs_before": {
+   "own topic, easy clue": 0.98,
+   "own topic, medium clue": 0.94,
+   "own topic, hard clue": 0.84,
+   "own topic, in a headline, easy clue": 0.99,
+   "own topic, in a headline, medium clue": 0.98,
+   "own topic, in a headline, hard clue": 0.94,
+   "other topic, in a headline, easy clue": 0.97,
+   "other topic, in a headline, medium clue": 0.93,
+   "other topic, in a headline, hard clue": 0.8,
+   "other topic, article only, easy clue": 0.92,
+   "other topic, article only, medium clue": 0.8,
+   "other topic, article only, hard clue": 0.55
+  },
+  "beliefs_after": {
+   "own topic, easy clue": 0.98,
+   "own topic, medium clue": 0.95,
+   "own topic, hard clue": 0.85,
+   "own topic, in a headline, easy clue": 0.99,
+   "own topic, in a headline, medium clue": 0.98,
+   "own topic, in a headline, hard clue": 0.94,
+   "other topic, in a headline, easy clue": 0.97,
+   "other topic, in a headline, medium clue": 0.93,
+   "other topic, in a headline, hard clue": 0.8,
+   "other topic, article only, easy clue": 0.93,
+   "other topic, article only, medium clue": 0.81,
+   "other topic, article only, hard clue": 0.54
+  },
+  "rules_now": [
+   {
+    "id": "r4a",
+    "rule": "For clues identifying officials, add a distinguishing jurisdiction, institution or time frame when the role could suggest another well-known person.",
+    "who": "sports_fan",
+    "aim": "easier",
+    "tested": 1,
+    "held": 0
+   }
+  ],
+  "player_fingerprint": "c8094ee3b425"
+ }
+]

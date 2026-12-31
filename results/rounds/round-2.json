@@ -1,0 +1,714 @@
+{
+ "puzzle": {
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-25",
+  "grid": [
+   "M#####M#K",
+   "AYUTTHAYA",
+   "D#####R#R",
+   "I#####S#A",
+   "R##KISHAN",
+   "A####A###",
+   "P#CHALO##",
+   "A####I###",
+   "N##SAMRAT"
+  ],
+  "words": [
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 1,
+    "answer": "MADIRAPAN",
+    "clue": "Song whose removal sent Salman Khan's film back for recertification",
+    "topic": "entertainment",
+    "source": {
+     "title": "Shah Rukh Khan’s King to be shortened by 15-17 minutes, VFX shots to be improved",
+     "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khan-king-edited-shortened-by-15-17-minutes-vfx-shots-improved-11020493/",
+     "published_date": "2026-12-25"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 7,
+    "answer": "MARSH",
+    "clue": "Australian batter whose record signing cost 13 million AUD",
+    "topic": "sports",
+    "source": {
+     "title": "‘An amazing opportunity commercially’: Marsh on PSL deal and IPL retirement",
+     "url": "https://indianexpress.com/article/sports/cricket/mitchell-marsh-psl-deal-ipl-retirement-amazing-money-11020514/",
+     "published_date": "2026-12-25"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 1,
+    "col": 9,
+    "answer": "KARAN",
+    "clue": "Director whose Instagram note Naseeruddin Shah called \"garbled semantics\"",
+    "topic": "entertainment",
+    "source": {
+     "title": "Naseeruddin Shah hits back at Karan Johar: ‘Should I react to a wag’s garbled semantics?’",
+     "url": "https://indianexpress.com/article/entertainment/bollywood/naseeruddin-shah-hits-back-at-karan-johar-over-dhurandhar-row-11020994/",
+     "published_date": "2026-12-25"
+    }
+   },
+   {
+    "id": "4A",
+    "direction": "across",
+    "row": 2,
+    "col": 1,
+    "answer": "AYUTTHAYA",
+    "clue": "Old capital where five elephants handed out presents on Christmas Eve",
+    "topic": "other",
+    "source": {
+     "title": "Drone shows, Santa penguins and carols: Viral videos capture Christmas 2026 around the world",
+     "url": "https://indianexpress.com/article/trending/trending-globally/drone-shows-santa-penguins-and-carols-viral-videos-capture-christmas-2026-around-the-world-11020611/",
+     "published_date": "2026-12-25"
+    }
+   },
+   {
+    "id": "5A",
+    "direction": "across",
+    "row": 5,
+    "col": 4,
+    "answer": "KISHAN",
+    "clue": "Deputy back in India's ODI plans as a possible No. 4",
+    "topic": "sports",
+    "source": {
+     "title": "‘It has been a turbulent year’: Aakash Chopra on Shreyas Iyer",
+     "url": "https://indianexpress.com/article/sports/cricket/aakash-chopra-shreyas-iyer-turbulent-2026-zimbabwe-odi-captaincy-11020698/",
+     "published_date": "2026-12-25"
+    }
+   },
+   {
+    "id": "6D",
+    "direction": "down",
+    "row": 5,
+    "col": 6,
+    "answer": "SALIM",
+    "clue": "Screenwriter who told Arbaaz to move out after marrying Malaika",
+    "topic": "entertainment",
+    "source": {
+     "title": "Salim Khan asked son Arbaaz to move out after marriage with Malaika: ‘Didn’t have much money’",
+     "url": "https://indianexpress.com/article/entertainment/bollywood/salim-khan-asked-son-arbaaz-khan-move-out-marriage-with-malaika-arora-11020830/",
+     "published_date": "2026-12-25"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 7,
+    "col": 3,
+    "answer": "CHALO",
+    "clue": "Cityflo's fellow operator of discontinued inter-airport shuttles serving Navi Mumbai",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Navi Mumbai airport logs 4.7 million flyers in year one; last-mile connectivity remains a challenge",
+     "url": "https://indianexpress.com/article/cities/mumbai/navi-mumbai-international-airport-year-one-connectivity-14-routes-11020412/",
+     "published_date": "2026-12-25"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 9,
+    "col": 4,
+    "answer": "SAMRAT",
+    "clue": "Jantar Mantar's largest instrument, a sundial about 70 feet tall",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Jantar Mantar restoration drags on for 16 years, Centre sets fresh deadlines",
+     "url": "https://indianexpress.com/article/cities/delhi/jantar-mantar-restoration-delhi-high-court-revised-deadlines-asi-marble-row-11020614/",
+     "published_date": "2026-12-25"
+    }
+   }
+  ],
+  "plays": [
+   {
+    "persona": "sports_fan",
+    "attempts": [
+     {
+      "word": "2D",
+      "guess": "MARSH"
+     },
+     {
+      "word": "3D",
+      "guess": "KARAN"
+     },
+     {
+      "word": "8A",
+      "guess": "SAMRAT"
+     },
+     {
+      "word": "6D",
+      "guess": "SALIM"
+     },
+     {
+      "word": "5A",
+      "guess": "KISHAN"
+     },
+     {
+      "word": "7A",
+      "guess": "CHALO"
+     },
+     {
+      "word": "4A",
+      "guess": "AYUTTHAYA"
+     },
+     {
+      "word": "1D",
+      "guess": "MASHALLAH"
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7
+   },
+   {
+    "persona": "entertainment_fan",
+    "attempts": [
+     {
+      "word": "3D",
+      "guess": "KARAN"
+     },
+     {
+      "word": "6D",
+      "guess": "SALIM"
+     },
+     {
+      "word": "8A",
+      "guess": "SAMRAT"
+     },
+     {
+      "word": "5A",
+      "guess": "KISHAN"
+     },
+     {
+      "word": "2D",
+      "guess": "SMITH"
+     },
+     {
+      "word": "7A",
+      "guess": "CHALO"
+     },
+     {
+      "word": "1D",
+      "guess": ""
+     },
+     {
+      "word": "4A",
+      "guess": "AYUTTHAYA"
+     },
+     {
+      "word": "2D",
+      "guess": "MARSH"
+     },
+     {
+      "word": "1D",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7
+   },
+   {
+    "persona": "current_affairs_fan",
+    "attempts": [
+     {
+      "word": "8A",
+      "guess": "SAMRAT"
+     },
+     {
+      "word": "6D",
+      "guess": "SALIM"
+     },
+     {
+      "word": "3D",
+      "guess": "KARAN"
+     },
+     {
+      "word": "4A",
+      "guess": "AYUTTHAYA"
+     },
+     {
+      "word": "2D",
+      "guess": "MARSH"
+     },
+     {
+      "word": "5A",
+      "guess": "KISHAN"
+     },
+     {
+      "word": "7A",
+      "guess": "CHALO"
+     },
+     {
+      "word": "1D",
+      "guess": "AATEJAATE"
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7
+   }
+  ]
+ },
+ "why": {
+  "candidates": {
+   "offered": 37,
+   "kept": 34,
+   "dropped": {
+    "same answer twice": 3
+   },
+   "guessable": 35
+  },
+  "rejected": [
+   {
+    "answer": "SHIVOHAAM",
+    "level": "hard",
+    "clue": "Actor and trainer who thanked his wife for supporting his bad-guy role",
+    "why": "He thanked his wife for supporting him generally, even when he plays a bad guy, not for supporting the role itself."
+   },
+   {
+    "answer": "MATSUE",
+    "level": "hard",
+    "clue": "Japanese locale where bird park penguins marched in mini Santa cloaks",
+    "why": "The story names Matsue Bird Park and places it in Japan, but does not explicitly identify Matsue as the locale."
+   },
+   {
+    "answer": "MATSUE",
+    "level": "hard",
+    "clue": "Japanese location where cloaked penguins sported green bows and bells",
+    "why": "The story identifies Matsue Bird Park as the Japanese location, but does not identify Matsue itself as a place. The park name still makes the six-letter answer inferable."
+   },
+   {
+    "answer": "MATSUE",
+    "level": "medium",
+    "clue": "Japanese locale where penguins paraded in mini red Santa cloaks",
+    "why": "The park’s name points to MATSUE, but the story names only Matsue Bird Park and does not identify Matsue itself as the locale."
+   },
+   {
+    "answer": "MATSUE",
+    "level": "medium",
+    "clue": "Place whose bird park staged a penguin Christmas parade",
+    "why": "The park’s name points to Matsue, but the story does not explicitly identify Matsue as a place or locate the park there."
+   },
+   {
+    "answer": "ARBAAZ",
+    "level": "hard",
+    "clue": "Son who said his brother's eventual wedding would be a surprise",
+    "why": "“Eventual” makes the wedding sound certain; Arbaaz said it would be a surprise if Salman decided to marry."
+   },
+   {
+    "answer": "CUTTACK",
+    "level": "hard",
+    "clue": "City where Iyer was caught pulling a ball that climbed toward his chest",
+    "why": "The story locates the dismissal in Cuttack but does not identify Cuttack as a city."
+   },
+   {
+    "answer": "GAVASKAR",
+    "level": "easy",
+    "clue": "Former India captain who backed Iyer, saying great batters deserve the odd lean innings",
+    "why": "“The odd lean innings” is awkward; “a few lean innings” reads more naturally."
+   },
+   {
+    "answer": "CUTTACK",
+    "level": "hard",
+    "clue": "City where Chameera dismissed the captain with a rising delivery",
+    "why": "The story locates the dismissal in Cuttack but does not identify Cuttack as a city."
+   },
+   {
+    "answer": "MATSUE",
+    "level": "easy",
+    "clue": "Japanese bird park location where penguins paraded in mini Santa cloaks",
+    "why": "The park’s name points to MATSUE, but the story doesn’t explicitly say the park is in a place called Matsue."
+   },
+   {
+    "answer": "MATSUE",
+    "level": "easy",
+    "clue": "Japanese bird park location where penguins wore Santa cloaks",
+    "why": "The park’s name points to Matsue, but the story does not explicitly identify Matsue as its location."
+   }
+  ],
+  "creator_version": 1,
+  "safety_nets": [],
+  "words": {
+   "1D": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 0,
+    "crossings": 1,
+    "draft": "Song whose removal sent Salman Khan's film back for recertification",
+    "evidence": "The source told SCREEN, \"Maatrubhumi also had to get recertified after the Madirapan song was removed.",
+    "expected": {
+     "sports_fan": 0.531,
+     "entertainment_fan": 0.751,
+     "current_affairs_fan": 0.39
+    }
+   },
+   "2D": {
+    "level": "medium",
+    "in_headline": true,
+    "fame": 1,
+    "crossings": 2,
+    "draft": "Batter whose Hyderabad Kingsmen deal was worth 13 million AUD",
+    "evidence": "A day after he led Perth Scorchers in a landmark Big Bash League (BBL) opener in Chennai earlier this month, Mitchell Marsh had opted out of his existing IPL contract with the Lucknow Super Giants.",
+    "expected": {
+     "sports_fan": 0.979,
+     "entertainment_fan": 0.834,
+     "current_affairs_fan": 0.87
+    }
+   },
+   "3D": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 2,
+    "crossings": 2,
+    "draft": "Filmmaker whose cryptic note drew a response from Naseeruddin Shah",
+    "evidence": "At the same time, Karan Johar shared a cryptic note on his Instagram Stories that read, “Seniority deserves respect but respect also deserves seniority.”",
+    "expected": {
+     "sports_fan": 0.953,
+     "entertainment_fan": 0.977,
+     "current_affairs_fan": 0.933
+    }
+   },
+   "4A": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 1,
+    "crossings": 3,
+    "draft": "Thai place where students received presents from elephants",
+    "evidence": "In Thailand, five Thai elephants took the place of reindeers as they distributed Christmas gifts to students in Thailand's old capital of Ayutthaya",
+    "expected": {
+     "sports_fan": 0.676,
+     "entertainment_fan": 0.489,
+     "current_affairs_fan": 0.548
+    }
+   },
+   "5A": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 1,
+    "crossings": 3,
+    "draft": "Vice-captain whose appointment suggests a place in the leadership group",
+    "evidence": "Ishan Kishan was understood to be in the running for the captaincy even before the squad was announced.",
+    "expected": {
+     "sports_fan": 0.924,
+     "entertainment_fan": 0.519,
+     "current_affairs_fan": 0.578
+    }
+   },
+   "6D": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 1,
+    "crossings": 3,
+    "draft": "Screenwriter who asked son Arbaaz to move out after marriage",
+    "evidence": "Salim told Arbaaz that it would be fine if he got an apartment on rent in the same building, or in the same neighbourhood, but he should move out, and Arbaaz agreed.",
+    "expected": {
+     "sports_fan": 0.941,
+     "entertainment_fan": 0.971,
+     "current_affairs_fan": 0.915
+    }
+   },
+   "7A": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 1,
+    "crossings": 1,
+    "draft": "Transport operator named before Cityflo among discontinued shuttle providers",
+    "evidence": "Inter-airport shuttle services operated by Chalo and Cityflo have also been discontinued over viability concerns.",
+    "expected": {
+     "sports_fan": 0.655,
+     "entertainment_fan": 0.466,
+     "current_affairs_fan": 0.865
+    }
+   },
+   "8A": {
+    "level": "easy",
+    "in_headline": false,
+    "fame": 0,
+    "crossings": 1,
+    "draft": "Yantra that is the largest instrument at Jantar Mantar",
+    "evidence": "Among the challenges facing the ASI is the restoration of the Samrat Yantra, an equinoctial sundial and the largest instrument in Jantar Mantar complex, measuring about 70 feet in height and 114 feet in length.",
+    "expected": {
+     "sports_fan": 0.75,
+     "entertainment_fan": 0.596,
+     "current_affairs_fan": 0.902
+    }
+   }
+  },
+  "expected_solved": {
+   "sports_fan": 6.41,
+   "entertainment_fan": 5.6,
+   "current_affairs_fan": 6.0
+  },
+  "chance_on_target": {
+   "sports_fan": 0.47,
+   "entertainment_fan": 0.6,
+   "current_affairs_fan": 0.58
+  }
+ },
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "moves": [
+    {
+     "word": "2D",
+     "guess": "MARSH",
+     "right": true,
+     "letters_seen": "_____",
+     "basis": "memory",
+     "confidence": 100,
+     "thought": "Marsh is the Australian batter whose PSL deal was reported at 13 million Australian dollars."
+    },
+    {
+     "word": "3D",
+     "guess": "KARAN",
+     "right": true,
+     "letters_seen": "_____",
+     "basis": "headline",
+     "confidence": 95,
+     "thought": "That headline about Naseeruddin Shah directly points to Karan Johar."
+    },
+    {
+     "word": "8A",
+     "guess": "SAMRAT",
+     "right": true,
+     "letters_seen": "______",
+     "basis": "general",
+     "confidence": 92,
+     "thought": "The Samrat Yantra is Jantar Mantar’s giant sundial."
+    },
+    {
+     "word": "6D",
+     "guess": "SALIM",
+     "right": true,
+     "letters_seen": "____M",
+     "basis": "headline",
+     "confidence": 91,
+     "thought": "The headline says Salim Khan asked Arbaaz to move out after marrying Malaika."
+    },
+    {
+     "word": "5A",
+     "guess": "KISHAN",
+     "right": true,
+     "letters_seen": "__SH_N",
+     "basis": "memory",
+     "confidence": 88,
+     "thought": "Ishan Kishan fits the pattern and the clue about a deputy returning to ODI plans."
+    },
+    {
+     "word": "7A",
+     "guess": "CHALO",
+     "right": true,
+     "letters_seen": "___L_",
+     "basis": "general",
+     "confidence": 45,
+     "thought": "Chalo could be Cityflo’s fellow shuttle operator, and it fits the crossing pattern."
+    },
+    {
+     "word": "4A",
+     "guess": "AYUTTHAYA",
+     "right": true,
+     "letters_seen": "______A_A",
+     "basis": "general",
+     "confidence": 88,
+     "thought": "Ayutthaya was an old capital, and it fits the crossing letters."
+    },
+    {
+     "word": "1D",
+     "guess": "MASHALLAH",
+     "right": false,
+     "letters_seen": "_A_______",
+     "basis": "general",
+     "confidence": 65,
+     "thought": "Mashallah is a Salman Khan film song that fits the nine-letter pattern."
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7,
+   "safety_nets": []
+  },
+  {
+   "persona": "entertainment_fan",
+   "moves": [
+    {
+     "word": "3D",
+     "guess": "KARAN",
+     "right": true,
+     "letters_seen": "_____",
+     "basis": "memory",
+     "confidence": 99,
+     "thought": "That was Karan Johar’s Instagram note Naseeruddin Shah called garbled semantics."
+    },
+    {
+     "word": "6D",
+     "guess": "SALIM",
+     "right": true,
+     "letters_seen": "_____",
+     "basis": "memory",
+     "confidence": 99,
+     "thought": "Salim Khan advised Arbaaz to set up a separate home after marriage."
+    },
+    {
+     "word": "8A",
+     "guess": "SAMRAT",
+     "right": true,
+     "letters_seen": "__M___",
+     "basis": "general",
+     "confidence": 94,
+     "thought": "The giant sundial at Jantar Mantar is the Samrat Yantra."
+    },
+    {
+     "word": "5A",
+     "guess": "KISHAN",
+     "right": true,
+     "letters_seen": "__S__N",
+     "basis": "headline",
+     "confidence": 94,
+     "thought": "Ishan Kishan fits the crossing pattern and the clue about a possible No. 4."
+    },
+    {
+     "word": "2D",
+     "guess": "SMITH",
+     "right": false,
+     "letters_seen": "____H",
+     "basis": "general",
+     "confidence": 55,
+     "thought": "Steve Smith fits the five-letter pattern and is the Australian batter that comes to mind."
+    },
+    {
+     "word": "7A",
+     "guess": "CHALO",
+     "right": true,
+     "letters_seen": "___L_",
+     "basis": "general",
+     "confidence": 26,
+     "thought": "Chalo seems like a plausible shuttle operator, though I’m not sure it fits the crossing letters."
+    },
+    {
+     "word": "1D",
+     "guess": "",
+     "right": false,
+     "letters_seen": "_________",
+     "basis": "none",
+     "confidence": 0,
+     "thought": "I can’t recall which song was removed."
+    },
+    {
+     "word": "4A",
+     "guess": "AYUTTHAYA",
+     "right": true,
+     "letters_seen": "________A",
+     "basis": "general",
+     "confidence": 86,
+     "thought": "Ayutthaya was an old capital, and the nine letters fit the clue."
+    },
+    {
+     "word": "2D",
+     "guess": "MARSH",
+     "right": true,
+     "letters_seen": "_A__H",
+     "basis": "general",
+     "confidence": 42,
+     "thought": "Marsh fits the crossing letters and is an Australian batter."
+    },
+    {
+     "word": "1D",
+     "guess": "",
+     "right": false,
+     "letters_seen": "_A_______",
+     "basis": "none",
+     "confidence": 0,
+     "thought": "I can’t confidently identify the song from the clue and crossings."
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7,
+   "safety_nets": []
+  },
+  {
+   "persona": "current_affairs_fan",
+   "moves": [
+    {
+     "word": "8A",
+     "guess": "SAMRAT",
+     "right": true,
+     "letters_seen": "______",
+     "basis": "general",
+     "confidence": 98,
+     "thought": "The giant sundial at Jantar Mantar is the Samrat Yantra."
+    },
+    {
+     "word": "6D",
+     "guess": "SALIM",
+     "right": true,
+     "letters_seen": "____M",
+     "basis": "headline",
+     "confidence": 99,
+     "thought": "The headline says Salim Khan asked Arbaaz to move out after marrying Malaika."
+    },
+    {
+     "word": "3D",
+     "guess": "KARAN",
+     "right": true,
+     "letters_seen": "_____",
+     "basis": "headline",
+     "confidence": 82,
+     "thought": "Karan Johar is the director Naseeruddin Shah was responding to."
+    },
+    {
+     "word": "4A",
+     "guess": "AYUTTHAYA",
+     "right": true,
+     "letters_seen": "________A",
+     "basis": "general",
+     "confidence": 94,
+     "thought": "Ayutthaya was Thailand’s old capital, and the nine letters fit."
+    },
+    {
+     "word": "2D",
+     "guess": "MARSH",
+     "right": true,
+     "letters_seen": "_A___",
+     "basis": "general",
+     "confidence": 74,
+     "thought": "Marsh seems to fit the Australian batter clue and the crossing letters."
+    },
+    {
+     "word": "5A",
+     "guess": "KISHAN",
+     "right": true,
+     "letters_seen": "__SH_N",
+     "basis": "general",
+     "confidence": 75,
+     "thought": "Kishan fits the crossings and seems plausible as the returning option at No. 4."
+    },
+    {
+     "word": "7A",
+     "guess": "CHALO",
+     "right": true,
+     "letters_seen": "___L_",
+     "basis": "general",
+     "confidence": 55,
+     "thought": "Chalo seems like a likely operator alongside Cityflo, and it fits the crossing letters."
+    },
+    {
+     "word": "1D",
+     "guess": "AATEJAATE",
+     "right": false,
+     "letters_seen": "_A_______",
+     "basis": "general",
+     "confidence": 18,
+     "thought": "Aate Jaate is a nine-letter song title, though I’m not sure it fits the clue."
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7,
+   "safety_nets": []
+  }
+ ]
+}

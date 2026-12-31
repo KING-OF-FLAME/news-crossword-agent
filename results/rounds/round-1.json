@@ -1,0 +1,628 @@
+{
+ "puzzle": {
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-24",
+  "grid": [
+   "###ALVIRA",
+   "########K",
+   "#FARAH##H",
+   "####N#P#I",
+   "####M#U#L",
+   "##K#O#N#E",
+   "#VILLIERS",
+   "##N#####H",
+   "##GOLDY##"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 4,
+    "answer": "ALVIRA",
+    "clue": "Daughter whose marriage prompted a cousin's question about five crore people",
+    "topic": "entertainment",
+    "source": {
+     "title": "‘Couldn’t find 1 Muslim in 5 crore people’: How Salim Khan supported kids’ interfaith weddings",
+     "url": "https://indianexpress.com/article/entertainment/bollywood/salim-khan-salman-arbaaz-interfaith-wedding-one-muslim-in-5-crore-population-11019365/",
+     "published_date": "2026-12-24"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 9,
+    "answer": "AKHILESH",
+    "clue": "SP chief whose warning against \"gaddar\" drew Rahul Gandhi's \"I really don't care\"",
+    "topic": "current_affairs",
+    "source": {
+     "title": "‘Don’t care, will use ‘gaddar’ again: Rahul Gandhi on Akhilesh Yadav’s caution",
+     "url": "https://indianexpress.com/article/political-pulse/rahul-gandhi-gaddar-remark-akhilesh-yadav-delimitation-vote-chori-claims-11019279/",
+     "published_date": "2026-12-24"
+    }
+   },
+   {
+    "id": "3A",
+    "direction": "across",
+    "row": 3,
+    "col": 2,
+    "answer": "FARAH",
+    "clue": "Filmmaker whose equal treatment of star and spotboy earned Shah Rukh's backhanded compliment",
+    "topic": "entertainment",
+    "source": {
+     "title": "Shah Rukh Khan told Farah she ‘talks badly’ to everyone, from Amitabh Bachchan to spotboy",
+     "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khan-said-farah-talks-badly-to-amitabh-bachchan-dilip-spotboy-11018994/",
+     "published_date": "2026-12-24"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 3,
+    "col": 5,
+    "answer": "ANMOL",
+    "clue": "World No 35 who beat the World No 12 at the Hylo Open",
+    "topic": "sports",
+    "source": {
+     "title": "Dhruv Negi, a retriever with a smash, wins badminton Nationals title",
+     "url": "https://indianexpress.com/article/sports/badminton/dhruv-negi-retriever-smash-wins-badminton-nationals-title-11020151/",
+     "published_date": "2026-12-24"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 4,
+    "col": 7,
+    "answer": "PUNE",
+    "clue": "City restricting vehicles at five Camp locations for Christmas celebrations",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Christmas celebrations: Traffic restrictions in Pune Camp on Thursday and Friday",
+     "url": "https://indianexpress.com/article/cities/pune/pune-traffic-police-christmas-celebrations-11019056/",
+     "published_date": "2026-12-24"
+    }
+   },
+   {
+    "id": "6D",
+    "direction": "down",
+    "row": 6,
+    "col": 3,
+    "answer": "KING",
+    "clue": "Action thriller that earned Rs 23.15 crore net by 4 pm",
+    "topic": "entertainment",
+    "source": {
+     "title": "King box office collection day 1: Shah Rukh film earns Rs 27 cr, Christmas advance bookings cross Rs 20 cr",
+     "url": "https://indianexpress.com/article/entertainment/bollywood/king-box-office-collection-day-1-shah-rukh-film-earns-rs-27-cr-christmas-advance-bookings-cross-rs-20-cr-11019548/",
+     "published_date": "2026-12-24"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 7,
+    "col": 2,
+    "answer": "VILLIERS",
+    "clue": "Former South African cricketer who praised Sonny Baker's aura",
+    "topic": "sports",
+    "source": {
+     "title": "‘There is a presence and aura with him’: AB de Villiers on Sonny Baker",
+     "url": "https://indianexpress.com/article/sports/cricket/sonny-baker-delhi-capitals-24-crore-ab-de-villiers-ipl-auction-11019510/",
+     "published_date": "2026-12-24"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 9,
+    "col": 3,
+    "answer": "GOLDY",
+    "clue": "Former Dhuri representative who had no political family background",
+    "topic": "current_affairs",
+    "source": {
+     "title": "It produced many a stalwarts, now student politics in Punjab relegated to the fringes",
+     "url": "https://indianexpress.com/article/cities/chandigarh/punjab-assembly-polls-student-politics-11019099/",
+     "published_date": "2026-12-24"
+    }
+   }
+  ],
+  "plays": [
+   {
+    "persona": "sports_fan",
+    "attempts": [
+     {
+      "word": "1A",
+      "guess": "ALVIRA"
+     },
+     {
+      "word": "2D",
+      "guess": "AKHILESH"
+     },
+     {
+      "word": "3A",
+      "guess": "FARAH"
+     },
+     {
+      "word": "5D",
+      "guess": "PUNE"
+     },
+     {
+      "word": "7A",
+      "guess": "VILLIERS"
+     },
+     {
+      "word": "4D",
+      "guess": "ANMOL"
+     },
+     {
+      "word": "6D",
+      "guess": "KING"
+     },
+     {
+      "word": "8A",
+      "guess": "GOLDY"
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 8
+   },
+   {
+    "persona": "entertainment_fan",
+    "attempts": [
+     {
+      "word": "3A",
+      "guess": "FARAH"
+     },
+     {
+      "word": "6D",
+      "guess": "KING"
+     },
+     {
+      "word": "1A",
+      "guess": "ALVIRA"
+     },
+     {
+      "word": "2D",
+      "guess": "AKHILESH"
+     },
+     {
+      "word": "7A",
+      "guess": "VILLIERS"
+     },
+     {
+      "word": "5D",
+      "guess": "PUNE"
+     },
+     {
+      "word": "4D",
+      "guess": "ALEXL"
+     },
+     {
+      "word": "8A",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 6
+   },
+   {
+    "persona": "current_affairs_fan",
+    "attempts": [
+     {
+      "word": "2D",
+      "guess": "AKHILESH"
+     },
+     {
+      "word": "3A",
+      "guess": "FARAH"
+     },
+     {
+      "word": "1A",
+      "guess": "ARPITA"
+     },
+     {
+      "word": "5D",
+      "guess": "PUNE"
+     },
+     {
+      "word": "7A",
+      "guess": "VILLIERS"
+     },
+     {
+      "word": "4D",
+      "guess": "ANMOL"
+     },
+     {
+      "word": "8A",
+      "guess": "GOLDY"
+     },
+     {
+      "word": "6D",
+      "guess": "KING"
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7
+   }
+  ]
+ },
+ "why": {
+  "candidates": {
+   "offered": 44,
+   "kept": 43,
+   "dropped": {
+    "not one word of 3 to 9 letters": 1
+   },
+   "guessable": 38
+  },
+  "rejected": [
+   {
+    "answer": "VILLIERS",
+    "level": "easy",
+    "clue": "Former South African cricketer who called every Sonny Baker delivery an event",
+    "why": "He said every ball “seems to be an event,” which is less definite than the clue."
+   }
+  ],
+  "creator_version": 0,
+  "safety_nets": [],
+  "words": {
+   "1A": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 1,
+    "crossings": 1,
+    "draft": "Daughter whose marriage prompted a cousin's question about five crore people",
+    "evidence": "He recalled that his sister Alvira was the first one to get married in their family and she chose actor Atul Agnihotri as her partner.",
+    "expected": {
+     "sports_fan": 0.356,
+     "entertainment_fan": 0.667,
+     "current_affairs_fan": 0.346
+    }
+   },
+   "2D": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 2,
+    "crossings": 2,
+    "draft": "SP chief who cautioned Rahul Gandhi against calling partners \"gaddar\"",
+    "evidence": "Cautioned by SP chief Akhilesh Yadav, a key ally in UP and Parliament, not to use the word “gaddar” (traitor) for partners who voted in favour of the delimitation Bills, Congress leader Rahul Gandhi, Leader of Opposition in Lok Sabha, stood his ground Thursday, repeating the “gaddar” word and saying “I really don’t care”, and “people in the middle will have to leave”.",
+    "expected": {
+     "sports_fan": 0.796,
+     "entertainment_fan": 0.796,
+     "current_affairs_fan": 0.928
+    }
+   },
+   "3A": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 2,
+    "crossings": 1,
+    "draft": "Filmmaker who recalled Shah Rukh's remark about how she treats everyone",
+    "evidence": "Farah Khan has addressed the allegations that she talks to her cook Dilip in a \"classist and elitist way\" in her YouTube cooking vlogs.",
+    "expected": {
+     "sports_fan": 0.793,
+     "entertainment_fan": 0.917,
+     "current_affairs_fan": 0.806
+    }
+   },
+   "4D": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 0,
+    "crossings": 2,
+    "draft": "Player who teamed up with Unnati Hooda for Haryana's women's title",
+    "evidence": "Anmol, the World No 35, got the better of Ashmita, an attacking leftie, to bag her second National title before turning 20.",
+    "expected": {
+     "sports_fan": 0.627,
+     "entertainment_fan": 0.312,
+     "current_affairs_fan": 0.299
+    }
+   },
+   "5D": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 2,
+    "crossings": 1,
+    "draft": "City restricting traffic in Camp for Christmas celebrations",
+    "evidence": "Pune city traffic police have announced traffic restrictions and diversions in the Camp area on Thursday and Friday in view of the Christmas celebrations, which are expected to draw large crowds to the area.",
+    "expected": {
+     "sports_fan": 0.796,
+     "entertainment_fan": 0.796,
+     "current_affairs_fan": 0.928
+    }
+   },
+   "6D": {
+    "level": "medium",
+    "in_headline": true,
+    "fame": 1,
+    "crossings": 2,
+    "draft": "Action thriller that earned Rs 23.15 crore net by 4 pm",
+    "evidence": "According to industry tracker Sacnilk, King earned Rs 23.15 crore net (Rs 27.32 crore gross) in India across 11,017 shows as of 4 pm on Thursday.",
+    "expected": {
+     "sports_fan": 0.69,
+     "entertainment_fan": 0.879,
+     "current_affairs_fan": 0.703
+    }
+   },
+   "7A": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 2,
+    "crossings": 4,
+    "draft": "Former South African cricketer who praised Sonny Baker's aura",
+    "evidence": "Former South African cricketer AB de Villiers acknowledged that although Baker's experience is still limited, he has an aura about him.",
+    "expected": {
+     "sports_fan": 0.924,
+     "entertainment_fan": 0.809,
+     "current_affairs_fan": 0.822
+    }
+   },
+   "8A": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 0,
+    "crossings": 1,
+    "draft": "Former Dhuri representative who had no political family background",
+    "evidence": "Dalvir Singh Khangura (Goldy), a former Dhuri MLA, was elected president of the Panjab University Campus Students’ Council in 2006.",
+    "expected": {
+     "sports_fan": 0.291,
+     "entertainment_fan": 0.291,
+     "current_affairs_fan": 0.615
+    }
+   }
+  },
+  "expected_solved": {
+   "sports_fan": 5.27,
+   "entertainment_fan": 5.47,
+   "current_affairs_fan": 5.45
+  },
+  "chance_on_target": {
+   "sports_fan": 0.6,
+   "entertainment_fan": 0.63,
+   "current_affairs_fan": 0.63
+  }
+ },
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "moves": [
+    {
+     "word": "1A",
+     "guess": "ALVIRA",
+     "right": true,
+     "letters_seen": "______",
+     "basis": "headline",
+     "confidence": 78,
+     "thought": "The story about Salim Khan supporting his children’s interfaith weddings points to Alvira."
+    },
+    {
+     "word": "2D",
+     "guess": "AKHILESH",
+     "right": true,
+     "letters_seen": "A_______",
+     "basis": "headline",
+     "confidence": 99,
+     "thought": "Akhilesh Yadav is the SP chief mentioned in the headline, and his name fits eight letters."
+    },
+    {
+     "word": "3A",
+     "guess": "FARAH",
+     "right": true,
+     "letters_seen": "_____",
+     "basis": "headline",
+     "confidence": 98,
+     "thought": "Shah Rukh’s comment about the spotboy points to filmmaker Farah Khan."
+    },
+    {
+     "word": "5D",
+     "guess": "PUNE",
+     "right": true,
+     "letters_seen": "____",
+     "basis": "headline",
+     "confidence": 99,
+     "thought": "The Christmas traffic headline says the restrictions are in Pune Camp."
+    },
+    {
+     "word": "7A",
+     "guess": "VILLIERS",
+     "right": true,
+     "letters_seen": "_____E_S",
+     "basis": "headline",
+     "confidence": 98,
+     "thought": "De Villiers was the one praising Sonny Baker’s presence and aura."
+    },
+    {
+     "word": "4D",
+     "guess": "ANMOL",
+     "right": true,
+     "letters_seen": "A___L",
+     "basis": "general",
+     "confidence": 78,
+     "thought": "Anmol Kharb sounds like the badminton player who could fit this upset clue."
+    },
+    {
+     "word": "6D",
+     "guess": "KING",
+     "right": true,
+     "letters_seen": "_I__",
+     "basis": "headline",
+     "confidence": 18,
+     "thought": "King is the only film title I noticed, though I can’t connect it confidently to the box-office clue."
+    },
+    {
+     "word": "8A",
+     "guess": "GOLDY",
+     "right": true,
+     "letters_seen": "G____",
+     "basis": "general",
+     "confidence": 35,
+     "thought": "Dalvir Singh Goldy was a former Dhuri representative, and his surname fits the five-letter pattern."
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8,
+   "safety_nets": []
+  },
+  {
+   "persona": "entertainment_fan",
+   "moves": [
+    {
+     "word": "3A",
+     "guess": "FARAH",
+     "right": true,
+     "letters_seen": "_____",
+     "basis": "memory",
+     "confidence": 99,
+     "thought": "Farah was the filmmaker Shah Rukh joked talks badly to everyone."
+    },
+    {
+     "word": "6D",
+     "guess": "KING",
+     "right": true,
+     "letters_seen": "____",
+     "basis": "memory",
+     "confidence": 100,
+     "thought": "That’s the film from the box-office story I read."
+    },
+    {
+     "word": "1A",
+     "guess": "ALVIRA",
+     "right": true,
+     "letters_seen": "______",
+     "basis": "memory",
+     "confidence": 99,
+     "thought": "Alvira was Salim Khan’s daughter whose marriage to Atul Agnihotri came up in the story."
+    },
+    {
+     "word": "2D",
+     "guess": "AKHILESH",
+     "right": true,
+     "letters_seen": "A_______",
+     "basis": "headline",
+     "confidence": 99,
+     "thought": "The headline says Rahul Gandhi responded to Akhilesh Yadav’s warning about “gaddar.”"
+    },
+    {
+     "word": "7A",
+     "guess": "VILLIERS",
+     "right": true,
+     "letters_seen": "_I_____S",
+     "basis": "headline",
+     "confidence": 98,
+     "thought": "The headline names AB de Villiers, and VILLIERS fits the eight-letter pattern."
+    },
+    {
+     "word": "5D",
+     "guess": "PUNE",
+     "right": true,
+     "letters_seen": "___E",
+     "basis": "headline",
+     "confidence": 99,
+     "thought": "The headline says Christmas traffic restrictions are in Pune Camp."
+    },
+    {
+     "word": "4D",
+     "guess": "ALEXL",
+     "right": false,
+     "letters_seen": "A___L",
+     "basis": "letters",
+     "confidence": 10,
+     "thought": "The crossing pattern points to ALEXL, though that doesn’t look like a valid name."
+    },
+    {
+     "word": "8A",
+     "guess": "",
+     "right": false,
+     "letters_seen": "G____",
+     "basis": "none",
+     "confidence": 0,
+     "thought": "I can’t confidently identify the former Dhuri representative from the clue and letters alone."
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6,
+   "safety_nets": []
+  },
+  {
+   "persona": "current_affairs_fan",
+   "moves": [
+    {
+     "word": "2D",
+     "guess": "AKHILESH",
+     "right": true,
+     "letters_seen": "________",
+     "basis": "memory",
+     "confidence": 99,
+     "thought": "Akhilesh was the SP chief who cautioned Rahul about using “gaddar.”"
+    },
+    {
+     "word": "3A",
+     "guess": "FARAH",
+     "right": true,
+     "letters_seen": "_____",
+     "basis": "headline",
+     "confidence": 99,
+     "thought": "The Shah Rukh headline names Farah as the filmmaker."
+    },
+    {
+     "word": "1A",
+     "guess": "ARPITA",
+     "right": false,
+     "letters_seen": "_____A",
+     "basis": "headline",
+     "confidence": 78,
+     "thought": "Arpita fits the six letters and the headline about the interfaith wedding."
+    },
+    {
+     "word": "5D",
+     "guess": "PUNE",
+     "right": true,
+     "letters_seen": "____",
+     "basis": "headline",
+     "confidence": 95,
+     "thought": "The Christmas restrictions are in Pune Camp, so Pune fits the four letters."
+    },
+    {
+     "word": "7A",
+     "guess": "VILLIERS",
+     "right": true,
+     "letters_seen": "_____E_S",
+     "basis": "headline",
+     "confidence": 92,
+     "thought": "The Sonny Baker headline names AB de Villiers, and VILLIERS fits the pattern."
+    },
+    {
+     "word": "4D",
+     "guess": "ANMOL",
+     "right": true,
+     "letters_seen": "A___L",
+     "basis": "general",
+     "confidence": 41,
+     "thought": "Anmol seems like a plausible badminton player, and it fits the five-letter pattern."
+    },
+    {
+     "word": "8A",
+     "guess": "GOLDY",
+     "right": true,
+     "letters_seen": "_____",
+     "basis": "general",
+     "confidence": 68,
+     "thought": "Goldy was a former Dhuri MLA who came from outside a political family."
+    },
+    {
+     "word": "6D",
+     "guess": "KING",
+     "right": true,
+     "letters_seen": "_I_G",
+     "basis": "headline",
+     "confidence": 74,
+     "thought": "King is the four-letter film title I remember from the headlines, and it fits the crossings."
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7,
+   "safety_nets": []
+  }
+ ]
+}

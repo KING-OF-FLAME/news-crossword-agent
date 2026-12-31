@@ -1,0 +1,634 @@
+{
+ "puzzle": {
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-27",
+  "grid": [
+   "GAANAVI##",
+   "U########",
+   "K#SEVAK#V",
+   "E###A###E",
+   "SUHANA##M",
+   "H###T###P",
+   "#QAZI###A",
+   "####K###T",
+   "TANGADAGI"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 1,
+    "answer": "GAANAVI",
+    "clue": "Lone wildcard in the final five of Sudeep's reality show",
+    "topic": "entertainment",
+    "source": {
+     "title": "Bigg Boss Kannada 13 Winner is Dhanush, reveals SCREEN poll",
+     "url": "https://indianexpress.com/article/entertainment/regional/bigg-boss-kannada-13-winner-is-dhanush-reveals-screen-poll-11020002/",
+     "published_date": "2026-12-27"
+    }
+   },
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 1,
+    "answer": "GUKESH",
+    "clue": "Chess star who ranked second in 2026 prize money from just six events",
+    "topic": "sports",
+    "source": {
+     "title": "Gukesh out-earned Magnus Carlsen, Pragg to end 2nd in 2026 prize money list",
+     "url": "https://indianexpress.com/article/sports/chess/gukesh-out-earned-magnus-carlsen-pragg-2026-prize-money-list-11023117/",
+     "published_date": "2026-12-27"
+    }
+   },
+   {
+    "id": "2A",
+    "direction": "across",
+    "row": 3,
+    "col": 3,
+    "answer": "SEVAK",
+    "clue": "Former MLA who said his chats about a widow's housing would vanish within a day",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Private chats, Rs 15 lakh demand and a police trap: Two women held for blackmailing ex-Gujarat BJP MLA",
+     "url": "https://indianexpress.com/article/cities/ahmedabad/mahisagar-extortion-trap-former-bjp-mla-jignesh-sevak-two-women-arrested-11023127/",
+     "published_date": "2026-12-27"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 3,
+    "col": 5,
+    "answer": "VANTIKA",
+    "clue": "Indian chess player who beat veteran Harika in round three of the World Rapid",
+    "topic": "sports",
+    "source": {
+     "title": "World Rapid: Vaishali, Vantika stay in contention; 12-year-old Charvi makes headlines",
+     "url": "https://indianexpress.com/article/sports/chess/world-rapid-championship-vaishali-vantika-charvi-uzbek-players-11022141/",
+     "published_date": "2026-12-27"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 3,
+    "col": 9,
+    "answer": "VEMPATI",
+    "clue": "Certification chief who said nearly one in five films change after certification",
+    "topic": "entertainment",
+    "source": {
+     "title": "‘Nearly 20% films undergo post-certification modifications’: CBFC chief after King row",
+     "url": "https://indianexpress.com/article/entertainment/bollywood/nearly-20-films-undergo-post-certification-modifications-cbfc-chief-after-king-row-11022738/",
+     "published_date": "2026-12-27"
+    }
+   },
+   {
+    "id": "5A",
+    "direction": "across",
+    "row": 5,
+    "col": 1,
+    "answer": "SUHANA",
+    "clue": "Actor whose fight scene in King lost 87 seconds",
+    "topic": "entertainment",
+    "source": {
+     "title": "Durga Puja pandal scene cut from King after controversy, SRK says, ‘Only intention was to entertain you’",
+     "url": "https://indianexpress.com/article/entertainment/bollywood/durga-puja-pandal-scene-cut-from-srk-starrer-king-after-controversy-11022220/",
+     "published_date": "2026-12-27"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 7,
+    "col": 2,
+    "answer": "QAZI",
+    "clue": "Bigg Boss 20 runner-up who posted an Al Pacino impression",
+    "topic": "entertainment",
+    "source": {
+     "title": "Bigg Boss 20 runner-up Qazi Touqeer meets Sanjay Dutt, says ‘Khalnayak hain hum’",
+     "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-runner-up-qazi-touqeer-meets-sanjay-dutt-11022484/",
+     "published_date": "2026-12-27"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 9,
+    "col": 1,
+    "answer": "TANGADAGI",
+    "clue": "Culture minister willing to debate the national song anywhere in the country",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Karnataka minister’s Vande Mataram warning stirs row, BJP calls for apology",
+     "url": "https://indianexpress.com/article/cities/bangalore/karnataka-minister-shivaraj-tangadagi-vande-mataram-two-stanzas-warning-bjp-11023064/",
+     "published_date": "2026-12-27"
+    }
+   }
+  ],
+  "plays": [
+   {
+    "persona": "sports_fan",
+    "attempts": [
+     {
+      "word": "1D",
+      "guess": "GUKESH"
+     },
+     {
+      "word": "3D",
+      "guess": "VANTIKA"
+     },
+     {
+      "word": "4D",
+      "guess": "PRASOON"
+     },
+     {
+      "word": "6A",
+      "guess": "QAZI"
+     },
+     {
+      "word": "2A",
+      "guess": ""
+     },
+     {
+      "word": "1A",
+      "guess": "GOWTHAM"
+     },
+     {
+      "word": "5A",
+      "guess": "SUHANA"
+     },
+     {
+      "word": "7A",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 4
+   },
+   {
+    "persona": "entertainment_fan",
+    "attempts": [
+     {
+      "word": "1A",
+      "guess": "DHANUSH"
+     },
+     {
+      "word": "4D",
+      "guess": "VEMPATI"
+     },
+     {
+      "word": "6A",
+      "guess": "QAZI"
+     },
+     {
+      "word": "7A",
+      "guess": "TANGADAGI"
+     },
+     {
+      "word": "1D",
+      "guess": "GUKESH"
+     },
+     {
+      "word": "3D",
+      "guess": "VANTIKA"
+     },
+     {
+      "word": "1A",
+      "guess": ""
+     },
+     {
+      "word": "5A",
+      "guess": "SUHANA"
+     },
+     {
+      "word": "2A",
+      "guess": "RAVAL"
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 6
+   },
+   {
+    "persona": "current_affairs_fan",
+    "attempts": [
+     {
+      "word": "1D",
+      "guess": "GUKESH"
+     },
+     {
+      "word": "6A",
+      "guess": "QAZI"
+     },
+     {
+      "word": "3D",
+      "guess": "VANTIKA"
+     },
+     {
+      "word": "7A",
+      "guess": "TANGADAGI"
+     },
+     {
+      "word": "2A",
+      "guess": ""
+     },
+     {
+      "word": "5A",
+      "guess": "SUHANA"
+     },
+     {
+      "word": "1A",
+      "guess": ""
+     },
+     {
+      "word": "4D",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 5
+   }
+  ]
+ },
+ "why": {
+  "candidates": {
+   "offered": 40,
+   "kept": 37,
+   "dropped": {
+    "same answer twice": 3
+   },
+   "guessable": 29
+  },
+  "rejected": [],
+  "creator_version": 3,
+  "safety_nets": [],
+  "words": {
+   "1A": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 0,
+    "crossings": 1,
+    "draft": "Contestant defeated by Yashas in the Week 10 captaincy contest",
+    "evidence": "Gaanavi is the season’s only wildcard finalist.",
+    "expected": {
+     "sports_fan": 0.424,
+     "entertainment_fan": 0.641,
+     "current_affairs_fan": 0.295
+    }
+   },
+   "1D": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 2,
+    "crossings": 2,
+    "draft": "Indian chess star second on the 2026 prize money list",
+    "evidence": "Former world champion D Gukesh has emerged as the second highest money maker in 2026, behind Javokhir Sindarov, the man who replaced him on the throne in Geneva earlier this month.",
+    "expected": {
+     "sports_fan": 0.995,
+     "entertainment_fan": 0.977,
+     "current_affairs_fan": 0.98
+    }
+   },
+   "2A": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 0,
+    "crossings": 1,
+    "draft": "Former MLA who said his messages related to a widow's housing matter",
+    "evidence": "Two women were arrested in Gujarat’s Mahisagar district for allegedly attempting to extort money from former Lunawada BJP MLA Jignesh Sevak by threatening to circulate alleged private chat screenshots on social media.",
+    "expected": {
+     "sports_fan": 0.437,
+     "entertainment_fan": 0.288,
+     "current_affairs_fan": 0.678
+    }
+   },
+   "3D": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 0,
+    "crossings": 4,
+    "draft": "Indian chess player who beat Harika at the World Rapid",
+    "evidence": "Her standout victory came in round 3 when she took down veteran compatriot Harika Dronavalli.",
+    "expected": {
+     "sports_fan": 0.984,
+     "entertainment_fan": 0.919,
+     "current_affairs_fan": 0.929
+    }
+   },
+   "4D": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 0,
+    "crossings": 1,
+    "draft": "Certification chief who took over from Prasoon Joshi",
+    "evidence": "Central Board of Film Certification (CBFC) chairperson Shashi Shekhar Vempati has issued a detailed clarification about the board's certification process.",
+    "expected": {
+     "sports_fan": 0.424,
+     "entertainment_fan": 0.641,
+     "current_affairs_fan": 0.295
+    }
+   },
+   "5A": {
+    "level": "easy",
+    "in_headline": false,
+    "fame": 1,
+    "crossings": 2,
+    "draft": "Actor whose fight sequence was shortened in King",
+    "evidence": "Other changes include the removal of 1 minute and 27 seconds from a fight sequence involving Suhana Khan, 46 seconds from a hospital scene featuring Shah Rukh Khan and Deepika Padukone, and 1 minute and 7 seconds from a sequence in which a boy takes on armed men.",
+    "expected": {
+     "sports_fan": 0.932,
+     "entertainment_fan": 0.965,
+     "current_affairs_fan": 0.9
+    }
+   },
+   "6A": {
+    "level": "easy",
+    "in_headline": true,
+    "fame": 1,
+    "crossings": 1,
+    "draft": "Bigg Boss 20 runner-up who recently met Sanjay Dutt",
+    "evidence": "Kashmir-based singer Qazi Touqeer emerged as the runner-up of the Salman Khan-hosted reality show Bigg Boss 20.",
+    "expected": {
+     "sports_fan": 0.972,
+     "entertainment_fan": 0.985,
+     "current_affairs_fan": 0.959
+    }
+   },
+   "7A": {
+    "level": "hard",
+    "in_headline": false,
+    "fame": 0,
+    "crossings": 2,
+    "draft": "Minister who offered an open debate on the national song",
+    "evidence": "The BJP also demanded that Tangadagi withdraw his statement and apologise.",
+    "expected": {
+     "sports_fan": 0.442,
+     "entertainment_fan": 0.292,
+     "current_affairs_fan": 0.683
+    }
+   }
+  },
+  "expected_solved": {
+   "sports_fan": 5.61,
+   "entertainment_fan": 5.71,
+   "current_affairs_fan": 5.72
+  },
+  "chance_on_target": {
+   "sports_fan": 0.66,
+   "entertainment_fan": 0.68,
+   "current_affairs_fan": 0.67
+  }
+ },
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "moves": [
+    {
+     "word": "1D",
+     "guess": "GUKESH",
+     "right": true,
+     "letters_seen": "______",
+     "basis": "memory",
+     "confidence": 99,
+     "thought": "Gukesh was second on the prize-money list despite playing only six events."
+    },
+    {
+     "word": "3D",
+     "guess": "VANTIKA",
+     "right": true,
+     "letters_seen": "_______",
+     "basis": "general",
+     "confidence": 72,
+     "thought": "Vantika is a leading Indian player, and her name fits the seven squares."
+    },
+    {
+     "word": "4D",
+     "guess": "PRASOON",
+     "right": false,
+     "letters_seen": "_______",
+     "basis": "headline",
+     "confidence": 94,
+     "thought": "The headline says the CBFC chief discussed post-certification changes; that’s Prasoon Joshi."
+    },
+    {
+     "word": "6A",
+     "guess": "QAZI",
+     "right": true,
+     "letters_seen": "___I",
+     "basis": "headline",
+     "confidence": 99,
+     "thought": "The headline names Qazi Touqeer as the Bigg Boss 20 runner-up."
+    },
+    {
+     "word": "2A",
+     "guess": "",
+     "right": false,
+     "letters_seen": "__V__",
+     "basis": "none",
+     "confidence": 0,
+     "thought": "I can’t confidently identify the former MLA from the headline and crossings."
+    },
+    {
+     "word": "1A",
+     "guess": "GOWTHAM",
+     "right": false,
+     "letters_seen": "G______",
+     "basis": "headline",
+     "confidence": 28,
+     "thought": "I remember the Bigg Boss headline, but I’m not sure which finalist was the wildcard."
+    },
+    {
+     "word": "5A",
+     "guess": "SUHANA",
+     "right": true,
+     "letters_seen": "S___N_",
+     "basis": "headline",
+     "confidence": 88,
+     "thought": "Suhana fits the crossing pattern and is part of the King headlines."
+    },
+    {
+     "word": "7A",
+     "guess": "",
+     "right": false,
+     "letters_seen": "____A____",
+     "basis": "none",
+     "confidence": 15,
+     "thought": "Shekhawat comes to mind, but it doesn’t fit the fifth-letter A in the grid."
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 4,
+   "safety_nets": []
+  },
+  {
+   "persona": "entertainment_fan",
+   "moves": [
+    {
+     "word": "1A",
+     "guess": "DHANUSH",
+     "right": false,
+     "letters_seen": "_______",
+     "basis": "memory",
+     "confidence": 99,
+     "thought": "Dhanush was the only commoner among the five finalists."
+    },
+    {
+     "word": "4D",
+     "guess": "VEMPATI",
+     "right": true,
+     "letters_seen": "_______",
+     "basis": "memory",
+     "confidence": 99,
+     "thought": "I remember the CBFC chief was Shashi Shekhar Vempati."
+    },
+    {
+     "word": "6A",
+     "guess": "QAZI",
+     "right": true,
+     "letters_seen": "____",
+     "basis": "memory",
+     "confidence": 98,
+     "thought": "Qazi was the Bigg Boss 20 runner-up, and his name fits four letters."
+    },
+    {
+     "word": "7A",
+     "guess": "TANGADAGI",
+     "right": true,
+     "letters_seen": "________I",
+     "basis": "headline",
+     "confidence": 78,
+     "thought": "The Vande Mataram headline points to Karnataka minister Shivanand Tangadagi."
+    },
+    {
+     "word": "1D",
+     "guess": "GUKESH",
+     "right": true,
+     "letters_seen": "______",
+     "basis": "headline",
+     "confidence": 98,
+     "thought": "Gukesh is the six-letter chess player named in the prize-money headline."
+    },
+    {
+     "word": "3D",
+     "guess": "VANTIKA",
+     "right": true,
+     "letters_seen": "____I_A",
+     "basis": "headline",
+     "confidence": 93,
+     "thought": "Vantika fits the crossing letters and was mentioned in the World Rapid headline."
+    },
+    {
+     "word": "1A",
+     "guess": "",
+     "right": false,
+     "letters_seen": "G______",
+     "basis": "none",
+     "confidence": 0,
+     "thought": "I remember Dhanush was the commoner, but that doesn’t fit the G-pattern or the seven-letter space."
+    },
+    {
+     "word": "5A",
+     "guess": "SUHANA",
+     "right": true,
+     "letters_seen": "S___N_",
+     "basis": "memory",
+     "confidence": 35,
+     "thought": "Suhana is the six-letter King actor name that fits the crossings, though I’m not certain she was the one in that scene."
+    },
+    {
+     "word": "2A",
+     "guess": "RAVAL",
+     "right": false,
+     "letters_seen": "__V__",
+     "basis": "letters",
+     "confidence": 24,
+     "thought": "Raval fits the pattern, though I can’t recall the former MLA’s name clearly."
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6,
+   "safety_nets": []
+  },
+  {
+   "persona": "current_affairs_fan",
+   "moves": [
+    {
+     "word": "1D",
+     "guess": "GUKESH",
+     "right": true,
+     "letters_seen": "______",
+     "basis": "headline",
+     "confidence": 99,
+     "thought": "Gukesh is the chess player who finished second on the 2026 prize-money list."
+    },
+    {
+     "word": "6A",
+     "guess": "QAZI",
+     "right": true,
+     "letters_seen": "____",
+     "basis": "headline",
+     "confidence": 96,
+     "thought": "The headline names Qazi Touqeer as the runner-up, and Qazi fits four letters."
+    },
+    {
+     "word": "3D",
+     "guess": "VANTIKA",
+     "right": true,
+     "letters_seen": "____I__",
+     "basis": "headline",
+     "confidence": 88,
+     "thought": "Vantika was in the World Rapid headline, and her name fits the crossing letters."
+    },
+    {
+     "word": "7A",
+     "guess": "TANGADAGI",
+     "right": true,
+     "letters_seen": "____A____",
+     "basis": "memory",
+     "confidence": 99,
+     "thought": "Tangadagi is the culture minister in the Vande Mataram story."
+    },
+    {
+     "word": "2A",
+     "guess": "",
+     "right": false,
+     "letters_seen": "__V__",
+     "basis": "none",
+     "confidence": 0,
+     "thought": "I can’t place the former MLA’s name confidently from the clues I have."
+    },
+    {
+     "word": "5A",
+     "guess": "SUHANA",
+     "right": true,
+     "letters_seen": "S___N_",
+     "basis": "headline",
+     "confidence": 72,
+     "thought": "Suhana Khan is in King, and her name fits the six letters."
+    },
+    {
+     "word": "1A",
+     "guess": "",
+     "right": false,
+     "letters_seen": "G______",
+     "basis": "none",
+     "confidence": 0,
+     "thought": "I can’t pin down the wildcard’s seven-letter name."
+    },
+    {
+     "word": "4D",
+     "guess": "",
+     "right": false,
+     "letters_seen": "______I",
+     "basis": "none",
+     "confidence": 0,
+     "thought": "I know the CBFC chief is Prasoon Joshi, but PRASOON conflicts with the final I in the grid."
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5,
+   "safety_nets": []
+  }
+ ]
+}

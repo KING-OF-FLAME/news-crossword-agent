@@ -1,0 +1,16 @@
+{
+ "creator": "terra+sol",
+ "creator_model": "gpt-6.1-terra",
+ "creator_effort": "low",
+ "editor_model": "gpt-6.2-sol",
+ "editor_effort": "low",
+ "checker_model": "gpt-6.2-sol",
+ "checker_effort": "low",
+ "guesser_model": "gpt-6-luna",
+ "guesser_effort": "low",
+ "creator_backup": "",
+ "player_model": "gpt-6-luna",
+ "player_effort": "low",
+ "layouts": 500,
+ "max_rules": 6
+}

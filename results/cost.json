@@ -1,0 +1,56 @@
+{
+ "train": {
+  "usd": 0.4994,
+  "by_step": {
+   "creator_proposes": {
+    "calls": 20,
+    "from_disk": 16,
+    "tokens_in": 104485,
+    "tokens_out": 24222,
+    "usd": 0.04044
+   },
+   "creator_guesses": {
+    "calls": 20,
+    "from_disk": 0,
+    "tokens_in": 31225,
+    "tokens_out": 22746,
+    "usd": 0.01451
+   },
+   "creator_edits": {
+    "calls": 11,
+    "from_disk": 0,
+    "tokens_in": 45757,
+    "tokens_out": 6969,
+    "usd": 0.16121
+   },
+   "creator_checks": {
+    "calls": 17,
+    "from_disk": 0,
+    "tokens_in": 49894,
+    "tokens_out": 11413,
+    "usd": 0.2139
+   },
+   "player_reads": {
+    "calls": 15,
+    "from_disk": 15,
+    "tokens_in": 145553,
+    "tokens_out": 12070,
+    "usd": 0.0
+   },
+   "player_moves": {
+    "calls": 127,
+    "from_disk": 0,
+    "tokens_in": 275566,
+    "tokens_out": 45769,
+    "usd": 0.05049
+   },
+   "creator_reflects": {
+    "calls": 5,
+    "from_disk": 0,
+    "tokens_in": 10773,
+    "tokens_out": 1628,
+    "usd": 0.01892
+   }
+  }
+ }
+}
