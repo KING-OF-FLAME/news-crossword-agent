@@ -22,22 +22,26 @@ PRICES = {
     "gpt-6-luna": (0.10, 0.01, 0.50),
 }
 
-# Who writes and who fact-checks, cheapest first. `python run.py models` climbs this ladder and stops at the
+# Who writes, who edits (the writer, unless "edit" is given) and who fact-checks, cheapest first. `python run.py models` climbs this ladder and stops at the
 # first one whose clues are good enough (models.py). gpt-6-luna is the cheapest text model on the price page.
+# Test of 31 Dec 2026, before clues were edited: none cleared the bar, terra came closest. So terra is the default.
 CREATORS = {
     "luna": {"about": "the cheapest model does everything", "write": ("gpt-6-luna", "low"), "check": ("gpt-6-luna", "low")},
     "luna-high": {"about": "the cheapest model, but it thinks longer", "write": ("gpt-6-luna", "high"), "check": ("gpt-6-luna", "high")},
     "luna+terra": {"about": "the cheapest model writes, a stronger one checks the facts", "write": ("gpt-6-luna", "high"), "check": ("gpt-6.1-terra", "low")},
     "terra": {"about": "the middle model does everything", "write": ("gpt-6.1-terra", "low"), "check": ("gpt-6.1-terra", "low")},
+    "terra+sol": {"about": "the middle model finds the words, the strong one edits and checks the clues", "write": ("gpt-6.1-terra", "low"), "edit": ("gpt-6.2-sol", "low"), "check": ("gpt-6.2-sol", "low")},
     "sol": {"about": "the strong model does everything", "write": ("gpt-6.2-sol", "low"), "check": ("gpt-6.2-sol", "low")},
 }
 
 
 @dataclass
 class Settings:
-    creator: str = "luna"            # a name from CREATORS
+    creator: str = "terra"           # a name from CREATORS
     creator_model: str = ""          # filled in from CREATORS
     creator_effort: str = ""
+    editor_model: str = ""
+    editor_effort: str = ""
     checker_model: str = ""
     checker_effort: str = ""
     creator_backup: str = ""         # a second model for the creator if the first gives no answer. Off unless set.
@@ -60,6 +64,7 @@ class Settings:
     def __post_init__(self):
         c = CREATORS[self.creator]
         (self.creator_model, self.creator_effort), (self.checker_model, self.checker_effort) = c["write"], c["check"]
+        self.editor_model, self.editor_effort = c.get("edit", c["write"])
 
     def with_creator(self, name):
         return replace(self, creator=name)

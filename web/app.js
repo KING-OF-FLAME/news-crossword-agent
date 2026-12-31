@@ -190,7 +190,7 @@
     const k = puzzles[G.i].why.words[w.id];
     const lines = WHO.map(p => { const hit = G.plays.find(x => x.persona === p).moves.some(m => m.word === w.id && m.right); return el("li", { className: "lit-" + p }, el("i", { className: "dot" }), `${P[p].name}: ${pct(k.expected[p])} likely, ${hit ? "got it" : "missed it"}`); });
     return el("details", { open: G.openWhy === w.id, ontoggle: e => { if (e.target.open) G.openWhy = w.id; else if (G.openWhy === w.id) G.openWhy = null; } }, el("summary", { textContent: "Why this clue?" }),
-      el("div", { textContent: `The creator picked its ${k.level} clue. The word was ${k.in_headline ? "in a headline that day" : "only inside the story"} and crosses ${k.crossings} other ${k.crossings === 1 ? "word" : "words"}. Its bet before anyone played:` }), el("ul", {}, lines));
+      el("div", { textContent: `The creator picked its ${k.level} clue. The word was ${k.in_headline ? "in a headline that day" : "only inside the story"} and crosses ${k.crossings} other ${k.crossings === 1 ? "word" : "words"}. Its bet before anyone played:` }), el("ul", {}, lines), k.draft && k.draft !== w.clue ? el("div", { textContent: `Its first draft was “${k.draft}”.` }) : "");
   }
 
   /* race: every time you finish or miss a word, the reader makes their next real move from the recorded play */

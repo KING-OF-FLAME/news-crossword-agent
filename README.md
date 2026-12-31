@@ -37,13 +37,15 @@ Each command stops at 3 USD unless you pass `--budget`. If one stops halfway, ru
 | `python run.py simulate` | Tests the learning itself on many made-up runs, free |
 | `python run.py site` | Builds the two web pages into `runs/_site`, ready for any web host |
 | `python run.py check FILE` | Checks puzzle files against the format |
-| `python -m unittest discover tests` | 28 tests, offline |
+| `python -m unittest discover tests` | 33 tests, offline |
 
 </details>
 
 ## How it works
 
 <img src="docs/images/flow.webp" width="100%" alt="Eight steps. 1 code reads one day's news. 2 AI writes clues. 3 code plans the grid. 4 AI checks the facts. 5 AI plays as three readers. 6 a code referee says right or wrong. 7 code, then AI, learns. 8 code keeps the change or goes back, and a new day starts.">
+
+**A clue has to be true and worth reading.** The AI writes three clues for each word, and once the puzzle is planned it goes over the 8 chosen ones again as an editor. Then it must quote the story for every fact in every clue, and code looks the quote up. A clue that only blanks out half of a name is thrown out by code.
 
 The AI writes and guesses. Plain code does everything that must not be wrong: the grid, the dates, the scores and the answers.
 
@@ -91,7 +93,7 @@ No failure is hidden and no result is made up. Whenever one of these is needed, 
 |---|---|
 | A newspaper is down or refuses | Use the others. Too few stories: stop and say so |
 | The AI gives no answer | Wait and try again, ask once more, then stop. Running it again goes on from the same spot |
-| A clue isn't true or fair | Ban it and plan again |
+| A clue isn't true or fair | Go back to its first draft, then ban it and plan again |
 | The words don't make a fair puzzle | Read more stories, then loosen its own wishes, never the brief's rules, then stop |
 | A finished puzzle breaks a rule | Throw it away before anyone plays |
 | The player's AI fails | Ask once more, then stop. Another AI never takes its place: that would be another player |
@@ -111,7 +113,7 @@ There are only 5 rounds with 24 results each. So ideas that learn from little da
 | Agent frameworks such as [LangGraph](https://docs.langchain.com/oss/python/langgraph/durable-execution) | No | The steps have a fixed order, and answers kept on disk already let a stopped run go on |
 | Lessons in words only ([Reflexion](https://arxiv.org/abs/2303.11366)) | No | An AI can believe a wrong lesson. Here a lesson must be tested |
 
-**Models.** The cheapest text model, `gpt-6-luna`, plays the readers and is also the first choice for the writer. `python run.py models` lets a strong model mark its clues without knowing who wrote them, and moves up only if the marks are too low.
+**Models.** The cheapest text model, `gpt-6-luna`, plays the readers. For the writer, `python run.py models` starts with the same model, lets a strong model mark the clues without knowing who wrote them, and moves up only if the marks are too low. In the first test no model cleared the bar. `gpt-6.1-terra` came closest: 94% of its clues true to the story, all fair, but only 2.9 of 5 for being nice to read. The bar stayed where it was. Instead the editing step and the quotes were added.
 
 ## Results
 
@@ -122,7 +124,7 @@ The real rounds have not been run yet. This part will be filled from the run's o
 | | |
 |---|---|
 | [`newscross/news.py`](newscross/news.py) | Fetches one day's stories and keeps only those dated that day |
-| [`creator.py`](newscross/creator.py), [`grid.py`](newscross/grid.py) | Words, clues, grid, fact check |
+| [`creator.py`](newscross/creator.py), [`grid.py`](newscross/grid.py) | Words, clues, grid, editing, fact check |
 | [`player.py`](newscross/player.py) | The three readers and the referee |
 | [`coach.py`](newscross/coach.py), [`beliefs.py`](newscross/beliefs.py), [`policy.py`](newscross/policy.py) | The learning |
 | [`models.py`](newscross/models.py) | The model test |

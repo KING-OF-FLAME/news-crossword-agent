@@ -2,11 +2,13 @@
 
 1. Propose: the model reads the day's biggest stories and offers words, each with an easy, a medium and a
    hard clue and the sentence that proves it.
-2. Filter: code drops any word that is not literally in its story, any clue that gives its answer away.
+2. Filter: code drops any word that is not literally in its story, any clue that gives its answer away or
+   only blanks out half of a name.
 3. Plan: code builds hundreds of legal grids and, with the current beliefs, picks the words and clue
    levels that give all three personas the best chance of solving 5 or 6.
-4. Check: the model fact-checks the 8 chosen clues against their stories. A failed clue is banned and the
-   plan is made again.
+4. Edit: the model rewrites the 8 chosen clues so that they are worth reading, at the same difficulty.
+5. Check: the model has to quote the story for every fact in every clue. If an edited clue fails, its first
+   draft gets a chance. If that fails too, the clue is banned and the plan is made again.
 
 If no puzzle comes out, it reads more stories, then loosens its own wishes about the mix. The brief's rules are
 never loosened. If that fails too it stops and says so. Every such step is written into the log."""
@@ -22,37 +24,66 @@ from .grid import fill, numbered
 from .llm import BOOL, INT, STR, NoAnswer, array, ask, schema
 from .news import plain, words_in
 
+CRAFT = """How a good clue is built
+- Say what the answer is, then add the one detail a reader would retell to a friend: a turn of events, a contrast, an odd number, a remark.
+  Flat: Singer whose tour sold 40,000 tickets. Good: Singer who stopped mid-song to find a fan's lost shoe.
+  Flat: Minister who attended the opening. Good: Minister who came by bicycle to open a car park.
+- It is a phrase that could stand in for the answer, with the same part of speech and number. Not a full sentence, no full stop. A question mark only after a real question.
+- For a person, never give the other half of the name. Blanking out half a name is not a clue. Say who they are and what they did.
+- It fits only this answer. If two people in the story could match, add what tells them apart.
+- Only facts the story states, in the story's own terms. A park is not a garden, an applicant is not a recruit, a plan is not a decision. Leave out what you know from elsewhere, even if it is true.
+- Wit comes from the facts. No puns that need explaining, no riddles. 5 to 14 words that read smoothly aloud.
+- Never use the answer, part of it, or a word from the same root. Never write "in the news" or "mentioned in the article"."""
+
 PROPOSE = """You write clues for a daily news crossword that ordinary Indian readers enjoy with their tea.
-Read each story and offer up to 3 answer words from it.
+Read each story and offer 2 answer words from it, 3 if the story is rich, fewer only if nothing in it is worth remembering.
 
 Answer words
 - One single word, 3 to 9 letters, A to Z only, exactly as it is spelled in the story. No abbreviations, no plurals of convenience.
-- Something a reader would be glad to have remembered: a person's surname or first name, a team, a place, a film, a company, an object, or a strong everyday word at the heart of the story.
+- Something a reader would be glad to have remembered: a person, a team, a place, a film, a company, an object, or a strong everyday word at the heart of the story. For a person take the part of the name people use.
 - Skip stories about death, violence or tragedy. This is a game.
 
-Clues: write three for every word, all true and all pointing to that one answer
+Write three clues for every word, all true and all pointing to that one answer
 - easy: names the event plainly, so anyone who saw the news knows it.
 - medium: gives the main fact without the most obvious name.
 - hard: comes at it from a detail deeper in the story, still fair.
-- 5 to 14 words each. Specific beats clever. A light touch of wit is welcome.
-- Never use the answer, part of it, or a word from the same root. Never write "in the news" or "mentioned in the article".
-- Someone who solves the word should feel "of course", so the clue must fit only this answer.
+
+{craft}
 
 Also give
+- full: if the answer is part of a person's name, that person's full name as the story prints it. Otherwise just the answer.
 - evidence: one sentence copied exactly from the story that contains the answer and supports the clues.
 - fame: 0 if only this story's readers would know the word, 1 if many people know it, 2 if nearly everyone does.
 - fun: 1 to 5, how much you would enjoy meeting this word in a puzzle.
 {playbook}"""
 
+EDIT = """You are the clue editor of a newspaper crossword that people look forward to. The words are chosen and the
+drafts are correct, but many are flat. Make each one worth reading. For each item you get the answer, how hard
+the clue should be, the draft and the story.
+- detail: the liveliest detail the story gives about the answer.
+- drafts: three different clues for it.
+- clue: the best of your three, or the old draft if that is still better.
+Keep the difficulty: an easy clue still names the event plainly, a medium one leaves out the most obvious name,
+a hard one comes from deeper in the story.
+
+{craft}
+{playbook}"""
+
 CHECK = """You check a news crossword before it is printed. For each item you get the answer, the clue and the story.
-- supported: every fact in the clue is stated in the story.
+- facts: every separate claim the clue makes, also what kind of person or thing it calls the answer. For each, quote
+  the words of the story that say it, copied exactly. Leave the quote empty if the story does not say it.
+- supported: true only if the story says every one of these facts, in the same sense and as firmly.
 - fair: a person who read the story could reach this answer, and no other word in the story of the same length fits the clue equally well.
-- gives_away: the clue contains the answer, its root, or a translation of it.
+- gives_away: the clue contains the answer, its root, a translation of it, or the other half of the person's name.
+- reads_well: it is a natural phrase that could stand in for the answer, with the same part of speech and number.
 Give a short reason only when something is wrong."""
 
 PROPOSE_SHAPE = schema(items=array(schema(
-    story=STR, answer=STR, evidence=STR, easy=STR, medium=STR, hard=STR, fame=INT, fun=INT)))
-CHECK_SHAPE = schema(items=array(schema(id=STR, supported=BOOL, fair=BOOL, gives_away=BOOL, reason=STR)))
+    story=STR, answer=STR, full=STR, evidence=STR, easy=STR, medium=STR, hard=STR, fame=INT, fun=INT)))
+EDIT_SHAPE = schema(items=array(schema(id=STR, detail=STR, drafts=array(STR), clue=STR)))
+CHECK_SHAPE = schema(items=array(schema(
+    id=STR, facts=array(schema(fact=STR, quote=STR)), supported=BOOL, fair=BOOL, gives_away=BOOL, reads_well=BOOL, reason=STR)))
+ASKS = ("who", "what", "which", "where", "when", "whose", "whom", "why", "how", "in which", "for which", "at which", "to which")
 
 
 class CannotBuild(RuntimeError):
@@ -65,16 +96,34 @@ def new_state():
     return {"version": 0, "beliefs": b.dump(), "rules": [], "retired_rules": [], "observations": [], "history": []}
 
 
-def clue_problem(clue, answer):
+def tidy(clue):
+    """One look for every clue: plain quotes, no full stop, a question mark only after a question."""
+    clue = " ".join(clue.translate(str.maketrans("\u2018\u2019\u201c\u201d\u2013\u2014", "''\"\"--")).split())
+    if clue.endswith("?") and not clue.lower().startswith(ASKS):
+        clue = clue[:-1].rstrip()
+    return clue if clue.endswith("..") else clue.rstrip(".")
+
+
+def clue_problem(clue, answer, full=""):
     text = re.sub(r"[^A-Z ]", "", plain(clue))
     if answer in text.replace(" ", ""):
         return "contains the answer"
     root = answer[:max(4, len(answer) - 2)]
     if len(answer) >= 4 and any(w.startswith(root) or (len(w) >= 4 and answer.startswith(w)) for w in text.split()):
         return "shares a root with the answer"
+    rest = {w for w in re.sub(r"[^A-Z ]", " ", plain(full)).split() if len(w) > 2 and w not in (answer, "THE", "AND", "FOR")}
+    if rest & set(re.sub(r"[^A-Z ]", " ", plain(clue)).split()):
+        return "gives the other half of the name"
     if not 3 <= len(clue.split()) <= 18:
         return "wrong length"
     return ""
+
+
+def quoted(quote, text):
+    """Is this quote really from the story? A model may trim or join a quote, so most of its words must be there."""
+    words = re.findall(r"[A-Z0-9]+", plain(quote))
+    there = set(re.findall(r"[A-Z0-9]+", plain(text)))
+    return bool(words) and sum(w in there for w in words) >= 0.8 * len(words)
 
 
 class Creator:
@@ -82,9 +131,11 @@ class Creator:
         self.llm, self.s, self.state = llm, settings, state
         self.beliefs = Beliefs(**state["beliefs"])
         self.notes = []              # safety nets that were needed for this puzzle
+        self.verdicts = {}           # (answer, clue) -> "" or what was wrong. No clue is ever asked about twice.
 
     def ask(self, role, system, text, shape):
-        who = (self.s.checker_model, self.s.checker_effort) if role == "creator_checks" else (self.s.creator_model, self.s.creator_effort)
+        who = {"creator_checks": (self.s.checker_model, self.s.checker_effort),
+               "creator_edits": (self.s.editor_model, self.s.editor_effort)}.get(role, (self.s.creator_model, self.s.creator_effort))
         return ask(self.llm, self.notes, role, *who, system, text, shape, backup=self.s.creator_backup)
 
     # --- 1 and 2: propose and filter --------------------------------------------------------------
@@ -101,7 +152,7 @@ class Creator:
         for topic, n in self.s.propose_articles.items():
             chosen += [s for s in stories if s["topic"] == topic][n * helping:n * (helping + 1)]
         batches = [chosen[i::4] for i in range(4)]
-        system = PROPOSE.format(playbook=self.playbook_text())
+        system = PROPOSE.format(craft=CRAFT, playbook=self.playbook_text())
 
         def offer(batch):
             text = "\n\n".join(f"### story {s['id']}\n{s['title']}\n{s['text'][:self.s.article_chars]}" for s in batch)
@@ -130,7 +181,7 @@ class Creator:
                 why = "evidence is not in the story"
             elif answer in seen:
                 why = "same answer twice"
-            clues = {lv: it[lv].strip() for lv in LEVELS if not clue_problem(it[lv], answer)} if not why else {}
+            clues = {lv: tidy(it[lv]) for lv in LEVELS if not clue_problem(it[lv], answer, it["full"])} if not why else {}
             if not why and not clues:
                 why = "every clue gives it away"
             if why:
@@ -138,6 +189,7 @@ class Creator:
                 continue
             seen.add(answer)
             good.append({"answer": answer, "topic": story["topic"], "story": story["id"], "clues": clues,
+                         "full": it["full"], "drafts": {},          # drafts: what an edited clue said before
                          "evidence": it["evidence"], "in_headline": answer in heads,
                          "fame": min(max(it["fame"], 0), 2), "fun": min(max(it["fun"], 1), 5)})
         return good, {"offered": len(raw), "kept": len(good), "dropped": dropped}
@@ -211,35 +263,76 @@ class Creator:
             raise CannotBuild(f"no legal grid from {len(words)} words")
         return best
 
-    # --- 4: check and finish ----------------------------------------------------------------------
+    # --- 4 and 5: edit, check and finish ----------------------------------------------------------
+    def edit(self, plan, stories):
+        """Rewrites the chosen clues in place. Every edited clue keeps its draft to fall back on."""
+        by_id = {s["id"]: s for s in stories}
+        todo = [(i, c, lv) for i, (c, lv) in enumerate(zip(plan["cands"], plan["levels"])) if lv not in c["drafts"]]
+        if not todo:
+            return
+        text = "\n\n".join(f"### item {i}\nanswer: {c['answer']}\ndifficulty: {lv}\ndraft: {c['clues'][lv]}\n"
+                           f"story: {by_id[c['story']]['title']}. {by_id[c['story']]['text'][:self.s.article_chars]}" for i, c, lv in todo)
+        try:
+            out = self.ask("creator_edits", EDIT.format(craft=CRAFT, playbook=self.playbook_text()), text, EDIT_SHAPE)["items"]
+        except NoAnswer:
+            self.notes.append("the clue editor gave no answer, so the first drafts were used")
+            out = []
+        better = {re.sub(r"\D", "", x["id"]): x["clue"] for x in out}
+        for i, c, lv in todo:
+            c["drafts"][lv] = c["clues"][lv]
+            clue = tidy(better.get(str(i), ""))
+            if clue and not clue_problem(clue, c["answer"], c["full"]):
+                c["clues"][lv] = clue
+
     def failed_clues(self, plan, stories):
         by_id = {s["id"]: s for s in stories}
+        todo = [(i, c, lv) for i, (c, lv) in enumerate(zip(plan["cands"], plan["levels"]))
+                if (c["answer"], c["clues"][lv]) not in self.verdicts]
         text = "\n\n".join(
             f"### item {i}\nanswer: {c['answer']}\nclue: {c['clues'][lv]}\nstory: {by_id[c['story']]['title']}. "
-            f"{by_id[c['story']]['text'][:self.s.article_chars]}"
-            for i, (c, lv) in enumerate(zip(plan["cands"], plan["levels"])))
-        out = self.ask("creator_checks", CHECK, text, CHECK_SHAPE)
-        verdict = {re.sub(r"\D", "", x["id"]): x for x in out["items"]}
-        bad = []
-        for i, (c, lv) in enumerate(zip(plan["cands"], plan["levels"])):
-            v = verdict.get(str(i))
-            if not v or not v["supported"] or not v["fair"] or v["gives_away"]:
-                bad.append({"answer": c["answer"], "level": lv, "clue": c["clues"][lv], "why": v["reason"] if v else "not checked"})
-        return bad
+            f"{by_id[c['story']]['text'][:self.s.article_chars]}" for i, c, lv in todo)
+        out = self.ask("creator_checks", CHECK, text, CHECK_SHAPE)["items"] if todo else []
+        got = {re.sub(r"\D", "", x["id"]): x for x in out}
+        for i, c, lv in todo:
+            v, story = got.get(str(i)), by_id[c["story"]]
+            why = "not checked"
+            if v:
+                unproven = [f["fact"] for f in v["facts"] if not quoted(f["quote"], story["title"] + " " + story["text"])]
+                fine = v["supported"] and v["fair"] and v["reads_well"] and not v["gives_away"] and not unproven
+                why = "" if fine else v["reason"] or "the story does not say: " + "; ".join(unproven)
+            self.verdicts[c["answer"], c["clues"][lv]] = why
+        return [{"answer": c["answer"], "level": lv, "clue": c["clues"][lv], "why": why}
+                for c, lv in zip(plan["cands"], plan["levels"]) if (why := self.verdicts[c["answer"], c["clues"][lv]])]
+
+    def back_to_draft(self, plan, bad):
+        """An edited clue that failed the check gets its first draft back. True if there was one to go back to."""
+        back = False
+        for b in bad:
+            c = next(c for c in plan["cands"] if c["answer"] == b["answer"])
+            if c["drafts"].get(b["level"], b["clue"]) != b["clue"]:
+                c["clues"][b["level"]], back = c["drafts"][b["level"]], True
+        return back
 
     def make(self, stories, day, puzzle_id, log=print):
         cands, stats = self.candidates(stories)
         log(f"  creator v{self.state['version']}: {stats['offered']} words offered, {stats['kept']} kept")
-        banned, rejected = set(), []
-        rng = random.Random(f"{self.s.seed}-{day}-{self.state['version']}")
+        banned, rejected, thrown = set(), [], 0
 
         def attempt(loose):
+            nonlocal thrown
             why = "the fact check kept failing"
             for _ in range(6):
+                # The same dice each time: after a ban the plan changes where it must, not everywhere.
+                rng = random.Random(f"{self.s.seed}-{day}-{self.state['version']}-{thrown}")
                 plan = self.plan(cands, banned, rng, loose)
+                self.edit(plan, stories)
                 bad = self.failed_clues(plan, stories)
-                if bad:
+                if bad and self.back_to_draft(plan, bad):
                     rejected.extend(bad)
+                    log("  fact check sent back an edited clue: " + ", ".join(b["answer"] for b in bad))
+                    bad = self.failed_clues(plan, stories)
+                if bad:
+                    rejected.extend(b for b in bad if b not in rejected)
                     banned.update((b["answer"], b["level"]) for b in bad)
                     log(f"  fact check sent back {len(bad)} clue(s): " + ", ".join(b["answer"] for b in bad))
                     continue
@@ -247,7 +340,7 @@ class Creator:
                 wrong = checker.problems(puzzle)
                 if not wrong:
                     return puzzle, plan
-                why = f"the format check failed: {wrong[0]}"
+                why, thrown = f"the format check failed: {wrong[0]}", thrown + 1
                 self.notes.append(f"threw a finished puzzle away before play, {why}")
             raise CannotBuild(why)
 
@@ -288,6 +381,7 @@ class Creator:
         for i, wid in numbered(plan["grid"]):
             c, lv, k = plan["cands"][i], plan["levels"][i], plan["crossings"][i]
             words[wid] = {"level": lv, "in_headline": c["in_headline"], "fame": c["fame"], "crossings": k,
+                          "draft": c["drafts"].get(lv, c["clues"][lv]),
                           "evidence": c["evidence"],
                           "expected": dict(zip(PERSONAS, (round(p, 3) for p in self.chances(c, lv, k / len(c["answer"])))))}
         return {"words": words,

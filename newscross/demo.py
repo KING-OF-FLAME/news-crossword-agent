@@ -125,13 +125,16 @@ class StandIn:
             sid, title = block.split("\n")[:2]
             a = next(a for a, w in WORDS_KNOWN.items() if w["title"] == title)
             w = WORDS_KNOWN[a]
-            items.append({"story": sid, "answer": a, "evidence": f"The {a.lower()} was the talk of the day.",
+            items.append({"story": sid, "answer": a, "full": a, "evidence": f"The {a.lower()} was the talk of the day.",
                           "easy": w["easy"], "medium": w["medium"], "hard": w["hard"], "fame": 1, "fun": 3})
         return {"items": items}
 
     def creator_checks(self, system, user, salt):
         ids = re.findall(r"### item (\d+)", user)
-        return {"items": [{"id": i, "supported": True, "fair": True, "gives_away": False, "reason": ""} for i in ids]}
+        return {"items": [{"id": i, "facts": [], "supported": True, "fair": True, "gives_away": False, "reads_well": True, "reason": ""} for i in ids]}
+
+    def creator_edits(self, system, user, salt):
+        return {"items": []}                   # the demo keeps its first drafts
 
     def editor_judges(self, system, user, salt):
         return {"items": [{"id": i, "true_to_story": True, "fair": True, "gives_away": False, "nice": 4, "reason": ""}

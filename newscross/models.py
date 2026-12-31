@@ -3,10 +3,13 @@
 Every step makes a puzzle from the same days' news with the untouched first creator. A strong model that is not
 told who wrote what then judges the finished clues against their stories. The first step that clears the bar is
 the one to use; the dearer steps after it are not even tried. The bar was set before the first test was run.
-The days used here are spare days, never training or final ones."""
+The days used here are spare days, never training or final ones.
+
+When the clue instructions change, the marks of the older wording stay in the file under "earlier"."""
+import hashlib
 import json
 from .config import CREATORS
-from .creator import CannotBuild, Creator, new_state
+from .creator import CHECK, CRAFT, EDIT, PROPOSE, CannotBuild, Creator, new_state
 from .llm import BOOL, INT, STR, NoAnswer, array, schema
 
 JUDGE = "gpt-6.2-sol"
@@ -19,6 +22,7 @@ ASK = """You are the puzzle editor of a newspaper. For each item you get an answ
 - nice: 1 to 5. 1 is dull or clumsy, 3 is fine to print, 5 makes a reader smile or say "of course".
 - reason: a few words, only when something is wrong.
 Be strict and judge each item on its own."""
+WORDING = hashlib.sha256((PROPOSE + CRAFT + EDIT + CHECK).encode()).hexdigest()[:8]
 SHAPE = schema(items=array(schema(id=STR, true_to_story=BOOL, fair=BOOL, gives_away=BOOL, nice=INT, reason=STR)))
 
 
@@ -39,10 +43,13 @@ def score(clues):
             "nice": round(sum(c["nice"] for c in clues) / n, 2)}
 
 
-def climb(llm, settings, news, days, log=print, path=None):
+def climb(llm, settings, news, days, log=print, path=None, start=None):
     """Returns what each tried step scored and cost, and the first one that is good enough. Saved after each step."""
     out = {"days": list(days), "judge": JUDGE, "bar": BAR, "steps": [], "use": None}
-    for name in CREATORS:
+    old = json.loads(path.read_text(encoding="utf-8")) if path and path.exists() else {"steps": []}
+    out["earlier"] = [s for s in old.get("earlier", []) + old["steps"] if s.get("wording") != WORDING]
+    names = list(CREATORS)
+    for name in names[names.index(start) if start else 0:]:
         log(f"Trying {name}: {CREATORS[name]['about']}")
         s = settings.with_creator(name)
         before, clues, notes, failed = getattr(llm, "worth", 0.0), [], [], ""
@@ -56,7 +63,7 @@ def climb(llm, settings, news, days, log=print, path=None):
         except (CannotBuild, NoAnswer) as e:
             failed = str(e)
         price = (getattr(llm, "worth", 0.0) - before) / max(len(made), 1)
-        row = {"creator": name, "about": CREATORS[name]["about"], "usd_per_puzzle": round(price, 4), "safety_nets": notes}
+        row = {"creator": name, "wording": WORDING, "about": CREATORS[name]["about"], "usd_per_puzzle": round(price, 4), "safety_nets": notes}
         if failed:
             row |= {"good_enough": False, "why_not": failed}
         else:

@@ -1,5 +1,6 @@
 """python -m unittest discover tests      (offline, a few seconds, no key)"""
 import json
+import re
 import sys
 import tempfile
 import unittest
@@ -10,7 +11,7 @@ from newscross import checker, demo, models, news, policy
 from newscross.beliefs import Beliefs, chance_on_target, count_distribution, features
 from newscross.coach import judge_rules, learn
 from newscross.config import PERSONAS, Settings
-from newscross.creator import CannotBuild, Creator, clue_problem, new_state
+from newscross.creator import CannotBuild, Creator, clue_problem, new_state, quoted, tidy
 from newscross.llm import NoAnswer, OpenAI, OutOfBudget, ask
 from newscross.loop import Run
 from newscross.player import Player, Referee, player_view
@@ -221,6 +222,34 @@ class SafetyNets(unittest.TestCase):
         self.assertIn("numbers only", entry["safety_nets"][-1])
 
 
+class Editing(unittest.TestCase):
+    """The clue editor may only make a clue better, never less true."""
+
+    def make(self, truth):
+        class Editor(demo.StandIn):
+            def creator_edits(self, system, user, salt):
+                return {"items": [{"id": i, "clue": f"Fresh wording number {i}."} for i in re.findall(r"### item (\d+)", user)]}
+
+            def creator_checks(self, system, user, salt):
+                out = super().creator_checks(system, user, salt)
+                for item, block in zip(out["items"], user.split("### item ")[1:]):
+                    if "Fresh wording" in block:
+                        item["facts"] = [{"fact": "it is fresh", "quote": truth}]
+                return out
+        return Creator(Editor(), settings(), new_state()).make(demo.news("d1"), "d1", "t", QUIET)
+
+    def test_an_edited_clue_is_used_and_its_draft_is_kept(self):
+        p, why = self.make("was the talk of the day")
+        self.assertTrue(all(w["clue"].startswith("Fresh wording") for w in p["words"]))
+        self.assertTrue(all(not w["draft"].startswith("Fresh") for w in why["words"].values()))
+
+    def test_an_edited_clue_that_the_story_does_not_prove_goes_back_to_its_draft(self):
+        p, why = self.make("")
+        self.assertFalse(any("Fresh" in w["clue"] for w in p["words"]))
+        self.assertEqual(len(why["rejected"]), 8)
+        self.assertIn("does not say", why["rejected"][0]["why"])
+
+
 class Policy(unittest.TestCase):
     """What a good and a bad result do."""
     GOOD, HARD = dict.fromkeys(PERSONAS, 5), dict.fromkeys(PERSONAS, 2)
@@ -278,6 +307,22 @@ class Words(unittest.TestCase):
         self.assertTrue(clue_problem("He bats for the team in blue", "BATS"))
         self.assertTrue(clue_problem("A budgetary plan for the coming year", "BUDGET"))
         self.assertFalse(clue_problem("Annual spending plan that raised school funding", "BUDGET"))
+
+    def test_half_a_name_is_not_a_clue(self):
+        self.assertTrue(clue_problem("Mathur took home the prize on a reality show", "MINI", "Mini Mathur"))
+        self.assertFalse(clue_problem("Host who took home the prize on a reality show", "MINI", "Mini Mathur"))
+        self.assertFalse(clue_problem("City that will host a chess event for three years", "CHENNAI", "Chennai"))
+
+    def test_clues_all_look_the_same(self):
+        self.assertEqual(tidy("Batter who scored 137 against South Africa?"), "Batter who scored 137 against South Africa")
+        self.assertEqual(tidy("Who scored 137 against South Africa?"), "Who scored 137 against South Africa?")
+        self.assertEqual(tidy("India\u2019s  \u201cnew\u201d captain."), "India's \"new\" captain")
+
+    def test_a_quote_must_come_from_the_story(self):
+        story = "Rahman said a good tune could calm an angry director."
+        self.assertTrue(quoted("a good tune could calm an angry director", story))
+        self.assertFalse(quoted("he won two Oscars", story))
+        self.assertFalse(quoted("", story))
 
     def test_story_parser(self):
         body = "Kohli\u2019s hundred lifted the side. " * 20

@@ -26,7 +26,9 @@ def main():
     ap.add_argument("--creator", choices=list(CREATORS), help="which models write and check, see config.py")
     ap.add_argument("--budget", type=float, help="most to spend on this command, in USD")
     ap.add_argument("--takes", type=int, default=3, help="plays per puzzle in compare")
+    ap.add_argument("--start", choices=list(CREATORS), help="models: begin the climb here instead of at the cheapest")
     a = ap.parse_args()
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")       # a Windows console may not be UTF-8
     s = Settings(creator=a.creator) if a.creator else Settings()
     if a.budget:
         s.budget_usd = a.budget
@@ -68,7 +70,7 @@ def main():
     try:
         if a.command == "models":
             from newscross import models
-            result = models.climb(run.llm, s, run.news, a.days or s.spare_days, path=ROOT / a.out / "models.json")
+            result = models.climb(run.llm, s, run.news, a.days or s.spare_days, path=ROOT / a.out / "models.json", start=a.start)
             print(f"\nUse: {result['use'] or 'none was good enough'}. This test cost ${run.llm.spent:.3f}.")
         elif a.command == "train":
             run.train(a.days or s.train_days)
