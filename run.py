@@ -1,0 +1,73 @@
+"""News crossword that learns.
+
+  python run.py train      the 5 rounds, each on a different day's news, no hands in between
+  python run.py final      3 puzzles from unseen days by the learned creator
+  python run.py compare    first creator against learned creator on the same unseen news
+  python run.py demo       the whole loop offline in seconds, made-up news, no key
+  python run.py simulate   test the learning step on many made-up runs, no key
+  python run.py news       only fetch the news of --days, to see that the sources work
+  python run.py check F    check puzzle files
+"""
+import argparse
+import json
+import shutil
+import sys
+from newscross.config import ROOT, Settings
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("command", choices=["train", "final", "compare", "demo", "simulate", "news", "check"])
+    ap.add_argument("files", nargs="*")
+    ap.add_argument("--days", nargs="+", help="news days as YYYY-MM-DD")
+    ap.add_argument("--out", default="results", help="folder for the results")
+    ap.add_argument("--budget", type=float, help="most to spend on this command, in USD")
+    ap.add_argument("--takes", type=int, default=3, help="plays per puzzle in compare")
+    a = ap.parse_args()
+    s = Settings()
+    if a.budget:
+        s.budget_usd = a.budget
+
+    if a.command == "check":
+        from newscross.checker import problems
+        bad = {f: problems(json.load(open(f, encoding="utf-8"))) for f in a.files}
+        for f, e in bad.items():
+            print("PASS" if not e else "FAIL", f, *e)
+        sys.exit(any(bad.values()))
+    from newscross.news import load_day
+    if a.command == "news":
+        for d in a.days or s.train_days:
+            for x in load_day(d, s.pool):
+                print(f"  {x['id']:>4} {x['topic']:16} {len(x['text']):5}  {x['paper']}: {x['title']}")
+        return
+    if a.command == "simulate":
+        from newscross.demo import simulate
+        s.layouts = 40
+        return simulate(s)
+    from newscross.loop import Run
+    if a.command == "demo":
+        from newscross.demo import StandIn, news
+        s.layouts = 150
+        out = ROOT / "runs" / "_demo"
+        shutil.rmtree(out, ignore_errors=True)
+        run = Run(out, s, StandIn("too easy"), news)
+        run.train(s.train_days)
+        run.final(s.final_days)
+        run.compare(s.final_days, a.takes)
+        print(f"\nDone. Results are in {out}")
+        return
+    from newscross.llm import OpenAI, OutOfBudget
+    run = Run(ROOT / a.out, s, OpenAI(s.budget_usd), lambda d: load_day(d, s.pool))
+    try:
+        if a.command == "train":
+            run.train(a.days or s.train_days)
+        elif a.command == "final":
+            run.final(a.days or s.final_days)
+        else:
+            run.compare(a.days or s.final_days, a.takes)
+    except OutOfBudget as e:
+        sys.exit(str(e))
+
+
+if __name__ == "__main__":
+    main()
