@@ -169,6 +169,8 @@ Everything from this run is kept as it was in [`results/first-run`](results/firs
 
 **Why there is one.** The first run showed a fault in how clues were made, not in how the creator learns. So one step was added before planning, the blind test described above, and the 5 rounds start again from zero with the same news. The learning itself is unchanged. 29 and 30 December were used to find the fault, so they no longer count as unseen. The fair test now uses 18, 19 and 21 December, which no version has touched.
 
+**The stop rule, set before the run.** Over the 5 rounds of the first run the readers landed 7 words away from the goal in total. If the second run isn't below 7, the change did not help, no more money goes into it, and that is the result.
+
 Its results will stand here, whatever they say.
 
 ## What is where
