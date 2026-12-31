@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Learning Crossword</title>
+<meta name="description" content="A news crossword whose creator learns from three readers.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23131a3a'/><path d='M7 13h18v6H7zM13 7h6v18h-6z' fill='%23ffd9a8'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="sky" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+<header class="top">
+  <a class="brand" href="#play"><span class="mark" aria-hidden="true"></span>The Learning Crossword</a>
+  <nav class="glass tabs" id="tabs" aria-label="Sections">
+    <a href="#play">Play</a><a href="#watch">Watch</a><a href="#learn">Learning</a><a href="#proof">Proof</a><a href="#how">How it works</a>
+  </nav>
+</header>
+<p class="ribbon" id="ribbon" hidden></p>
+
+<main>
+  <section id="play" class="view">
+    <div class="head">
+      <h1>Today's news, eight words</h1>
+      <p>Every clue and answer comes from one day's papers. Solve a word to see the story behind it.</p>
+    </div>
+    <div class="chips" id="playPick" role="group" aria-label="Choose a puzzle"></div>
+    <div class="playgrid">
+      <div class="glass board-card">
+        <div class="now" id="now" aria-live="polite"></div>
+        <div class="board" id="board"></div>
+        <input id="kb" class="kb" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" inputmode="text" aria-label="Type letters for the selected word">
+        <div class="row">
+          <button class="btn main" id="check">Check word</button>
+          <button class="btn" id="reveal">Show answer</button>
+          <button class="btn" id="clear">Start over</button>
+        </div>
+        <p class="status" id="playStatus" aria-live="polite"></p>
+      </div>
+      <div class="glass clues" id="clues"></div>
+    </div>
+  </section>
+
+  <section id="watch" class="view" hidden>
+    <div class="head">
+      <h1>Three readers, one puzzle</h1>
+      <p>Each reads the paper their own way, then plays from memory. They never see an answer, only right or wrong.</p>
+    </div>
+    <div class="chips" id="watchPick" role="group" aria-label="Choose a puzzle"></div>
+    <div class="glass player-bar">
+      <button class="btn main" id="playPause">Play</button>
+      <label class="slide"><span id="stepLabel">Move 0</span><input type="range" id="step" min="0" max="8" value="0"></label>
+    </div>
+    <div class="trio" id="trio"></div>
+  </section>
+
+  <section id="learn" class="view" hidden>
+    <div class="head">
+      <h1>What the creator learned</h1>
+      <p>After each round it studied the guesses, moved its beliefs and rewrote its own rules. Nobody edited anything in between.</p>
+    </div>
+    <div class="glass pad">
+      <h2>Words solved by each reader</h2>
+      <div class="legend" id="legend"></div>
+      <div class="chart" id="chart"></div>
+      <details><summary>Show as a table</summary><div id="chartTable" class="scroll"></div></details>
+    </div>
+    <div class="chips" id="roundPick" role="group" aria-label="Choose a round"></div>
+    <div class="two">
+      <div class="glass pad" id="roundCard"></div>
+      <div class="glass pad" id="beliefs"></div>
+    </div>
+    <div class="glass pad" id="rules"></div>
+  </section>
+
+  <section id="proof" class="view" hidden>
+    <div class="head">
+      <h1>Is the improvement real?</h1>
+      <p>Rounds use different news, so a better score could be luck. Here the untouched first creator and the learned one work from the same unseen days, for the same readers.</p>
+    </div>
+    <div id="proofBody"></div>
+  </section>
+
+  <section id="how" class="view" hidden>
+    <div class="head"><h1>How it works</h1><p>The language model writes. Plain code decides, checks and measures.</p></div>
+    <ol class="steps">
+      <li class="glass"><b>Read</b><span>Code collects one day's stories and keeps only those the page itself dates to that day.</span></li>
+      <li class="glass"><b>Propose</b><span>The creator model offers words, each with three clues and the sentence that proves it. Code throws out anything not literally in the story.</span></li>
+      <li class="glass"><b>Plan</b><span>Code builds hundreds of legal grids and picks the words and clue levels most likely to give every reader 5 or 6.</span></li>
+      <li class="glass"><b>Check</b><span>Each chosen clue is checked against its story. A failed clue is banned and the plan is made again.</span></li>
+      <li class="glass"><b>Play</b><span>A different, smaller model reads as each persona, puts the paper away and plays from memory. A code referee holds the answers.</span></li>
+      <li class="glass"><b>Learn</b><span>Beliefs are fitted again on every solve and miss. New clue rules must say what they will change, and are dropped if they do not.</span></li>
+    </ol>
+    <div class="glass pad" id="cost"></div>
+  </section>
+</main>
+<div class="tip glass" id="tip" hidden></div>
+<script src="demo.js"></script>
+<script src="data.js" onerror="void 0"></script>
+<script src="app.js"></script>
+</body>
+</html>

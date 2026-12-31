@@ -41,5 +41,6 @@ def export_web(folder, target=None):
         "compare": _read(folder / "compare" / "summary.json"), "cost": _read(folder / "cost.json"),
     }
     target = Path(target or (folder / "web-data.js" if data["demo"] else ROOT / "web" / "data.js"))
-    target.write_text("window.NEWSCROSS = " + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + ";\n", encoding="utf-8")
+    name = "NEWSCROSS_DEMO" if data["demo"] else "NEWSCROSS"
+    target.write_text(f"window.{name} = " + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + ";\n", encoding="utf-8")
     return target
