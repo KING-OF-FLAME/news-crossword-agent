@@ -140,6 +140,8 @@
   function startPuzzle(i) {
     const p = puzzles[i].puzzle;
     Object.assign(G, { i, p, plays: puzzles[i].plays, letters: {}, solved: new Set(), shown: new Set(), given: new Set(), word: p.words[0], pos: 0, cells: {} });
+    Object.assign(G, { helped: new Set(), turns: 0, time: 0, running: false, over: false });
+    $("#clock").textContent = "0:00"; $("#toolStatus").textContent = "";
     const nums = Object.fromEntries(p.words.map(w => [key(w.row - 1, w.col - 1), parseInt(w.id)])), board = $("#board");
     board.replaceChildren(...p.grid.flatMap((row, r) => [...row].map((ch, c) => {
       if (ch === "#") return el("div", { className: "cell" });
@@ -148,7 +150,7 @@
       return G.cells[key(r, c)] = n;
     })));
     $("#playStatus").textContent = "Tap a clue or a square and type.";
-    draw();
+    draw(); drawRace();
   }
   const done = w => G.solved.has(w.id) || G.shown.has(w.id);
   const isLocked = k => G.given.has(k) || G.p.words.some(w => done(w) && keysOf(w).includes(k));
@@ -180,10 +182,37 @@
         if (!done(w)) return [b];
         const got = G.plays.filter(x => x.moves.some(m => m.word === w.id && m.right)).map(x => x.persona);
         return [b, el("div", { className: "cut" }, D.demo ? el("b", { textContent: w.source.title }) : el("a", { href: w.source.url, target: "_blank", rel: "noopener", textContent: w.source.title }),
-          el("p", {}, got.length ? got.map(k => el("span", { className: "lit-" + k }, el("i", { className: "dot" }), P[k].name + " got it")) : "None of the three readers got this one."))];
+          why(w), el("p", {}, got.length ? got.map(k => el("span", { className: "lit-" + k }, el("i", { className: "dot" }), P[k].name + " got it")) : "None of the three readers got this one."))];
       }))));
   }
+  /* why the creator chose this clue, and whether its bet on each reader came true */
+  function why(w) {
+    const k = puzzles[G.i].why.words[w.id];
+    const lines = WHO.map(p => { const hit = G.plays.find(x => x.persona === p).moves.some(m => m.word === w.id && m.right); return el("li", { className: "lit-" + p }, el("i", { className: "dot" }), `${P[p].name}: ${pct(k.expected[p])} likely, ${hit ? "got it" : "missed it"}`); });
+    return el("details", { open: G.openWhy === w.id, ontoggle: e => { if (e.target.open) G.openWhy = w.id; else if (G.openWhy === w.id) G.openWhy = null; } }, el("summary", { textContent: "Why this clue?" }),
+      el("div", { textContent: `The creator picked its ${k.level} clue. The word was ${k.in_headline ? "in a headline that day" : "only inside the story"} and crosses ${k.crossings} other ${k.crossings === 1 ? "word" : "words"}. Its bet before anyone played:` }), el("ul", {}, lines));
+  }
+
+  /* race: every time you finish or miss a word, the reader makes their next real move from the recorded play */
+  const rival = () => G.plays.find(x => x.persona === $("#rival").value);
+  function drawRace(note) {
+    const r = rival(), box = $("#race");
+    if (!r) return box.replaceChildren(el("span", { textContent: "Pick a reader to play against. They move when you do." }));
+    const past = r.moves.slice(0, G.turns), n = past.filter(m => m.right).length, last = past[past.length - 1];
+    const row = (name, k, cls) => { const d = el("div", { className: cls }, el("span", { textContent: name }), el("div", { className: "pips" }, Array.from({ length: 8 }, (_, i) => el("i", { className: i < k ? "x" : "" }))), el("b", { textContent: k })); return d; };
+    box.replaceChildren(row("You", G.solved.size, "you"), row(P[r.persona].name, n, "lit-" + r.persona),
+      el("span", { textContent: G.over ? (G.solved.size > r.words_solved ? "You won." : G.solved.size < r.words_solved ? `${P[r.persona].name} won.` : "A draw.") : !last ? "Your move." : G.turns >= r.moves.length ? (r.gave_up ? "They gave up." : "They are done.") : `${last.word}: they ${last.right ? "got it" : "missed"}.` }));
+  }
+  const clock = s => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
+  setInterval(() => { if (G.running && !document.hidden) $("#clock").textContent = clock(++G.time); }, 1000);
+  function turn() {
+    G.turns++;
+    if (G.p.words.every(done)) { G.over = true; G.running = false; const r = rival(); if (r) G.turns = r.moves.length; }
+    drawRace();
+  }
+
   function type(ch) {
+    if (!G.over) G.running = true;
     const ks = keysOf(G.word);
     if (!isLocked(ks[G.pos])) G.letters[ks[G.pos]] = ch;
     if (G.pos < ks.length - 1) G.pos++;
@@ -201,11 +230,13 @@
     if (got === w.answer) { if (!done(w)) G.solved.add(w.id); finishWord(`${w.answer} is right.`); }
     else if (!quiet) {
       $("#playStatus").textContent = got.length < w.answer.length ? "Some letters are still missing." : "Not this one. Look at the clue again.";
+      if (got.length === w.answer.length) turn();
       ks.forEach(k => { const n = G.cells[k]; if (!isLocked(k)) { n.classList.add("no"); setTimeout(() => n.classList.remove("no"), 500); } });
     } else $("#playStatus").textContent = "All filled in, but it is not the answer yet.";
   }
   function finishWord(msg) {
     G.p.words.forEach(w => { if (!done(w) && keysOf(w).every((k, i) => G.letters[k] === w.answer[i])) G.solved.add(w.id); }); // crossings can complete a word
+    turn();
     const left = G.p.words.filter(w => !done(w));
     if (left.length) { $("#playStatus").textContent = `${msg} ${left.length} to go.`; G.word = left[0]; G.pos = firstGap(left[0]); }
     else $("#playStatus").textContent = `Finished. You solved ${G.solved.size} of 8. ` + G.plays.map(x => `${P[x.persona].name}: ${x.words_solved}`).join(", ") + ".";
@@ -230,13 +261,40 @@
   $("#hint").onclick = () => {
     const w = G.word, ks = keysOf(w), i = ks.findIndex((k, j) => G.letters[k] !== w.answer[j]);
     if (i < 0) return;
-    G.letters[ks[i]] = w.answer[i]; G.given.add(ks[i]); G.pos = Math.min(ks.length - 1, i + 1); draw();
+    G.letters[ks[i]] = w.answer[i]; G.given.add(ks[i]); G.helped.add(w.id); if (!G.over) G.running = true; G.pos = Math.min(ks.length - 1, i + 1); draw();
     $("#playStatus").textContent = `Letter ${i + 1} is ${w.answer[i]}.`;
     if (ks.every((k, j) => G.letters[k] === w.answer[j])) checkWord(true);
     focus();
   };
   $("#reveal").onclick = () => { const w = G.word; if (done(w)) return; G.shown.add(w.id); keysOf(w).forEach((k, i) => G.letters[k] = w.answer[i]); finishWord(`The answer was ${w.answer}.`); };
   $("#clear").onclick = () => startPuzzle(G.i);
+  $("#rival").append(el("option", { value: "", textContent: "nobody" }), ...WHO.map(k => el("option", { value: k, textContent: P[k].name })));
+  $("#rival").onchange = () => startPuzzle(G.i);
+
+  const say = t => $("#toolStatus").textContent = t;
+  $("#share").onclick = async () => {
+    const left = G.p.words.filter(w => !done(w)).length;
+    if (left) return say(`Finish the puzzle first. ${left} to go.`);
+    const marks = G.p.words.map(w => G.shown.has(w.id) ? "⬜" : G.helped.has(w.id) ? "🟨" : "🟩").join(""), site = /^https?:/.test(location.href) ? "\n" + location.origin + location.pathname : "";
+    const text = `News crossword, ${day(G.p.news_date)}\n${marks} ${G.solved.size} of 8 in ${clock(G.time)}\n${G.plays.map(x => `${P[x.persona].name} ${x.words_solved}`).join(", ")}${site}`;
+    try {
+      if (navigator.share && matchMedia("(pointer: coarse)").matches) { await navigator.share({ text }); return say("Shared."); }
+      await navigator.clipboard.writeText(text); say("Copied. Paste it anywhere. It gives no answers away.");
+    } catch (e) { if (e && e.name === "AbortError") return say(""); $("#toolStatus").replaceChildren("Copy this: ", el("textarea", { value: text, readOnly: true, rows: 5, ariaLabel: "Your result", onfocus: ev => ev.target.select() })); }
+  };
+  $("#save").onclick = () => {
+    const a = el("a", { href: URL.createObjectURL(new Blob([JSON.stringify(G.p, null, 1)], { type: "application/json" })), download: G.p.puzzle_id + ".json" });
+    document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+    say(`${G.p.puzzle_id}.json has the answers and how each reader played.`);
+  };
+  function sheet() {
+    const nums = Object.fromEntries(G.p.words.map(w => [key(w.row - 1, w.col - 1), parseInt(w.id)]));
+    $("#printed").replaceChildren(el("h1", { textContent: "News crossword" }), el("p", { textContent: `Every answer was in the news of ${day(G.p.news_date)}.` + (D.demo ? " Demo puzzle, the news is made up." : "") }),
+      el("div", { className: "pgrid" }, G.p.grid.flatMap((row, r) => [...row].map((ch, c) => el("div", { className: ch === "#" ? "" : "on", textContent: ch === "#" ? "" : nums[key(r, c)] || "" })))),
+      el("div", { className: "pclues" }, ["across", "down"].map(d => el("div", {}, el("h2", { textContent: d === "across" ? "Across" : "Down" }), G.p.words.filter(w => w.direction === d).map(w => el("p", {}, el("b", { textContent: parseInt(w.id) + " " }), `${w.clue} (${w.answer.length})`))))));
+  }
+  addEventListener("beforeprint", sheet);
+  $("#print").onclick = () => { sheet(); window.print(); };
 
   /* ---------- the three readers ---------- */
   const W = { t: null };
@@ -312,7 +370,10 @@
     const e = D.log[round]; if (!e) return;
     const pick = el("select", { id: "roundPick", ariaLabel: "Choose a round", onchange: ev => { round = +ev.target.value; drawChart(); drawRound(); } }, D.log.map((l, i) => el("option", { value: i, textContent: `Round ${l.round}`, selected: i === round })));
     const list = xs => el("ul", {}, xs.map(t => el("li", { textContent: human(t) })));
-    $("#roundCard").replaceChildren(el("h3", { textContent: `Its notes after the news of ${short(e.news_date)}` }), pick, el("h4", { textContent: "What it saw" }), list(e.diagnosis), el("h4", { textContent: "What it changed" }), e.changes.length ? list(e.changes) : el("p", { textContent: "Nothing this time." }));
+    $("#roundCard").replaceChildren(...[el("h3", { textContent: `Its notes after the news of ${short(e.news_date)}` }), pick, el("h4", { textContent: "What it saw" }), list(e.diagnosis), el("h4", { textContent: "What it changed" }), list(e.changes),
+      e.refused && e.refused.length ? [el("h4", { textContent: "What it chose not to change" }), list(e.refused)] : null,
+      e.last_change ? [el("h4", { textContent: `Did the change after round ${e.round - 1} help?` }), el("p", { textContent: { better: "Yes. It predicted this round better than the version before it, so it stays.", worse: "No. It predicted this round worse than the version before it, so the creator went back and took a smaller step.", "too close to call": "Too close to call on 24 guesses, so it stays and the creator keeps learning." }[e.last_change.verdict] })] : null,
+      e.safety_nets && e.safety_nets.length ? [el("h4", { textContent: "Safety nets it needed" }), list(e.safety_nets)] : null].flat().filter(Boolean));
     $("#beliefs").replaceChildren(el("h3", { textContent: "How likely a reader is to get a word" }), el("p", { textContent: "This is what the creator believes, and what it plans every puzzle with. The black line marks where the belief stood before this round." }),
       el("div", { className: "bel" }, Object.entries(KINDS).map(([k, t]) => el("div", {}, el("h4", { textContent: t }), ["easy", "medium", "hard"].map(l => {
         const v = e.beliefs_after[`${k}, ${l} clue`], b = e.beliefs_before[`${k}, ${l} clue`], i = el("i"), u = el("u");

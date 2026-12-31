@@ -1,5 +1,6 @@
 """Writes the improvement log and the data file for the web page. Facts only, straight from the run."""
 import json
+import re
 from pathlib import Path
 from .config import PERSONAS, ROOT
 
@@ -47,6 +48,7 @@ def export_web(folder, target=None):
         "rules": (_read(states[-1]) or {}).get("rules", []) if states else [],
         "retired": (_read(states[-1]) or {}).get("retired_rules", []) if states else [],
         "compare": _read(folder / "compare" / "summary.json"), "cost": _read(folder / "cost.json"),
+        "setup": _read(folder / "setup.json"), "models": _read(folder / "models.json"),
     }
     target = Path(target or (folder / "web-data.js" if folder.name.startswith("_") else ROOT / "web" / "data.js"))
     name = "NEWSCROSS_DEMO" if data["demo"] else "NEWSCROSS"
@@ -54,16 +56,25 @@ def export_web(folder, target=None):
     return target
 
 
-def one_page(target, data=None):
-    """The whole web page in a single file, ready to put on any website. Uses the real run if there is one."""
-    web = ROOT / "web"
-    read = lambda name: (web / name).read_text(encoding="utf-8")
-    data = Path(data or web / "data.js")
-    page = read("index.html").replace('<link rel="stylesheet" href="style.css">', "<style>\n" + read("style.css") + "</style>")
-    page = page.replace('<script src="data.js" onerror="void 0"></script>\n', "")
-    page = page.replace('<script src="demo.js"></script>', "<script>\n" + (data.read_text(encoding="utf-8") if data.exists() else read("demo.js")) + "</script>")
-    page = page.replace('<script src="app.js"></script>', "<script>\n" + read("app.js") + "</script>")
-    target = Path(target)
-    target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_text(page, encoding="utf-8")
-    return target
+def website(folder, data=None):
+    """Both web pages, each a single file with everything inside: a folder to put on any website as it is.
+    Uses the real run if there is one, otherwise the demo."""
+    web, folder = ROOT / "web", Path(folder)
+    real = Path(data or web / "data.js")
+    for name in ("index.html", "trust/index.html"):
+        page = web / name
+
+        def inside(m):
+            path = (page.parent / m[1]).resolve()
+            if path.name == "data.js":
+                return ""
+            if path.name == "demo.js" and real.exists():
+                path = real
+            text = path.read_text(encoding="utf-8")
+            return f"<style>\n{text}</style>" if path.suffix == ".css" else f"<script>\n{text}</script>"
+        out = re.sub(r'<script src="([^":]+)"[^>]*></script>|<link rel="stylesheet" href="([^":]+)">',
+                     lambda m: inside(m if m[1] else (m[0], m[2])), page.read_text(encoding="utf-8"))
+        target = folder / name
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(out, encoding="utf-8")
+    return folder

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How the crossword works</title>
+<meta name="description" content="The whole system behind The Learning Crossword, step by step: what runs where, who sees what, and the brief's rules checked in your browser.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Schibsted+Grotesk:wght@400..900&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="trust.css">
+</head>
+<body>
+<script src="../art.js"></script>
+<div class="band hero thero">
+  <div class="sun" aria-hidden="true"></div>
+  <header class="top"><b>The Learning Crossword</b>
+    <nav aria-label="Sections"><a href="../index.html">Crossword</a><a href="#steps">Steps</a><a href="#nets">If it fails</a><a href="#signals">Good or bad</a><a href="#why">Why this way</a><a href="#stack">Front and back</a><a href="#checks">Checks</a></nav></header>
+  <p class="demo" id="demoNote" hidden></p>
+  <div class="say wide"><h1>Nothing hidden: the whole system, step by step</h1>
+    <p>New here? Read the yellow note first. Then follow one day's news from the paper to your screen.</p></div>
+  <article class="notes plain"><h2>In plain words</h2>
+    <p>A newspaper prints a crossword every day. Too hard, and people give up. Too easy, and they get bored.</p>
+    <p>Here an AI writes that crossword from the day's news. Three AI readers try it: one loves sport, one loves films and music, one follows current affairs.</p>
+    <p>Then the writer looks at who got what, and makes the next one easier or harder. It has done its job when each reader gets 5 or 6 of the 8 words.</p></article>
+</div>
+
+<section class="band tsteps" id="steps">
+  <svg class="obj b-pencil" aria-hidden="true"><use href="#pencil"/></svg>
+  <div class="tour">
+    <div class="mapwrap"><div class="glass map" id="map">
+      <svg class="wires" id="wires" aria-hidden="true"></svg>
+      <div class="zone z-out"><h3>Outside</h3><div class="node" data-n="papers"><b>Newspapers</b><span>Public archive pages</span></div><div class="node ai" data-n="openai"><b>OpenAI API</b><span>Two models</span></div></div>
+      <div class="zone z-pc"><h3>The back: Python on the author's computer</h3>
+        <div class="node" data-n="reader"><b>News reader</b><span>news.py</span></div><div class="node ai" data-n="creator"><b>Creator</b><span>creator.py</span></div>
+        <div class="node" data-n="planner"><b>Planner</b><span>grid.py, beliefs.py</span></div><div class="node ai" data-n="player"><b>Player</b><span>player.py</span></div>
+        <div class="node" data-n="referee"><b>Referee</b><span>player.py</span></div><div class="node ai" data-n="coach"><b>Coach</b><span>coach.py</span></div>
+        <div class="node wide" data-n="files"><b>Results on disk</b><span>puzzles, log, comparison</span></div></div>
+      <div class="zone z-web"><h3>The front: this website</h3><div class="node" data-n="page"><b>The page</b><span>HTML, CSS, JavaScript</span></div><div class="node" data-n="you"><b>You</b><span>Your browser</span></div></div>
+    </div>
+    <div class="pilot"><button class="btn" id="prev" type="button">Back</button><p id="where" aria-live="polite"></p><button class="btn main" id="next" type="button">Next step</button></div></div>
+    <ol class="stops" id="stops"></ol>
+  </div>
+</section>
+
+<section class="band" id="nets"><div class="sun" aria-hidden="true"></div>
+  <div class="head"><h2>When something fails</h2><p>Every failure has a next step, written in code and tested. Whenever one is needed, the log says so. None of them invents a result.</p></div>
+  <ol class="nets" id="netList"></ol>
+</section>
+
+<section class="band" id="signals">
+  <div class="head"><h2>What a good or bad result does</h2><p>Set a score for one reader and see what the creator would do. These are the same rules the code follows.</p></div>
+  <div class="chartspot"><div class="under" aria-hidden="true"><svg viewBox="0 0 160 90" preserveAspectRatio="xMidYMid slice"><use href="#pic-sports"/></svg><svg viewBox="0 0 160 90" preserveAspectRatio="xMidYMid slice"><use href="#pic-entertainment"/></svg><svg viewBox="0 0 160 90" preserveAspectRatio="xMidYMid slice"><use href="#pic-current_affairs"/></svg></div>
+  <div class="glass pad try">
+    <div><label for="score">Words this reader solved: <output id="scoreOut">4</output> of 8</label><input type="range" id="score" min="0" max="8" value="4"><div class="pips big8" id="scorePips"></div></div>
+    <div id="scoreSays" aria-live="polite"></div>
+  </div></div>
+  <div class="glass pad second"><h3>And if a change makes things worse?</h3>
+    <p>Two scores from different days can't be compared, because the news differs and one round is only 24 yes-or-no results. So each round is also an exam for the last change. The version before it and the version after it both say how likely each of the 24 results was. The one that came closer wins.</p>
+    <ul class="exam"><li><b>Closer than before</b>The change stays.</li><li><b>Clearly worse</b>The creator goes back to the older version and takes half the step from there.</li><li><b>Too close to call</b>The change stays, and it learns on.</li></ul>
+    <p id="examRun"></p></div>
+</section>
+
+<section class="band" id="why"><article class="sheet"><h2>Why it is built this way</h2>
+  <p>The problem is small and strict: 5 rounds, 24 results in each. So the ideas that learn from little data were taken, and the ones that need hundreds of trial runs were left out.</p>
+  <h3>Taken</h3><div class="scroll"><table class="pick2" id="taken"></table></div>
+  <h3>Left out</h3><div class="scroll"><table class="pick2" id="left"></table></div>
+  <h3>Which AI model, and why</h3><div id="models"></div></article>
+</section>
+
+<section class="band" id="stack">
+  <svg class="obj b-chai" aria-hidden="true"><use href="#chai"/></svg>
+  <div class="head"><h2>Front and back</h2><p>The back works before you arrive and then stops. The front only shows what it left behind, so there is nothing to log in to and nothing to break.</p></div>
+  <div class="sides">
+    <div class="glass pad"><h3>The front, in your browser</h3><dl id="front"></dl></div>
+    <div class="glass pad"><h3>The back, on the author's computer</h3><dl id="back"></dl></div>
+  </div>
+</section>
+
+<section class="band" id="sees"><div class="sun" aria-hidden="true"></div>
+  <article class="sheet"><h2>Who sees what</h2>
+    <p>A test means little if the player can peek. So each part gets only what it needs, and the code that holds the answers has no AI in it.</p>
+    <div class="scroll"><table class="see" id="see"></table></div>
+    <p>The player can still know things from its own training, as a well-read person would. It can't remember an earlier puzzle: every game starts from a blank page.</p></article>
+</section>
+
+<section class="band" id="checks">
+  <svg class="obj b-specs" aria-hidden="true"><use href="#specs"/></svg>
+  <div class="head"><h2>The rules, checked in front of you</h2><p id="checkSum"></p></div>
+  <div class="glass pad"><h3>Every puzzle</h3><div class="scroll"><table class="ticks" id="ticks"></table></div></div>
+  <div class="glass pad second"><h3>The whole run</h3><ul class="runs" id="runs"></ul></div>
+</section>
+
+<section class="band" id="limits">
+  <article class="notes honest"><h3>What this does not prove</h3>
+    <ul><li>The readers are AI. They don't get tired, distracted or bored, and they may know words from training that a real fan would not.</li>
+      <li>They forget only what they are told to forget. A real reader's memory is messier.</li>
+      <li>A miss costs them nothing but a turn. People also give up because a clue annoys them.</li>
+      <li>5 rounds are few. That is why the fair test uses the same unseen news for the first and the learned creator.</li></ul></article>
+  <p class="more"><a class="btn main" href="../index.html#play">Play a puzzle</a> <a class="btn" href="https://github.com/KING-OF-FLAME/news-crossword-agent" target="_blank" rel="noopener">Read the code</a></p>
+</section>
+<script src="../demo.js"></script>
+<script src="../data.js" onerror="void 0"></script>
+<script src="../checks.js"></script>
+<script src="trust.js"></script>
+</body>
+</html>

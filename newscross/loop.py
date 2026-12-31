@@ -51,6 +51,9 @@ class Run:
     def train(self, days):
         state, entries = new_state(), []
         save(self.dir / "creator" / "v0.json", state)
+        save(self.dir / "setup.json", {k: getattr(self.s, k) for k in (
+            "creator", "creator_model", "creator_effort", "checker_model", "checker_effort", "creator_backup",
+            "player_model", "player_effort", "layouts", "max_rules")})
         for n, day in enumerate(days, 1):
             self.log(f"Round {n} of {len(days)}: news of {day}, player {FINGERPRINT}")
             puzzle, why, plays = self.make_and_play(state, day, f"round-{n}")

@@ -126,7 +126,8 @@ select{min-height:46px;max-width:100%;padding:0 38px 0 14px;border-radius:12px;b
 .big .no{background:#ffd9d4;color:var(--red)}
 .kb:focus-visible{outline:0}
 .status{margin-top:14px;font-weight:550;min-height:3em}
-.clues{align-content:start;padding:clamp(16px,2vw,26px) clamp(12px,2vw,26px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 26px}
+.cluebox{display:flex;flex-direction:column;padding:clamp(16px,2vw,26px) clamp(12px,2vw,26px)}.cluebox .row{margin-top:auto;padding-top:20px}.cluebox .status{min-height:1.5em}
+.clues{align-content:start;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 26px}
 .clues h3,.learned h3,.sheet h3{font-weight:780;font-size:19px;margin:0 8px 6px}
 .clue{display:grid;grid-template-columns:1.5em 1fr;gap:6px;width:100%;min-height:44px;padding:9px 8px;border:0;background:none;border-radius:10px;text-align:left;cursor:pointer;font:450 18px/1.28 var(--read)}
 .clue b{font:750 16px/1.4 var(--ui)}.clue i{font:14px var(--ui);color:var(--ink2)}
@@ -136,6 +137,14 @@ select{min-height:46px;max-width:100%;padding:0 38px 0 14px;border-radius:12px;b
 .cut a{color:inherit;text-decoration-color:#9fb2b2;text-underline-offset:3px}
 .cut p{display:flex;flex-wrap:wrap;gap:3px 12px;margin-top:7px;font:500 13px/1.4 var(--ui)}
 .dot{display:inline-block;width:11px;height:11px;border-radius:4px;background:var(--c);margin-right:6px}
+
+.cut summary{min-height:36px;font:600 14px var(--ui)}.cut details{margin:4px 0 0;font:500 14px/1.45 var(--ui)}.cut li{margin-top:4px}
+textarea{display:block;width:100%;margin-top:8px;padding:10px;border-radius:10px;border:1px solid #9fb2b2;font:15px/1.4 var(--ui)}
+.racebar{flex-wrap:wrap;gap:12px 26px}.race{flex:1;display:flex;flex-wrap:wrap;gap:8px 26px;align-items:center;font-weight:600}
+.race>div{display:flex;gap:10px;align-items:center}.race .pips i{width:14px}.race b{font-weight:800;font-size:19px}.you{--c:#0a7466}
+.race .pips i:nth-child(n),.race .pips i.x:nth-child(n){box-shadow:inset 0 0 0 1.5px rgba(11,60,68,.4)}.race .pips i.x:nth-child(n){box-shadow:none}
+.clock{font-weight:850;font-size:28px;font-variant-numeric:tabular-nums;min-width:3em;text-align:right}
+.more{margin-top:34px!important}
 
 /* watch */
 .deck{display:flex;gap:20px;align-items:center;padding:14px 20px;margin-bottom:18px!important}
@@ -232,4 +241,9 @@ th,td{padding:8px 10px 8px 0;text-align:left;border-bottom:1px solid rgba(11,60,
   .arm{grid-template-columns:minmax(0,1fr);gap:0}.arm>div:first-child{padding:14px 0 0}.cols9 i{width:12px;height:12px}.cols9{min-height:90px}
   .band>.obj{scale:.46}
 }
+.printed{display:none}
+@media print{body{background:#fff}body>*{display:none!important}body>.printed{display:block!important;color:#000;font:15px/1.45 var(--read)}
+  .printed h1{font:700 34px/1 var(--read);letter-spacing:-.01em}.printed>p{margin:8px 0 18px}
+  .pgrid{display:grid;grid-template-columns:repeat(9,13mm);margin-bottom:22px}.pgrid div{height:13mm;margin:-.5px;font:9px var(--ui);padding:2px}.pgrid .on{border:1.2px solid #000}
+  .pclues{display:grid;grid-template-columns:1fr 1fr;gap:24px}.pclues h2{font:700 18px var(--read);margin-bottom:6px}.pclues p{margin-bottom:6px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
