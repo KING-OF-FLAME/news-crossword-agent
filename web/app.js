@@ -38,7 +38,7 @@
     ...D.rounds.map((x, i) => ({ ...x, label: `Round ${i + 1}, news of ${short(x.puzzle.news_date)}` })),
   ];
   if (!puzzles.length) return;
-  if (D.demo) { $("#demoNote").hidden = false; $("#demoNote").textContent = "This is a trial run. The news is made up and the readers are simple stand-ins, so the page can be tried before the real run."; }
+  if (D.demo) { $("#demoNote").hidden = false; $("#demoNote").textContent = "Demo data: the news here is made up and the readers are simple stand-ins. Real results come next."; }
 
   /* ---------- opening scene: one real round, told in four steps ---------- */
   (() => {
@@ -179,7 +179,7 @@
         b.setAttribute("aria-pressed", w === G.word);
         if (!done(w)) return [b];
         const got = G.plays.filter(x => x.moves.some(m => m.word === w.id && m.right)).map(x => x.persona);
-        return [b, el("div", { className: "cut" }, el("a", { href: w.source.url, target: "_blank", rel: "noopener", textContent: w.source.title }),
+        return [b, el("div", { className: "cut" }, D.demo ? el("b", { textContent: w.source.title }) : el("a", { href: w.source.url, target: "_blank", rel: "noopener", textContent: w.source.title }),
           el("p", {}, got.length ? got.map(k => el("span", { className: "lit-" + k }, el("i", { className: "dot" }), P[k].name + " got it")) : "None of the three readers got this one."))];
       }))));
   }

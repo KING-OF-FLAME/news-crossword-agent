@@ -6,6 +6,7 @@
   python run.py demo       the whole loop offline in seconds, made-up news, no key
   python run.py simulate   test the learning step on many made-up runs, no key
   python run.py news       only fetch the news of --days, to see that the sources work
+  python run.py page       the web page as one file, ready to put on a website
   python run.py check F    check puzzle files
 """
 import argparse
@@ -17,7 +18,7 @@ from newscross.config import ROOT, Settings
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("command", choices=["train", "final", "compare", "demo", "simulate", "news", "check"])
+    ap.add_argument("command", choices=["train", "final", "compare", "demo", "simulate", "news", "check", "page"])
     ap.add_argument("files", nargs="*")
     ap.add_argument("--days", nargs="+", help="news days as YYYY-MM-DD")
     ap.add_argument("--out", default="results", help="folder for the results")
@@ -34,6 +35,10 @@ def main():
         for f, e in bad.items():
             print("PASS" if not e else "FAIL", f, *e)
         sys.exit(any(bad.values()))
+    if a.command == "page":
+        from newscross.report import one_page
+        print("Wrote", one_page(ROOT / "runs" / "_page" / "index.html"))
+        return
     from newscross.news import load_day
     if a.command == "news":
         for d in a.days or s.train_days:

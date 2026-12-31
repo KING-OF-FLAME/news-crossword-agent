@@ -155,6 +155,14 @@ class Words(unittest.TestCase):
         self.assertEqual((title, day), ("Kohli & co win", "2026-12-29"))     # 1:40 AM next day in India
         self.assertIn("KOHLI", news.words_in(text))
 
+    def test_dates_as_papers_write_them(self):
+        for text in ("2026-12-22T23:50:00+05:30", "2026-12-22T18:20:00Z", "Dec 22, 2026, 23:50 IST", "December 22, 2026 11:50 PM IST"):
+            t = news.when_published(text)
+            self.assertEqual((t.date().isoformat(), t.hour, t.minute), ("2026-12-22", 23, 50), text)
+        self.assertIsNone(news.when_published("yesterday"))
+        with self.assertRaises(ValueError):
+            news.parse_story("https://x/y", "<p>" + "No date here. " * 60 + "</p>")
+
     def test_topics_and_skips(self):
         self.assertEqual(news.topic_of("https://a.com/article/sports/cricket/kohli-hits-ton-123/"), "sports")
         self.assertEqual(news.topic_of("https://a.com/article/entertainment/bollywood/x-1/"), "entertainment")

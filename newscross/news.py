@@ -108,6 +108,25 @@ def clean(text):
     return re.sub(r"\s+", " ", text).strip()
 
 
+def when_published(text):
+    """A page's own date and time, in India. Papers write it as 2026-12-22T10:20:00+05:30 or Dec 22, 2026, 10:20 IST."""
+    text = clean(text).replace("Z", "+00:00") if re.match(r"\d{4}-", clean(text)) else clean(text)
+    try:
+        t = datetime.fromisoformat(text)
+    except ValueError:
+        t = None
+        short = re.sub(r"\s+", " ", re.sub(r"\(?\bIST\b\)?|,|\bat\b", " ", text)).strip()
+        for shape in ("%b %d %Y %H:%M", "%b %d %Y %I:%M %p", "%B %d %Y %H:%M", "%B %d %Y %I:%M %p", "%d %b %Y %H:%M", "%d %B %Y %H:%M"):
+            try:
+                t = datetime.strptime(short, shape)
+                break
+            except ValueError:
+                pass
+        if t is None:
+            return None
+    return t.replace(tzinfo=IST) if t.tzinfo is None else t.astimezone(IST)
+
+
 def parse_story(url, page):
     """(title, date in India, text) or None."""
     title = when = body = ""
@@ -123,12 +142,16 @@ def parse_story(url, page):
     if not title:
         m = re.search(r'<meta[^>]+property="og:title"[^>]+content="([^"]+)"', page)
         title = clean(m.group(1)) if m else ""
-    try:
-        t = datetime.fromisoformat(when.replace("Z", "+00:00").strip())
-        t = t.replace(tzinfo=IST) if t.tzinfo is None else t.astimezone(IST)
-    except ValueError:
-        return None
-    return (title, t.date().isoformat(), body) if title and len(body) >= 400 else None
+    if not when:
+        m = (re.search(r'<meta[^>]+(?:property|name|itemprop)="(?:article:published_time|datePublished|publish-date)"[^>]+content="([^"]+)"', page)
+             or re.search(r'<meta[^>]+content="([^"]+)"[^>]+(?:property|name|itemprop)="(?:article:published_time|datePublished|publish-date)"', page))
+        when = m.group(1) if m else ""
+    t = when_published(when)
+    if t is None:
+        raise ValueError("no date on the page" if not when else "date not understood: " + clean(when)[:40])
+    if not title or len(body) < 400:
+        raise ValueError("no title" if not title else "too little text")
+    return title, t.date().isoformat(), body
 
 
 def _tokens(url):
@@ -156,7 +179,7 @@ def load_day(day, pool, log=print):
         return json.loads(path.read_text(encoding="utf-8"))
     if day >= datetime.now(IST).date().isoformat():
         raise SystemExit(f"{day} is not over yet in India, so its news is not complete. Try again after midnight.")
-    found, papers, robots = [], {}, {}
+    found, papers, robots, kept, lost = [], {}, {}, Counter(), Counter()
     for name, listing in SOURCES.items():
         try:
             urls = [u for u in listing(day) if not SKIP.search(u)]
@@ -175,10 +198,14 @@ def load_day(day, pool, log=print):
             if len(got) >= want or i > want * 5:
                 break
             with ThreadPoolExecutor(3) as ex:
-                got += [s for s in ex.map(lambda u: _read(u, day, topic, papers[u], robots), ranked[i:i + 6]) if s]
+                got += [s for s in ex.map(lambda u: _read(u, day, topic, papers[u], robots, lost), ranked[i:i + 6]) if s]
             time.sleep(0.5)
         stories += got[:want]
+        kept.update(s["paper"] for s in got[:want])
         log(f"  {topic}: kept {min(len(got), want)} of {len(ranked)}")
+    for name in dict.fromkeys(papers.values()):
+        why = ", ".join(f"{n} {reason}" for (paper, reason), n in lost.most_common() if paper == name)
+        log(f"  {name}: {kept[name]} stories used" + (f"; not used: {why}" if why else ""))
     if sum(s["topic"] in ("sports", "entertainment", "current_affairs") for s in stories) < 24:
         raise SystemExit(f"Only {len(stories)} readable stories for {day}. Check the messages above.")
     for i, s in enumerate(stories):
@@ -200,14 +227,18 @@ def _allowed(url, robots):
     return robots[host].can_fetch(AGENT, url)
 
 
-def _read(url, day, topic, paper, robots):
+def _read(url, day, topic, paper, robots, lost=None):
     try:
         if not _allowed(url, robots):
-            return None
+            raise ValueError("robots.txt says no")
         story = parse_story(url, get(url))
-    except Exception:
-        return None
-    if not story or story[1] != day or SKIP.search(story[0].replace(" ", "-")):
+        if story[1] != day:
+            raise ValueError("dated another day")
+        if SKIP.search(story[0].replace(" ", "-")):
+            raise ValueError("kind of story we skip")
+    except Exception as e:
+        if lost is not None:
+            lost[paper, str(e) if isinstance(e, ValueError) else f"{type(e).__name__} {getattr(e, 'code', '')}".strip()] += 1
         return None
     return {"id": "", "title": story[0], "url": url, "published_date": day, "topic": topic,
             "paper": paper, "text": story[2][:9000]}
