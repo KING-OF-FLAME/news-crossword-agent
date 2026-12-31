@@ -37,8 +37,18 @@
     ...D.finals.map((x, i) => ({ ...x, label: `Final ${i + 1}, news of ${short(x.puzzle.news_date)}` })),
     ...D.rounds.map((x, i) => ({ ...x, label: `Round ${i + 1}, news of ${short(x.puzzle.news_date)}` })),
   ];
+  if (!D.finals.length) puzzles.reverse(); // until the finals are there, open with what it made last
   if (!puzzles.length) return;
   if (D.demo) { $("#demoNote").hidden = false; $("#demoNote").textContent = "Demo data: the news here is made up and the readers are simple stand-ins. Real results come next."; }
+
+  /* ---------- final puzzles that are still to come: their news has not been printed yet ---------- */
+  const soon = D.final_days || [];
+  if (soon.length) {
+    const ready = new Date(soon[soon.length - 1] + "T00:00:00"); ready.setDate(ready.getDate() + 1);
+    const when = ready.toLocaleDateString("en-IN", { day: "numeric", month: "long" }), list = soon.map(short), last = list.pop();
+    $("#soon").hidden = false;
+    $("#soon").append(el("b", { textContent: `${D.finals.length ? "More" : "The"} final puzzles come on ${when}. ` }), `They are made from the news of ${list.length ? list.join(", ") + " and " + last : last}, days the creator has not seen. It has stopped learning and gets one try at each.`);
+  }
 
   /* ---------- opening scene: one real round, told in four steps ---------- */
   (() => {
@@ -410,7 +420,7 @@
   }
   function drawCost() {
     if (!D.cost) return;
-    const name = { creator_proposes: "Writing words and clues", creator_checks: "Checking the clues", creator_reflects: "Learning", player_reads: "Readers reading the paper", player_moves: "Readers guessing" }, sum = {};
+    const name = { creator_proposes: "Writing words and clues", creator_edits: "Editing the clues", creator_checks: "Checking the clues", creator_reflects: "Learning", player_reads: "Readers reading the paper", player_moves: "Readers guessing" }, sum = {};
     Object.values(D.cost).forEach(c => Object.entries(c.by_step).forEach(([k, v]) => { const o = sum[k] = sum[k] || { calls: 0, usd: 0 }; o.calls += v.calls - v.from_disk; o.usd += v.usd; }));
     $("#cost").hidden = false;
     $("#cost").append(el("h3", { textContent: `The AI for this whole run cost $${Object.values(sum).reduce((a, b) => a + b.usd, 0).toFixed(2)}` }), table(["Step", "Calls", "USD"], Object.entries(sum).map(([k, v]) => [name[k] || k, v.calls, v.usd.toFixed(3)])));

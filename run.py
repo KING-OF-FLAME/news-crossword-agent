@@ -40,7 +40,9 @@ def main():
             print("PASS" if not e else "FAIL", f, *e)
         sys.exit(any(bad.values()))
     if a.command == "site":
-        from newscross.report import website
+        from newscross.report import export_web, website
+        if (ROOT / a.out / "rounds").exists():
+            export_web(ROOT / a.out)
         print("Wrote", website(ROOT / "runs" / "_site"))
         return
     from newscross.news import load_day

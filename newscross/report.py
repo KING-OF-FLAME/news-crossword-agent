@@ -2,7 +2,7 @@
 import json
 import re
 from pathlib import Path
-from .config import PERSONAS, ROOT
+from .config import PERSONAS, ROOT, Settings
 
 SHORT = {"sports_fan": "Sports fan", "entertainment_fan": "Entertainment fan", "current_affairs_fan": "Current affairs fan"}
 
@@ -50,6 +50,7 @@ def export_web(folder, target=None):
         "rules": (_read(states[-1]) or {}).get("rules", []) if states else [],
         "retired": (_read(states[-1]) or {}).get("retired_rules", []) if states else [],
         "compare": _read(folder / "compare" / "summary.json"), "cost": _read(folder / "cost.json"),
+        "final_days": [] if folder.name == "_demo" else list(Settings().final_days)[len(finals):],        # still to come
         "setup": _read(folder / "setup.json"), "models": _read(folder / "models.json"),
     }
     target = Path(target or (folder / "web-data.js" if folder.name.startswith("_") else ROOT / "web" / "data.js"))
