@@ -69,7 +69,7 @@
   const every = [...D.rounds, ...D.finals], notes = [...D.log.flatMap(e => e.safety_nets || []), ...D.finals.flatMap(q => [...(q.why.safety_nets || []), ...q.plays.flatMap(y => y.safety_nets || [])])];
   const used = re => re ? notes.filter(n => re.test(n)).length : 0, banned = every.reduce((n, q) => n + (q.why.rejected || []).length, 0), back = D.log.filter(e => e.last_change && e.last_change.verdict === "worse").length;
   const NETS = [
-    ["A newspaper is down or says no", ["Use the other papers", "Too few stories? Stop and say so"], "The log lists every story that was left out and why.", null],
+    ["A newspaper is down or says no", ["Use the other papers", "Too few stories? Stop and say so"], "The run counts the stories it left out and says why.", null],
     ["The AI doesn't answer", ["Wait and try again, 6 times", "Ask once more", "Stop, and go on later from the same spot"], "A backup model for the writer can be switched on. It is off here.", used(/asked again|stepped in/)],
     ["A clue isn't true or not fair", ["Ban that clue", "Plan the puzzle again, up to 6 times"], "The AI checks each clue against its own story.", banned],
     ["The words don't make a fair puzzle", ["Read more stories", "Allow a looser mix of topics", "Stop. No puzzle is better than a bad one"], "The brief's own rules are never loosened.", used(/read more stories|allowed 2 words/)],

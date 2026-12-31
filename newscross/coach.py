@@ -149,6 +149,7 @@ def learn(llm, settings, state, puzzle, why, plays):
              "on_target": sum(miss_distance(s) == 0 for s in solved.values()),
              "signals": {p: signal(s) for p, s in solved.items()}, "last_change": mark, "step": share,
              "refused": refused, "safety_nets": nets,
+             "sent_back": [f"{b['answer']}, “{b['clue']}”: {b['why']}" for b in why.get("rejected", [])],
              "diagnosis": out["diagnosis"], "changes": changes or ["Nothing: the plays gave no reason to change"],
              "beliefs_before": old_table, "beliefs_after": new_table,
              "rules_now": [{k: r[k] for k in ("id", "rule", "who", "aim", "tested", "held")} for r in rules]}

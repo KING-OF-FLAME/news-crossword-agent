@@ -85,7 +85,7 @@ Two scores from different days can't be compared, because the news differs. So e
 
 ## When something fails
 
-No failure is hidden and no result is made up. Whenever one of these is needed, the improvement log says so.
+No failure is hidden and no result is made up. Whenever one of these is needed, the run says so, and whatever touched a puzzle goes into the improvement log.
 
 | Problem | Next step |
 |---|---|

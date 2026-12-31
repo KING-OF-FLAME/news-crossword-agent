@@ -26,6 +26,8 @@ def log_markdown(entries):
                         f"(gain {m['gain']:+.3f}, error margin {m['error']:.3f})."]
         if e.get("refused"):
             out += ["", "What it chose not to change:", *[f"- {c}" for c in e["refused"]]]
+        if e.get("sent_back"):
+            out += ["", "Clues its fact check sent back before play:", *[f"- {c}" for c in e["sent_back"]]]
         if e.get("safety_nets"):
             out += ["", "Safety nets that were needed:", *[f"- {c}" for c in e["safety_nets"]]]
     return "\n".join(out) + "\n"
