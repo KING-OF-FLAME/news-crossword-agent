@@ -56,7 +56,7 @@
     }));
     const tally = {};
     WHO.forEach(k => { const out = el("output", { textContent: "" }), pips = Array.from({ length: 8 }, () => el("i")); tally[k] = { out, pips };
-      $("#heroTally").append(el("div", { className: "lit-" + k }, el("span", { textContent: P[k].name }), el("div", { className: "pips" }, pips), out)); });
+      $("#heroTally").append(el("div", { className: "lit-" + k }, el("span", { textContent: P[k].name.replace(" fan", "") }), el("div", { className: "pips" }, pips), out)); });
 
     const lines = [];
     if (log) {
