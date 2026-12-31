@@ -2,7 +2,7 @@
   --sports:#e06a00;--ent:#b01e8c;--news:#1668d9;--ui:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;--read:"Newsreader",Georgia,"Times New Roman",serif}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:#0a626d;color:var(--ink);font:16px/1.5 var(--ui);overflow-x:clip}
+html{overflow-x:clip}body{margin:0;background:#0a626d;color:var(--ink);font:16px/1.5 var(--ui);overflow-x:clip}
 h1,h2,h3,p,ol,ul{margin:0}ol,ul{padding:0;list-style:none}
 button,select,input{font:inherit;color:inherit}
 [hidden]{display:none!important}
