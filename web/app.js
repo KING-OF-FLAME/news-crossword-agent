@@ -30,7 +30,8 @@
   const key = (r, c) => r * 9 + c;
   const keysOf = w => cellsOf(w).map(([r, c]) => key(r, c));
   const verdict = n => n > 6 ? "too easy" : n < 5 ? "too hard" : "just right";
-  const human = t => t.replace(/\b(sports_fan|entertainment_fan|current_affairs_fan)\b/g, k => P[k].name).replace(/->/g, "to");
+  const KINDS = { "own topic, in a headline": "Their topic, in a headline", "own topic": "Their topic, inside a story", "other topic, in a headline": "Another topic, in a headline", "other topic, article only": "Another topic, inside a story" };
+  const human = t => t.replace(/^Belief changed, (.+), (easy|medium|hard) clue: /, (_, k, l) => `${KINDS[k] || k}, ${l} clue: `).replace(/\b(sports_fan|entertainment_fan|current_affairs_fan)\b/g, k => P[k].name).replace(/->/g, "to");
 
   const puzzles = [
     ...D.finals.map((x, i) => ({ ...x, label: `Final ${i + 1}, news of ${short(x.puzzle.news_date)}` })),
@@ -63,7 +64,7 @@
       const moved = Object.keys(log.beliefs_after).map(k => [k, log.beliefs_after[k] - log.beliefs_before[k]]).sort((a, b) => Math.abs(b[1]) - Math.abs(a[1]))[0];
       if (moved && Math.abs(moved[1]) >= .01) {
         const lv = moved[0].match(/(easy|medium|hard) clue/)[1];
-        lines.push(el("p", {}, `${moved[1] > 0 ? "People do better" : "People do worse"} on ${lv} clues than I thought. I expected ${pct(log.beliefs_before[moved[0]])}, now I say ${pct(log.beliefs_after[moved[0]])}.`));
+        lines.push(el("p", {}, `${moved[1] > 0 ? "Readers did better" : "Readers did worse"} on ${lv} clues than I thought. I expected ${pct(log.beliefs_before[moved[0]])}, now I say ${pct(log.beliefs_after[moved[0]])}.`));
       }
       lines.push(el("p", {}, el("b", { textContent: "Next puzzle: " }), WHO.reduce((s, k) => s + log.solved[k], 0) > 18 ? "make it harder." : WHO.reduce((s, k) => s + log.solved[k], 0) < 15 ? "make it easier." : "keep it about here."));
     }
@@ -75,7 +76,7 @@
       ["Three readers try it", "All AI, each with their own taste and patience. The yellow boxes are the goal: 5 or 6 words of 8."],
       ["It learns from them", "It compares the scores with what it expected, corrects itself and writes the next puzzle."],
     ];
-    const btns = STEPS.map(([t, s], i) => el("button", { type: "button", onclick: () => { stop(); go(i, false); } }, el("b", { textContent: t }), el("span", { textContent: s })));
+    const btns = STEPS.map(([t, s], i) => el("button", { type: "button", onclick: () => { stop(); go(i, false); label(); } }, el("b", { textContent: t }), el("span", { textContent: s })));
     $("#steps").append(...btns.map(b => el("li", {}, b)));
 
     let timers = [], at = -1, playing = false;
@@ -125,8 +126,9 @@
       }
       if (auto) later(() => { if (i < 3) go(i + 1, true); else stop(); }, i === 3 ? 400 : len);
     }
-    function start() { playing = true; $("#heroPlay").textContent = "Pause"; go(at >= 3 || at < 0 ? 0 : at, true); }
-    function stop() { playing = false; clear(); $("#heroPlay").textContent = at === 3 ? "Show me again" : "Continue"; }
+    function start() { playing = true; label(); go(at >= 3 || at < 0 ? 0 : at, true); }
+    const label = () => $("#heroPlay").textContent = playing ? "Pause" : at === 3 ? "Show me again" : "Continue";
+    function stop() { playing = false; clear(); label(); }
     $("#heroPlay").onclick = () => playing ? stop() : start();
     addEventListener("resize", () => { if (at === 0) letters(false); });
     if (calm) { go(1, false); stop(); } else start();
@@ -252,12 +254,12 @@
       if (!last) said.append(el("strong", { textContent: "Has read the paper and put it away." }));
       else said.append(el("strong", {}, `${last.word}: ${last.guess || "no answer"} `, el("span", { className: last.right ? "yes" : "nope", textContent: last.right ? "✓ right" : "✕ wrong" })),
         el("em", { textContent: byId[last.word].clue }), el("small", { textContent: `Says they ${BASIS[last.basis] || "guessed"}.` + (over ? (play.gave_up ? " Then gave up." : " Then stopped, puzzle over.") : "") }));
-      return el("article", { className: "glass reader lit-" + play.persona },
+      return el("div", { className: "seat" }, el("div", { className: "under", ariaHidden: "true" }, picture(play.persona.replace("_fan", ""))), el("article", { className: "glass reader lit-" + play.persona },
         el("header", {}, el("h3", { textContent: who.name }), el("span", { className: "score", textContent: past.filter(m => m.right).length, ariaLabel: `${past.filter(m => m.right).length} of 8 solved` })),
         el("p", { className: "rule", textContent: who.rule }),
         el("div", { className: "board" }, p.grid.flatMap((row, r) => [...row].map((ch, c) => { const k = key(r, c); return el("div", { className: ch === "#" ? "cell" : `cell on lit-${play.persona}${lit[k] ? " lit" : bad.has(k) ? " bad" : ""}`, textContent: lit[k] || "" }); }))),
         said, el("div", { className: "lives" }, "Misses in a row", Array.from({ length: who.limit }, (_, i) => el("i", { className: i < streak ? "x" : "" }))),
-        el("details", {}, el("summary", { textContent: "Every guess" }), el("ol", {}, play.moves.map(m => el("li", {}, `${m.word} ${m.guess || "no answer"} `, el("span", { className: m.right ? "yes" : "nope", textContent: m.right ? "✓" : "✕" }))))));
+        el("details", {}, el("summary", { textContent: "Every guess" }), el("ol", {}, play.moves.map(m => el("li", {}, `${m.word} ${m.guess || "no answer"} `, el("span", { className: m.right ? "yes" : "nope", textContent: m.right ? "✓" : "✕" })))))));
     }));
   }
   $("#step").oninput = () => { stopWatch(); drawWatch(); };
@@ -306,7 +308,6 @@
     });
     box.replaceChildren(s);
   }
-  const KINDS = { "own topic, in a headline": "Their topic, in a headline", "own topic": "Their topic, inside a story", "other topic, in a headline": "Another topic, in a headline", "other topic, article only": "Another topic, inside a story" };
   function drawRound() {
     const e = D.log[round]; if (!e) return;
     const pick = el("select", { id: "roundPick", ariaLabel: "Choose a round", onchange: ev => { round = +ev.target.value; drawChart(); drawRound(); } }, D.log.map((l, i) => el("option", { value: i, textContent: `Round ${l.round}`, selected: i === round })));

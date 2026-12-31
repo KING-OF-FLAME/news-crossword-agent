@@ -95,6 +95,7 @@
   <div class="head"><h2>Your turn</h2><p>Every answer was in the news that day. Solve a word and its story appears, along with which of the three readers got it too.</p>
     <label class="pick">Puzzle <select id="playPick"></select></label></div>
   <div class="table-top">
+    <div class="under" aria-hidden="true"><svg viewBox="0 0 160 90" preserveAspectRatio="xMidYMid slice"><use href="#pic-current_affairs"/></svg><svg viewBox="0 0 160 90" preserveAspectRatio="xMidYMid slice"><use href="#pic-sports"/></svg><svg viewBox="0 0 160 90" preserveAspectRatio="xMidYMid slice"><use href="#pic-entertainment"/></svg><div class="lines"></div></div>
     <div class="glass playboard">
       <div class="now" id="now" aria-live="polite"></div>
       <div class="boardwrap"><div class="board big" id="board"></div>
@@ -107,6 +108,7 @@
 </section>
 
 <section class="band" id="watch">
+  <div class="sun" aria-hidden="true"></div>
   <svg class="obj b-specs" aria-hidden="true"><use href="#specs"/></svg>
   <div class="head"><h2>Three readers, one puzzle</h2><p>Each reads the paper in their own way, puts it away, then plays from memory. They are only ever told right or wrong. Move by move, this is what they did.</p>
     <label class="pick">Puzzle <select id="watchPick"></select></label></div>
@@ -117,11 +119,12 @@
 <section class="band" id="learn">
   <svg class="obj b-pencil" aria-hidden="true"><use href="#pencil"/></svg>
   <div class="head"><h2>What it learned, round by round</h2><p>The yellow lane is the goal: 5 or 6 words of 8. After every round the creator studied the misses and changed itself. Nobody touched it in between. Pick a round to see what it changed.</p></div>
+  <div class="chartspot"><div class="under" aria-hidden="true"><svg viewBox="0 0 160 90" preserveAspectRatio="xMidYMid slice"><use href="#pic-sports"/></svg><svg viewBox="0 0 160 90" preserveAspectRatio="xMidYMid slice"><use href="#pic-entertainment"/></svg><svg viewBox="0 0 160 90" preserveAspectRatio="xMidYMid slice"><use href="#pic-current_affairs"/></svg></div>
   <div class="glass pad">
     <div class="legend" id="legend"></div>
     <div class="chart" id="chart"></div>
     <details><summary>Same numbers as a table</summary><div id="chartTable" class="scroll"></div></details>
-  </div>
+  </div></div>
   <div class="learned">
     <div class="notes" id="roundCard"></div>
     <div class="glass pad" id="beliefs"></div>
@@ -129,19 +132,23 @@
   <div id="rules"></div>
 </section>
 
-<section class="band" id="proof"><article class="sheet" id="proofBody"></article></section>
+<section class="band" id="proof"><div class="sun" aria-hidden="true"></div><article class="sheet" id="proofBody"></article></section>
 
 <section class="band" id="how">
   <svg class="obj b-chai" aria-hidden="true"><use href="#chai"/></svg>
   <div class="head"><h2>Inside the machine</h2><p>The AI does the writing and the guessing. Plain code does everything that must not be wrong.</p></div>
+  <div class="chartspot"><div class="under" aria-hidden="true"><svg viewBox="0 0 160 90" preserveAspectRatio="xMidYMid slice"><use href="#pic-entertainment"/></svg><svg viewBox="0 0 160 90" preserveAspectRatio="xMidYMid slice"><use href="#pic-current_affairs"/></svg><svg viewBox="0 0 160 90" preserveAspectRatio="xMidYMid slice"><use href="#pic-sports"/></svg></div>
+  <div class="glass pad">
   <ol class="flow">
-    <li class="glass"><h3>Read</h3><i>Code</i><p>Collects one day's stories. Keeps only those whose own page gives that date.</p></li>
-    <li class="glass ai"><h3>Write</h3><i>AI</i><p>Offers words, each with an easy, a medium and a hard clue, and the line in the story that proves it.</p></li>
-    <li class="glass"><h3>Plan</h3><i>Code</i><p>Builds hundreds of legal grids. Picks the words and clue levels most likely to give all three readers 5 or 6.</p></li>
-    <li class="glass ai"><h3>Check</h3><i>AI and code</i><p>Tests each clue against its story. A clue that fails is banned and the plan is made again.</p></li>
-    <li class="glass ai"><h3>Play</h3><i>Another AI</i><p>A smaller model plays as each reader, from its own notes. A code referee holds the answers.</p></li>
-    <li class="glass"><h3>Learn</h3><i>Code, then AI</i><p>Refits its beliefs on every hit and miss. New rules must say what they will change, and go if they don't.</p></li>
+    <li class="code"><h3 aria-label="Read"><i>R</i><i>E</i><i>A</i><i>D</i></h3><p>Collects one day's stories and keeps only those whose own page gives that date.</p></li>
+    <li class="ai"><h3 aria-label="Write"><i>W</i><i>R</i><i>I</i><i>T</i><i>E</i></h3><p>Offers words, each with an easy, a medium and a hard clue, and the line in the story that proves it.</p></li>
+    <li class="code"><h3 aria-label="Plan"><i>P</i><i>L</i><i>A</i><i>N</i></h3><p>Builds hundreds of legal grids. Picks the words and clue levels most likely to give all three readers 5 or 6.</p></li>
+    <li class="ai"><h3 aria-label="Check"><i>C</i><i>H</i><i>E</i><i>C</i><i>K</i></h3><p>Tests every clue against its story. A clue that fails is banned, and the plan is made again.</p></li>
+    <li class="ai"><h3 aria-label="Play"><i>P</i><i>L</i><i>A</i><i>Y</i></h3><p>A second, smaller AI plays as each reader from its own notes. A code referee holds the answers.</p></li>
+    <li class="both"><h3 aria-label="Learn"><i>L</i><i>E</i><i>A</i><i>R</i><i>N</i></h3><p>Code refits the beliefs on every hit and miss. The AI writes new rules, and code drops the ones that don't work.</p></li>
   </ol>
+  <p class="who"><span><i class="code"></i>Plain code</span><span><i class="ai"></i>AI</span><span>After Learn it starts again with the next day's news.</span></p>
+  </div></div>
   <div class="glass pad" id="cost" hidden></div>
 </section>
 <div class="tip" id="tip" hidden></div>
